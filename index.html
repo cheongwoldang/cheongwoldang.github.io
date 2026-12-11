@@ -1,0 +1,3303 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>청월당 · 오늘의 사주·타로·꿈해몽</title>
+<meta name="description" content="생년월일만 넣으면 오늘의 사주 오행 풀이와 원카드 타로, 12띠별 오늘의 운세, 꿈해몽 사전, 행운 번호·컬러·방위까지 무료로. 30초면 끝나는 오늘의 운세." />
+<meta name="theme-color" content="#0c0e17" />
+<meta name="robots" content="index,follow" />
+<meta name="google-site-verification" content="k8qNiebqFyeLxiL2EZIeMKb1ee0Yw2ZT6lSzGRSScGg" />
+
+<!-- 파비콘 (달 문양, 외부 파일 없이 인라인 SVG) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c0e17'/%3E%3Cpath d='M22.5 19.5A8 8 0 0 1 12.5 9.5a8 8 0 1 0 10 10Z' stroke='%23e6b86a' stroke-width='2' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+<!-- ===== 폰트: Pretendard(본문) + Hahmlet·Noto Serif KR(제목) ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;600;700&family=Noto+Serif+KR:wght@600;700&display=swap" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+<!-- ===== SNS 공유 미리보기 (카카오톡·트위터·페이스북) =====
+     ★ 배포 주소: https://cheongwoldang.github.io/ (2026-12-12 GitHub Pages 배포)
+       도메인을 새로 연결하면 og:url / og:image / canonical 도 함께 바꿔주세요.
+     ※ 카카오톡은 og:image 가 절대주소(https://...)여야 미리보기 이미지가 뜹니다.
+-->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="청월당" />
+<meta property="og:title" content="청월당 · 오늘의 사주·타로·꿈해몽" />
+<meta property="og:description" content="오늘의 사주 오행 풀이 + 원카드 타로 + 12띠별 운세 + 꿈해몽 사전 + 행운 번호. 30초면 끝나요 🔮" />
+<meta property="og:url" content="https://cheongwoldang.github.io/" />
+<meta property="og:image" content="https://cheongwoldang.github.io/og-image.png" />
+<link rel="canonical" href="https://cheongwoldang.github.io/" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="청월당 · 오늘의 사주·타로·꿈해몽" />
+<meta name="twitter:description" content="오늘의 사주 오행 풀이 + 원카드 타로 + 띠별 운세 + 꿈해몽 + 행운 번호." />
+<meta name="twitter:image" content="https://cheongwoldang.github.io/og-image.png" />
+
+<style>
+  :root {
+    --bg: #0c0e17;
+    --bg-elev: #141827;
+    --bg-card: #1a1f33;
+    --border: rgba(230, 184, 106, 0.22);
+    --border-soft: rgba(255, 255, 255, 0.08);
+    --text: #f3efe6;
+    --text-muted: #9fa6bc;
+    --gold: #e6b86a;
+    --gold-soft: rgba(230, 184, 106, 0.14);
+    --jade: #6dd3b3;
+    --rose: #e57a8a;
+    --sky: #7aa8ff;
+    --shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    --radius: 18px;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at 50% -10%, #1c223b 0%, var(--bg) 55%);
+    color: var(--text);
+    font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+    word-break: keep-all;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    padding-bottom: calc(28px + env(safe-area-inset-bottom));
+  }
+
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 18px 16px 24px;
+  }
+
+  header {
+    text-align: center;
+    padding: 10px 0 16px;
+    position: relative;
+  }
+
+  .moon-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--gold-soft);
+    border: 1px solid var(--border);
+    margin-bottom: 10px;
+  }
+
+  h1 {
+    margin: 0;
+    font-family: Hahmlet, "Noto Serif KR", serif;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--gold);
+  }
+
+  .subtitle {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  /* ===== 광고 슬롯 (카카오 애드핏) =====
+     승인 후 광고 코드를 넣는 자리입니다. 지금은 화면에 아무것도 그리지 않습니다. */
+  .ad-slot { margin: 12px 0 16px; text-align: center; }
+  .ad-slot:empty { margin: 0; }
+  .ad-slot ins { display: block; margin: 0 auto; }
+
+  /* Tabs */
+  .tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    background: var(--bg-elev);
+    padding: 6px;
+    border-radius: 14px;
+    border: 1px solid var(--border-soft);
+    margin-bottom: 16px;
+  }
+
+  .tab-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 11px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .tab-btn.active {
+    background: var(--gold-soft);
+    color: var(--gold);
+    border: 1px solid var(--border);
+  }
+
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: var(--shadow);
+    margin-bottom: 14px;
+  }
+
+  .card-title {
+    margin: 0 0 14px;
+    font-family: Hahmlet, "Noto Serif KR", serif;
+    font-size: 17px;
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+  }
+
+  .field.full { grid-column: 1 / -1; }
+
+  label {
+    font-size: 12px;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  input, select {
+    width: 100%;
+    min-width: 0;
+    background: var(--bg-elev);
+    border: 1px solid var(--border-soft);
+    color: var(--text);
+    border-radius: 11px;
+    padding: 11px 12px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  input:focus, select:focus {
+    border-color: var(--gold);
+  }
+
+  .seg {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .seg-btn {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid var(--border-soft);
+    background: var(--bg-elev);
+    color: var(--text-muted);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .seg-btn.active {
+    background: var(--gold-soft);
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  .primary-btn {
+    width: 100%;
+    margin-top: 14px;
+    padding: 14px 16px;
+    border: none;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #e6b86a, #c79345);
+    color: #14120d;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(230, 184, 106, 0.25);
+  }
+
+  .primary-btn:active { transform: scale(0.99); }
+
+  /* Result Area */
+  .pillar-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .pillar {
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 10px 8px;
+    text-align: center;
+  }
+
+  .pillar .p-label { font-size: 11px; color: var(--text-muted); }
+  .pillar .p-val { font-family: Hahmlet, "Noto Serif KR", serif; font-size: 18px; color: var(--gold); margin-top: 4px; font-weight: 700; }
+  .pillar .p-sub { font-size: 11px; color: var(--jade); margin-top: 2px; }
+
+  /* ===== 오늘 일진 · 십성·오행 보완 근거 · 4주 배치 ===== */
+  .iljin-strip {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(122, 168, 255, 0.12), rgba(230, 184, 106, 0.08));
+    border: 1px solid rgba(122, 168, 255, 0.3);
+    margin-bottom: 12px;
+  }
+
+  .iljin-line { font-size: 14px; font-weight: 700; color: var(--text); }
+
+  .iljin-sub { font-size: 11.5px; line-height: 1.5; color: var(--text-muted); }
+
+  .pillar-row.four { grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .pillar-row.four .pillar { padding: 9px 4px; }
+  .pillar-row.four .p-label { font-size: 10px; }
+  .pillar-row.four .p-val { font-size: 15px; }
+  .pillar-row.four .p-sub { font-size: 10px; }
+
+  .pillar-note { margin: -4px 0 14px; font-size: 11.5px; line-height: 1.5; color: var(--text-muted); }
+
+  .basis-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+
+  .basis-chip {
+    font-size: 11px;
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: var(--gold-soft);
+    border: 1px solid var(--border);
+    color: var(--gold);
+  }
+
+  .basis-chip.down {
+    background: rgba(229, 122, 138, 0.12);
+    border-color: rgba(229, 122, 138, 0.32);
+    color: var(--rose);
+  }
+
+  .oheng-row.is-def .oheng-name { color: var(--gold); font-weight: 700; }
+
+  .oheng-note { margin: 0 0 4px; font-size: 11.5px; line-height: 1.55; color: var(--gold); }
+
+  .score-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(230,184,106,0.14), rgba(109,211,179,0.08));
+    border: 1px solid var(--border);
+    margin-bottom: 10px;
+  }
+
+  .score-num {
+    font-family: Hahmlet, "Noto Serif KR", serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--gold);
+  }
+
+  .score-desc { font-size: 13px; color: var(--text); line-height: 1.5; max-width: 70%; }
+
+  .oheng-list { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
+  .oheng-row { display: flex; align-items: center; gap: 10px; font-size: 12px; }
+  .oheng-name { width: 42px; color: var(--text-muted); flex-shrink: 0; }
+  .oheng-bar-bg { flex: 1; height: 8px; background: var(--bg-elev); border-radius: 999px; overflow: hidden; }
+  .oheng-bar { height: 100%; border-radius: 999px; transition: width 0.5s ease; }
+  .oheng-pct { width: 34px; text-align: right; color: var(--text-muted); }
+
+  .cat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 12px;
+  }
+
+  .cat-item {
+    background: var(--bg-elev);
+    border: 1px solid var(--border-soft);
+    border-radius: 12px;
+    padding: 12px;
+  }
+
+  .cat-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .cat-text { font-size: 12.5px; color: var(--text-muted); line-height: 1.5; margin: 0; }
+
+  .lucky-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .lucky-chip {
+    background: var(--bg-elev);
+    border-radius: 10px;
+    padding: 9px 8px;
+    text-align: center;
+    border: 1px solid var(--border-soft);
+  }
+
+  .lucky-chip span { display: block; font-size: 11px; color: var(--text-muted); }
+  .lucky-chip strong { display: block; font-size: 13px; color: var(--text); margin-top: 3px; }
+
+  /* 쿠팡파트너스 제휴 슬롯 */
+  .aff-card {
+    margin-top: 14px;
+    padding: 14px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(122, 168, 255, 0.10), rgba(230, 184, 106, 0.08));
+    border: 1px solid rgba(122, 168, 255, 0.28);
+  }
+
+  .aff-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: var(--sky);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .aff-body { font-size: 13px; color: var(--text); line-height: 1.45; }
+
+  .calc-note { margin: 10px 0 0; font-size: 10.5px; line-height: 1.55; color: #6b7288; }
+
+  .aff-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .aff-link {
+    display: block;
+    text-decoration: none;
+    background: rgba(12, 14, 23, 0.45);
+    border: 1px solid var(--border-soft);
+    border-radius: 11px;
+    padding: 10px 11px;
+  }
+
+  .aff-link strong {
+    display: block;
+    font-size: 12.5px;
+    color: var(--text);
+    font-weight: 600;
+    line-height: 1.35;
+  }
+
+  .aff-link span {
+    display: block;
+    font-size: 11.5px;
+    color: var(--gold);
+    font-weight: 700;
+    margin-top: 4px;
+  }
+
+  .aff-link em {
+    display: block;
+    font-style: normal;
+    font-size: 10.5px;
+    color: var(--text-muted);
+    margin-top: 3px;
+  }
+
+  .aff-notice {
+    margin: 10px 0 0;
+    font-size: 10.5px;
+    line-height: 1.55;
+    color: var(--text-muted);
+  }
+
+  /* Tarot Section */
+  .tarot-deck {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 14px 0;
+  }
+
+  .tarot-pick {
+    aspect-ratio: 2 / 3;
+    border-radius: 14px;
+    background: linear-gradient(160deg, #212842, #121626);
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 10px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+    position: relative;
+  }
+
+  .tarot-pick:hover { transform: translateY(-3px); border-color: var(--gold); }
+  .tarot-pick.picked { border-color: var(--jade); background: linear-gradient(160deg, #1d2d35, #121626); }
+  .tarot-pick span { font-size: 11px; color: var(--gold); margin-top: 8px; font-weight: 600; }
+
+  .tarot-result {
+    margin-top: 14px;
+    padding: 16px;
+    border-radius: 14px;
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+  }
+
+  .tarot-name {
+    font-family: Hahmlet, "Noto Serif KR", serif;
+    font-size: 19px;
+    color: var(--gold);
+    margin: 0 0 4px;
+  }
+
+  .tarot-dir { font-size: 12px; color: var(--jade); font-weight: 600; margin-bottom: 10px; }
+  .tarot-msg { font-size: 13.5px; line-height: 1.65; color: var(--text); margin: 0; }
+
+  /* 공유 / 면책 */
+  .share-row { margin-top: 5px; }
+
+  .share-btn { margin-top: 4px; }
+
+  .share-hint {
+    margin: 8px 0 0;
+    text-align: center;
+    font-size: 11.5px;
+    color: var(--text-muted);
+  }
+
+  .disclaimer {
+    margin: 22px 0 0;
+    padding: 14px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid var(--border-soft);
+    font-size: 11px;
+    line-height: 1.7;
+    color: #8b93a8;
+    text-align: left;
+  }
+
+  .disclaimer strong { color: var(--text-muted); font-weight: 600; }
+
+  .copyright {
+    margin: 12px 0 0;
+    text-align: center;
+    font-size: 10.5px;
+    color: #5d6478;
+    letter-spacing: 0.04em;
+  }
+
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(28px + env(safe-area-inset-bottom));
+    transform: translate(-50%, 14px);
+    max-width: calc(100% - 40px);
+    padding: 12px 18px;
+    border-radius: 999px;
+    background: rgba(28, 34, 59, 0.96);
+    border: 1px solid var(--border);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+    z-index: 99;
+  }
+
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  /* ===== 운세 가이드 · FAQ · 이용안내 ===== */
+  .guide { margin-top: 10px; }
+
+  .guide-head {
+    text-align: center;
+    padding: 6px 2px 14px;
+  }
+
+  .guide-head h2 {
+    margin: 0 0 8px;
+    font-family: Hahmlet, "Noto Serif KR", serif;
+    font-size: 21px;
+    color: var(--gold);
+    letter-spacing: 0.02em;
+  }
+
+  .guide-head p {
+    margin: 0;
+    font-size: 12.5px;
+    line-height: 1.65;
+    color: var(--text-muted);
+  }
+
+  .guide-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 12px;
+  }
+
+  .guide-nav a {
+    font-size: 11.5px;
+    color: var(--gold);
+    text-decoration: none;
+    background: var(--gold-soft);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 11px;
+  }
+
+  .guide-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius);
+    padding: 18px;
+    margin-bottom: 12px;
+    scroll-margin-top: 14px;
+  }
+
+  .guide-card > h3 {
+    margin: 0 0 10px;
+    font-family: Hahmlet, "Noto Serif KR", serif;
+    font-size: 16.5px;
+    color: var(--gold);
+  }
+
+  .guide-card h4 {
+    margin: 16px 0 6px;
+    font-size: 13px;
+    color: var(--text);
+    font-weight: 700;
+  }
+
+  .guide-card p {
+    margin: 0 0 9px;
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--text-muted);
+  }
+
+  .guide-card p:last-child { margin-bottom: 0; }
+
+  .guide-card strong { color: var(--text); font-weight: 600; }
+
+  .guide-card ul,
+  .guide-card ol {
+    margin: 0 0 9px;
+    padding-left: 18px;
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--text-muted);
+  }
+
+  .guide-card li { margin-bottom: 5px; }
+  .guide-card li:last-child { margin-bottom: 0; }
+  .guide-card li strong { color: var(--gold); }
+
+  .guide-table-wrap { overflow-x: auto; margin: 4px 0 10px; }
+
+  .guide-table {
+    width: 100%;
+    min-width: 270px;
+    border-collapse: collapse;
+    font-size: 12.5px;
+  }
+
+  .guide-table th,
+  .guide-table td {
+    text-align: left;
+    padding: 8px 6px;
+    border-bottom: 1px solid var(--border-soft);
+    vertical-align: top;
+    line-height: 1.6;
+  }
+
+  .guide-table th { font-size: 11.5px; font-weight: 600; color: var(--gold); }
+  .guide-table td { color: var(--text-muted); }
+  .guide-table td:first-child { white-space: nowrap; font-weight: 600; color: var(--text); }
+  .guide-table tr:last-child td { border-bottom: none; }
+
+  .faq-item { border-top: 1px solid var(--border-soft); }
+  .faq-item:first-of-type { border-top: none; }
+
+  .faq-item summary {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 2px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--text);
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .faq-item summary::-webkit-details-marker { display: none; }
+
+  .faq-item summary::after {
+    content: "+";
+    flex-shrink: 0;
+    color: var(--gold);
+    font-size: 15px;
+    line-height: 1.3;
+  }
+
+  .faq-item[open] summary::after { content: "−"; }
+
+  .faq-body {
+    padding: 0 2px 14px;
+    font-size: 12.5px;
+    line-height: 1.8;
+    color: var(--text-muted);
+  }
+
+  .faq-body strong { color: var(--text); font-weight: 600; }
+
+  .guide-meta {
+    margin: 28px 0 0;
+    text-align: center;
+    font-size: 11px;
+    line-height: 1.7;
+    color: #7b8399;
+  }
+
+  .aff-link.is-match {
+    border-color: var(--gold);
+    background: rgba(230, 184, 106, 0.10);
+  }
+
+  .aff-link em.aff-badge {
+    display: none;
+    color: var(--jade);
+    font-weight: 700;
+  }
+
+  .aff-link.is-match em.aff-badge { display: block; }
+
+  /* 좁은 2열 카드에서도 배지가 두 줄로 접히지 않게 */
+  .aff-link em.aff-badge {
+    white-space: nowrap;
+    font-size: 10px;
+    letter-spacing: -0.01em;
+  }
+
+  /* ===== 행운 아이템 카드 공통 (카테고리 · 오행 태그) ===== */
+  .prod-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+  }
+
+  .prod-top .prod-cat {
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.6;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: rgba(122, 168, 255, 0.14);
+    border: 1px solid rgba(122, 168, 255, 0.28);
+    color: var(--sky);
+    white-space: nowrap;
+  }
+
+  .prod-top .prod-oheng {
+    font-size: 10.5px;
+    font-weight: 700;
+    color: var(--gold);
+    white-space: nowrap;
+  }
+
+  /* .aff-link 안에서는 기본 span 스타일보다 우선하도록 되돌린다 */
+  .aff-link .prod-top { display: flex; margin-top: 0; }
+  .aff-link .prod-top span { display: inline-block; margin-top: 0; }
+
+  .aff-link em.pick-reason {
+    color: var(--text);
+    background: rgba(230, 184, 106, 0.10);
+    border-radius: 8px;
+    padding: 6px 8px;
+    line-height: 1.4;
+  }
+
+  @media (min-width: 680px) {
+    .cat-grid { grid-template-columns: repeat(4, 1fr); }
+  }
+
+  @media (max-width: 380px) {
+    .aff-links { grid-template-columns: 1fr; }
+    .score-box { flex-wrap: wrap; }
+    .score-desc { max-width: 100%; font-size: 12px; margin-top: 6px; }
+    .pillar-row.four .p-val { font-size: 14px; }
+  }
+
+  /* ============================================================
+     데일리 코너 (2026-12-12 추가)
+     오늘의 운세(띠별) · 꿈해몽 사전 · 행운 번호
+     기존 사주·타로 화면의 색·타이포를 그대로 이어 쓴다.
+     ============================================================ */
+
+  /* --- 탭: 5개가 한 줄에 안 들어가면 두 줄로 자연스럽게 접힌다 --- */
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .tab-btn {
+    flex: 1 1 28%;
+    min-width: 0;
+    padding: 10px 6px;
+    font-size: 12.5px;
+    white-space: nowrap;
+  }
+
+  .mini-tag {
+    font-family: "Pretendard Variable", Pretendard, system-ui, sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text-muted);
+    letter-spacing: 0;
+  }
+
+  .mini-label { font-size: 11px; color: var(--text-muted); }
+
+  .section-hint {
+    margin: 4px 0 10px;
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: var(--text-muted);
+  }
+
+  /* --- 오늘의 일진 히어로 --- */
+  .daily-hero {
+    padding: 14px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(230, 184, 106, 0.16), rgba(122, 168, 255, 0.10));
+    border: 1px solid var(--border);
+    margin-bottom: 14px;
+  }
+
+  .dh-top {
+    font-size: 11.5px;
+    color: var(--text-muted);
+    letter-spacing: 0.01em;
+  }
+
+  .dh-iljin {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-top: 6px;
+    font-family: Hahmlet, "Noto Serif KR", serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--gold);
+    line-height: 1.2;
+  }
+
+  .dh-iljin small {
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-muted);
+  }
+
+  .dh-sub {
+    margin-top: 6px;
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: var(--text);
+  }
+
+  .dh-oheng {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+  }
+
+  .dh-chip {
+    font-size: 11px;
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: rgba(12, 14, 23, 0.45);
+    border: 1px solid var(--border-soft);
+    color: var(--text-muted);
+  }
+
+  .dh-chip b { color: var(--gold); font-weight: 700; }
+
+  /* --- 12띠 선택 --- */
+  .zodiac-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 7px;
+  }
+
+  .zodiac-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 8px 2px;
+    border-radius: 11px;
+    background: var(--bg-elev);
+    border: 1px solid var(--border-soft);
+    color: var(--text-muted);
+    font-family: inherit;
+    font-size: 11.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+  }
+
+  .zodiac-btn .z-emoji { font-size: 17px; line-height: 1.2; }
+
+  .zodiac-btn.active {
+    background: var(--gold-soft);
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  /* --- 점수 게이지 --- */
+  .gauge-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0 12px;
+  }
+
+  .gauge-bg {
+    flex: 1;
+    height: 9px;
+    background: var(--bg-elev);
+    border-radius: 999px;
+    overflow: hidden;
+    border: 1px solid var(--border-soft);
+  }
+
+  .gauge-bar {
+    height: 100%;
+    width: 0;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #c79345, #e6b86a);
+    transition: width 0.6s ease;
+  }
+
+  .gauge-bar.low { background: linear-gradient(90deg, #b4654a, #e57a8a); }
+
+  .gauge-note { font-size: 11px; color: var(--text-muted); white-space: nowrap; }
+
+  /* --- 오늘의 처방 박스 --- */
+  .rx-box {
+    margin-top: 12px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: rgba(109, 211, 179, 0.08);
+    border: 1px solid rgba(109, 211, 179, 0.26);
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: var(--text);
+  }
+
+  .rx-box b { color: var(--jade); }
+
+  /* --- 꿈해몽 검색 --- */
+  .dream-search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 12px;
+    border-radius: 12px;
+    background: var(--bg-elev);
+    border: 1px solid var(--border-soft);
+  }
+
+  .dream-search:focus-within { border-color: var(--gold); }
+
+  .dream-search span { font-size: 14px; }
+
+  .dream-search input {
+    border: none;
+    background: transparent;
+    padding: 12px 0;
+    font-size: 14px;
+    border-radius: 0;
+  }
+
+  .dream-search input:focus { border: none; }
+
+  /* iOS의 search 입력 기본 장식을 지운다 */
+  .dream-search input::-webkit-search-decoration,
+  .dream-search input::-webkit-search-cancel-button { -webkit-appearance: none; }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+  }
+
+  .chip {
+    font-family: inherit;
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 7px 11px;
+    border-radius: 999px;
+    background: var(--bg-elev);
+    border: 1px solid var(--border-soft);
+    color: var(--text-muted);
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .chip.active {
+    background: var(--gold-soft);
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  /* --- 꿈해몽 카드 --- */
+  .dream-list {
+    display: grid;
+    gap: 10px;
+  }
+
+  .dream-card {
+    min-width: 0;
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: 14px;
+    padding: 14px;
+    box-shadow: var(--shadow);
+  }
+
+  .dream-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .dream-head h3 {
+    margin: 0;
+    font-family: Hahmlet, "Noto Serif KR", serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--gold);
+    line-height: 1.35;
+  }
+
+  .badge {
+    flex-shrink: 0;
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  .badge.gil { color: var(--jade); background: rgba(109, 211, 179, 0.13); border: 1px solid rgba(109, 211, 179, 0.34); }
+  .badge.hyung { color: var(--rose); background: rgba(229, 122, 138, 0.12); border: 1px solid rgba(229, 122, 138, 0.32); }
+  .badge.yeji { color: var(--sky); background: rgba(122, 168, 255, 0.13); border: 1px solid rgba(122, 168, 255, 0.32); }
+  .badge.jung { color: var(--text-muted); background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border-soft); }
+
+  .dream-body {
+    margin: 0 0 8px;
+    font-size: 12.5px;
+    line-height: 1.7;
+    color: var(--text);
+  }
+
+  .dream-fix {
+    margin: 0;
+    font-size: 11.5px;
+    line-height: 1.65;
+    color: var(--text-muted);
+    padding-top: 8px;
+    border-top: 1px dashed var(--border-soft);
+  }
+
+  .dream-fix b { color: var(--jade); font-weight: 700; margin-right: 4px; }
+
+  .dream-item {
+    display: block;
+    width: fit-content;
+    margin-top: 8px;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--gold);
+    text-decoration: none;
+    background: var(--gold-soft);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 5px 10px;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .dream-empty {
+    text-align: center;
+    padding: 26px 14px;
+    font-size: 12.5px;
+    line-height: 1.7;
+    color: var(--text-muted);
+    background: var(--bg-card);
+    border: 1px dashed var(--border-soft);
+    border-radius: 14px;
+  }
+
+  .dream-empty b { color: var(--gold); }
+
+  /* --- 행운 번호 --- */
+  .lucky-result { margin-top: 16px; }
+
+  .lucky-balls {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    justify-items: center;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+
+  .lball {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 66px;
+    margin: 0 auto;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    font-family: Hahmlet, "Noto Serif KR", serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: #14120d;
+    background: linear-gradient(140deg, #f3d27a, #d4af37);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0 6px 16px rgba(230, 184, 106, 0.22);
+    animation: lballIn 0.45s ease both;
+  }
+
+  @keyframes lballIn {
+    from { opacity: 0; transform: translateY(8px) scale(0.9); }
+    to { opacity: 1; transform: none; }
+  }
+
+  .lucky-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .lucky-cell {
+    background: var(--bg-elev);
+    border: 1px solid var(--border-soft);
+    border-radius: 12px;
+    padding: 11px 12px;
+  }
+
+  .lucky-cell.full { grid-column: 1 / -1; }
+  .lucky-cell span { display: block; font-size: 11px; color: var(--text-muted); }
+  .lucky-cell strong { display: block; margin-top: 4px; font-size: 14px; color: var(--text); }
+
+  .swatch-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 6px;
+  }
+
+  .swatch {
+    flex-shrink: 0;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.25);
+  }
+
+  .swatch-meta { font-size: 11px; color: var(--text-muted); line-height: 1.5; }
+  .swatch-meta b { display: block; font-size: 13px; color: var(--text); font-weight: 700; }
+
+  @media (min-width: 560px) {
+    .zodiac-grid { grid-template-columns: repeat(6, 1fr); }
+    .lball { font-size: 20px; }
+  }
+
+  @media (min-width: 680px) {
+    .dream-list { grid-template-columns: 1fr 1fr; align-items: start; }
+    .tab-btn { flex: 1 1 auto; font-size: 13.5px; padding: 11px 10px; }
+  }
+
+  @media (max-width: 360px) {
+    .lball { font-size: 15px; }
+    .tab-btn { font-size: 11.5px; padding: 9px 4px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="moon-mark" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10Z" stroke="#e6b86a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="16.5" cy="6.5" r="1.2" fill="#e6b86a"/>
+      </svg>
+    </div>
+    <h1>청월당</h1>
+    <p class="subtitle">사주 오행 · 띠별 운세 · 꿈해몽 · 원카드 타로</p>
+  </header>
+
+  <!-- ==========================================================================
+       [광고 슬롯 1 · 상단 배너]  카카오 애드핏 전용 자리입니다.
+       광고단위가 승인되면 아래 주석을 풀고 data-ad-unit 값을 발급받은 값으로 바꿔 주세요.
+
+       <div class="ad-slot" id="ad-top">
+         <ins class="kakao_ad_area" style="display:none;" data-ad-unit="DAN-XXXXXXXXXXXX"
+              data-ad-width="320" data-ad-height="100"></ins>
+         <script type="text/javascript" src="//t1.daumcdn.net/kas/static/ba.min.js" async></script>
+       </div>
+
+       ※ 애드핏은 320x100 / 320x50 / 728x90 중 고른 크기로 광고단위를 만듭니다.
+       ※ 승인 전에는 이 자리에 아무 문구도 표시하지 않습니다.
+       ========================================================================== -->
+
+  <!-- ===== 탭 (2026-12-12 데일리 코너 3개 추가) ===== -->
+  <div class="tabs">
+    <button type="button" class="tab-btn active" onclick="switchTab('saju', this)">🔮 사주</button>
+    <button type="button" class="tab-btn" onclick="switchTab('tarot', this)">🃏 타로</button>
+    <button type="button" class="tab-btn" onclick="switchTab('daily', this)">✨ 오늘의 운세</button>
+    <button type="button" class="tab-btn" onclick="switchTab('dream', this)">🌙 꿈해몽</button>
+    <button type="button" class="tab-btn" onclick="switchTab('lucky', this)">🔢 행운 번호</button>
+  </div>
+
+  <!-- SAJU PANEL -->
+  <section id="panel-saju" class="panel active">
+    <div class="card">
+      <h2 class="card-title">사주 정보 입력</h2>
+      <div class="form-grid">
+        <div class="field">
+          <label for="birthDate">생년월일 (양력)</label>
+          <input type="date" id="birthDate" value="1996-05-15" />
+        </div>
+        <div class="field">
+          <label for="birthTime">태어난 시간</label>
+          <select id="birthTime">
+            <option value="unknown">모름</option>
+            <option value="0">자시 (23:30~01:29)</option>
+            <option value="1">축시 (01:30~03:29)</option>
+            <option value="2">인시 (03:30~05:29)</option>
+            <option value="3">묘시 (05:30~07:29)</option>
+            <option value="4">진시 (07:30~09:29)</option>
+            <option value="5">사시 (09:30~11:29)</option>
+            <option value="6">오시 (11:30~13:29)</option>
+            <option value="7">미시 (13:30~15:29)</option>
+            <option value="8">신시 (15:30~17:29)</option>
+            <option value="9">유시 (17:30~19:29)</option>
+            <option value="10">술시 (19:30~21:29)</option>
+            <option value="11">해시 (21:30~23:29)</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label>성별</label>
+          <div class="seg">
+            <button type="button" class="seg-btn active" id="g-m" onclick="setGender('M')">남성</button>
+            <button type="button" class="seg-btn" id="g-f" onclick="setGender('F')">여성</button>
+          </div>
+        </div>
+      </div>
+      <button type="button" class="primary-btn" onclick="runSaju()">오늘의 사주 운세 보기</button>
+    </div>
+
+    <div id="sajuResult" class="card" style="display:none;">
+      <h2 class="card-title">
+        <span>오늘의 사주 풀이</span>
+        <span id="zodiacBadge" style="font-size:12px; color:var(--jade); font-family:inherit;"></span>
+      </h2>
+
+      <div class="iljin-strip">
+        <div class="iljin-line" id="iljinLine">오늘 일진: —</div>
+        <div class="iljin-sub" id="iljinSub"></div>
+      </div>
+
+      <div class="pillar-row" id="pillars"></div>
+      <p class="pillar-note" id="pillarNote"></p>
+
+      <div class="score-box">
+        <div>
+          <div style="font-size:11px; color:var(--text-muted);">오늘의 총운</div>
+          <div class="score-num" id="totalScore">86점</div>
+        </div>
+        <div class="score-desc" id="totalSummary"></div>
+      </div>
+      <div class="basis-row" id="basisRow"></div>
+
+      <div style="font-size:12px; color:var(--text-muted); font-weight:600;">오행 기운 분포</div>
+      <div class="oheng-list" id="ohengList"></div>
+      <p class="oheng-note" id="ohengNote"></p>
+
+      <div class="cat-grid" id="catGrid"></div>
+
+      <div class="lucky-strip" id="luckyStrip"></div>
+
+      <!-- ===== 행운 아이템 · 쿠팡파트너스 제휴 슬롯 =====
+           링크는 운영자 계정(AF6385840) 단축링크입니다.
+           상품 풀은 아래 스크립트의 PRODUCTS 배열에서 관리합니다.
+           (상품을 추가·교체할 때는 배열 항목만 고치면 화면 추천 카드에 반영됩니다.) -->
+      <div class="aff-card">
+        <div class="aff-head">
+          <span>🛍️ 오늘의 행운 아이템</span>
+          <span>쿠팡 파트너스</span>
+        </div>
+        <div class="aff-body" id="luckyItemText"></div>
+        <div class="aff-links" id="affFeatured"></div>
+        <p class="aff-notice">
+          이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br />
+          표시 가격·할인율은 2026년 12월 12일 기준이며, 실제 결제 가격과 다를 수 있습니다.
+        </p>
+      </div>
+      <p class="calc-note">연주는 입춘, 월주는 절입일을 기준으로 삼는 만세력 방식이고, 오늘 일진은 한국시간(KST) 기준으로 계산했어요.</p>
+    </div>
+  </section>
+
+  <!-- TAROT PANEL -->
+  <section id="panel-tarot" class="panel">
+    <div class="card">
+      <h2 class="card-title">오늘의 원카드 타로</h2>
+      <div class="field">
+        <label for="tarotTopic">지금 가장 궁금한 주제</label>
+        <select id="tarotTopic">
+          <option value="금전·재물">💰 금전 · 재물운</option>
+          <option value="연애·인간관계">💘 연애 · 인간관계</option>
+          <option value="일·학업·진로">💼 일 · 학업 · 진로</option>
+          <option value="오늘의 조언">✨ 오늘 하루 핵심 조언</option>
+        </select>
+      </div>
+      <p style="font-size:13px; color:var(--text-muted); margin:12px 0 4px;">
+        마음속으로 질문을 떠올리고 아래 3장 중 끌리는 카드를 한 장 터치하세요.
+      </p>
+      <div class="tarot-deck">
+        <button type="button" class="tarot-pick" onclick="pickTarot(0, this)">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" stroke="#e6b86a" stroke-width="1.5"/></svg>
+          <span>I. 직관</span>
+        </button>
+        <button type="button" class="tarot-pick" onclick="pickTarot(1, this)">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="7" stroke="#e6b86a" stroke-width="1.5"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3" stroke="#e6b86a" stroke-width="1.5"/></svg>
+          <span>II. 흐름</span>
+        </button>
+        <button type="button" class="tarot-pick" onclick="pickTarot(2, this)">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M18 13.5A6.5 6.5 0 0 1 9.5 5a6.5 6.5 0 1 0 8.5 8.5Z" stroke="#e6b86a" stroke-width="1.5"/></svg>
+          <span>III. 결실</span>
+        </button>
+      </div>
+
+      <div id="tarotResult" class="tarot-result" style="display:none;"></div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ✨ 오늘의 운세 (띠별 · 일진)  — 2026-12-12 추가
+       오늘 일진은 한국시간(KST) 기준으로 new Date()에서 자동 계산하고,
+       띠별 점수·문구는 「오늘 날짜 + 띠」 시드로 정해져 같은 날에는 같은 운세가 나온다.
+       ========================================================================== -->
+  <section id="panel-daily" class="panel">
+    <div class="card">
+      <h2 class="card-title"><span>✨ 오늘의 운세</span><span class="mini-tag" id="dailyDaysLeft"></span></h2>
+
+      <div class="daily-hero">
+        <div class="dh-top" id="dailyDateLine">오늘 날짜를 불러오는 중…</div>
+        <div class="dh-iljin" id="dailyIljin">—</div>
+        <div class="dh-sub" id="dailyIljinSub"></div>
+        <div class="dh-oheng" id="dailyOhengRow"></div>
+      </div>
+
+      <p class="section-hint">내 띠를 고르면 오늘 하루의 기운을 띠별로 풀어 드려요. 생년월일을 넣어 두면 그 띠로 자동 선택됩니다.</p>
+      <div class="zodiac-grid" id="zodiacGrid" role="group" aria-label="띠 선택"></div>
+    </div>
+
+    <div class="card" id="dailyResultCard">
+      <h2 class="card-title"><span id="dailyZodiacTitle">띠를 골라 주세요</span><span class="mini-tag" id="dailyZodiacTag"></span></h2>
+
+      <div class="score-box">
+        <div>
+          <div class="mini-label">오늘의 총운</div>
+          <div class="score-num" id="dailyScore">—</div>
+        </div>
+        <div class="score-desc" id="dailySummary">띠를 고르면 오늘의 총운이 나타납니다.</div>
+      </div>
+
+      <div class="gauge-wrap">
+        <div class="gauge-bg"><div class="gauge-bar" id="dailyGauge"></div></div>
+        <span class="gauge-note" id="dailyGaugeNote"></span>
+      </div>
+
+      <div class="basis-row" id="dailyBasis"></div>
+      <div class="cat-grid" id="dailyCats"></div>
+
+      <div class="rx-box" id="dailyRx"><b>오늘의 처방</b> — 띠를 고르면 오늘 챙길 한 가지를 알려 드려요.</div>
+
+      <div class="lucky-strip" id="dailyLucky"></div>
+
+      <div class="aff-card">
+        <div class="aff-head">
+          <span>🛍️ 이 띠의 오늘 행운 아이템</span>
+          <span>쿠팡 파트너스</span>
+        </div>
+        <div class="aff-body" id="dailyItemText"></div>
+        <div class="aff-links" id="dailyItemLinks"></div>
+        <p class="aff-notice">
+          이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br />
+          표시 가격·할인율은 2026년 12월 12일 기준이며, 실제 결제 가격과 다를 수 있습니다.
+        </p>
+      </div>
+      <p class="calc-note">띠별 운세는 오늘의 일진과 각 띠의 지지(地支)가 맺는 합·충 관계에 날짜 시드를 더해 풀어낸 결과예요.</p>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       🌙 꿈해몽 사전  — 2026-12-12 추가
+       검색어는 제목·키워드·해석 본문을 모두 훑고, 카테고리 칩과 함께 걸러 쓴다.
+       ========================================================================== -->
+  <section id="panel-dream" class="panel">
+    <div class="card">
+      <h2 class="card-title"><span>🌙 꿈해몽 사전</span><span class="mini-tag" id="dreamTotal">—</span></h2>
+      <div class="dream-search">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" id="dreamSearch" placeholder="꿈 키워드로 찾기 (예: 돼지, 이빨, 바다)" autocomplete="off" aria-label="꿈해몽 검색어" />
+      </div>
+      <div class="chips" id="dreamChips" role="group" aria-label="꿈 카테고리"></div>
+      <p class="section-hint" id="dreamCount">전체 꿈풀이를 보여 드려요.</p>
+    </div>
+
+    <div class="dream-list" id="dreamList"></div>
+  </section>
+
+  <!-- ==========================================================================
+       🔢 오늘의 행운 번호 · 컬러 · 방위  — 2026-12-12 추가
+       오늘 날짜(+닉네임·생년월일)를 시드로 삼아 같은 조건이면 같은 결과가 나온다.
+       ========================================================================== -->
+  <section id="panel-lucky" class="panel">
+    <div class="card">
+      <h2 class="card-title"><span>🔢 오늘의 행운 번호</span><span class="mini-tag" id="luckyDateTag"></span></h2>
+      <p class="section-hint" id="luckyIntro">오늘의 기운을 숫자·색·방위로 뽑아 드려요. 닉네임이나 생년월일을 넣으면 그 기운까지 섞여요.</p>
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="luckyNick">닉네임 (선택)</label>
+          <input type="text" id="luckyNick" maxlength="12" placeholder="예: 달빛" autocomplete="off" />
+        </div>
+        <div class="field">
+          <label for="luckyBirth">생년월일 (선택)</label>
+          <input type="date" id="luckyBirth" />
+        </div>
+      </div>
+
+      <button type="button" class="primary-btn" onclick="drawLuckyNumbers()">오늘의 기운 뽑기</button>
+
+      <div class="lucky-result" id="luckyResult" style="display:none;">
+        <div class="lucky-balls" id="luckyBalls"></div>
+        <div class="lucky-grid">
+          <div class="lucky-cell full">
+            <span>오늘의 행운 컬러</span>
+            <div class="swatch-row">
+              <div class="swatch" id="luckySwatch"></div>
+              <div class="swatch-meta" id="luckyColorMeta"></div>
+            </div>
+          </div>
+          <div class="lucky-cell">
+            <span>행운의 방위</span>
+            <strong id="luckyDir">—</strong>
+          </div>
+          <div class="lucky-cell">
+            <span>행운의 시간</span>
+            <strong id="luckyTime">—</strong>
+          </div>
+          <div class="lucky-cell full">
+            <span>오늘 피해야 할 것</span>
+            <strong id="luckyAvoid">—</strong>
+          </div>
+        </div>
+        <div class="aff-card" style="margin-top:14px;">
+          <div class="aff-head">
+            <span>🛍️ 오늘의 기운에 맞춘 행운 아이템</span>
+            <span>쿠팡 파트너스</span>
+          </div>
+          <div class="aff-body" id="luckyNumItemText"></div>
+          <div class="aff-links" id="luckyNumItemLinks"></div>
+          <p class="aff-notice">
+            이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br />
+            표시 가격·할인율은 2026년 12월 12일 기준이며, 실제 결제 가격과 다를 수 있습니다.
+          </p>
+        </div>
+        <p class="rx-box" id="luckyLine" style="margin-top:12px;"></p>
+        <p class="calc-note">
+          행운 번호는 1~45 중 서로 다른 6개를 뽑은 것으로, 오늘 날짜와 입력한 닉네임·생년월일을 시드로 계산해요.
+          같은 날 같은 조건이면 같은 번호가 나오고, 날짜가 바뀌면 새로 뽑힙니다. 재미로만 즐겨 주세요.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       [광고 슬롯 2 · 하단 배너]  카카오 애드핏 전용 자리입니다.
+       광고단위가 승인되면 아래 주석을 풀고 data-ad-unit 값을 발급받은 값으로 바꿔 주세요.
+
+       <div class="ad-slot" id="ad-bottom">
+         <ins class="kakao_ad_area" style="display:none;" data-ad-unit="DAN-XXXXXXXXXXXX"
+              data-ad-width="320" data-ad-height="100"></ins>
+         <script type="text/javascript" src="//t1.daumcdn.net/kas/static/ba.min.js" async></script>
+       </div>
+
+       ※ 모바일 고정 하단 배너를 쓰려면 감싼 div에 position:fixed 를 주면 됩니다.
+       ========================================================================== -->
+
+  <div class="share-row">
+    <button type="button" class="primary-btn share-btn" onclick="sharePage()">🔗 공유하기 · 링크 복사</button>
+    <p class="share-hint">친구에게 링크를 보내면 카드 미리보기로 뜹니다.</p>
+  </div>
+
+  <p class="disclaimer">
+    <strong>안내</strong> — 청월당의 사주·타로·꿈해몽 풀이는 <strong>재미와 참고를 위한 오락 콘텐츠</strong>입니다.
+    의학적·법적·금전적 판단의 근거로 사용하지 마시고, 중요한 결정은 전문가와 상담하세요.
+    입력한 생년월일·시간은 서버로 전송되지 않고 <strong>이용자의 브라우저에만</strong> 저장됩니다.
+  </p>
+
+  <!-- ==========================================================================
+       운세 가이드 · 자주 묻는 질문 · 이용안내 · 개인정보처리방침
+       ========================================================================== -->
+  <section class="guide" id="guide">
+    <div class="guide-head">
+      <h2>청월당 운세 가이드</h2>
+      <p>사주와 타로를 처음 보는 분도 결과를 제대로 읽을 수 있도록 기초 개념과 이용 안내를 정리했습니다.</p>
+      <nav class="guide-nav">
+        <a href="#guide-saju">사주·오행 읽기</a>
+        <a href="#guide-sipseong">십성·합충</a>
+        <a href="#guide-tarot">타로 가이드</a>
+        <a href="#guide-faq">자주 묻는 질문</a>
+        <a href="#guide-policy">이용안내·개인정보</a>
+      </nav>
+    </div>
+
+    <!-- 1. 사주와 오행 -->
+    <article class="guide-card" id="guide-saju">
+      <h3>사주(四柱)와 오행(五行) 읽는 법</h3>
+      <p>
+        사주는 태어난 <strong>연·월·일·시</strong>를 각각 두 글자로 적어 네 기둥을 세운 것입니다.
+        위쪽 글자를 <strong>천간</strong>(갑·을·병·정·무·기·경·신·임·계 10개), 아래쪽 글자를
+        <strong>지지</strong>(자·축·인·묘·진·사·오·미·신·유·술·해 12개)라고 부르고, 둘을 짝지으면
+        60갑자가 만들어집니다. 청월당은 <strong>만세력 방식</strong>으로 연주는 입춘, 월주는 절입일을
+        기준으로 계산하기 때문에, 1월 1일이 아니라 봄이 시작되는 절기를 새해로 봅니다.
+      </p>
+      <p>
+        네 기둥 중 <strong>태어난 날의 위쪽 글자(일간)</strong>가 사주에서 ‘나’를 뜻합니다.
+        나머지 글자들은 모두 이 일간과의 관계로 읽습니다. 오늘의 운세도 같은 방식으로,
+        내 일간과 오늘의 일진이 어떤 관계를 맺는지로 풀이합니다.
+      </p>
+
+      <h4>다섯 기운, 오행</h4>
+      <p>
+        세상의 기운을 목(木)·화(火)·토(土)·금(金)·수(水) 다섯 가지로 나눈 것이 오행입니다.
+        사주에 다섯 기운이 고르게 있으면 균형이 잡혔다고 보고, 한쪽으로 치우치면 그 자리를
+        채워 주는 색·소품·습관을 함께 제안합니다.
+      </p>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead>
+            <tr><th>오행</th><th>기운과 성질</th><th>이럴 때 채우면 좋아요</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>목(木)</td><td>성장·시작·기획</td><td>새 일을 벌이거나 계획을 세울 때 · 초록 계열</td></tr>
+            <tr><td>화(火)</td><td>열정·표현·확산</td><td>발표·홍보처럼 드러내는 일을 할 때 · 붉은 계열</td></tr>
+            <tr><td>토(土)</td><td>안정·중재·중심</td><td>정리·저축·관계 조율이 필요할 때 · 노란 계열</td></tr>
+            <tr><td>금(金)</td><td>결단·정리·규칙</td><td>마무리·정산·선택이 필요할 때 · 흰 계열</td></tr>
+            <tr><td>수(水)</td><td>지혜·유연·저장</td><td>공부·회복·아이디어가 필요할 때 · 검은·푸른 계열</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4>상생과 상극</h4>
+      <ul>
+        <li><strong>상생</strong> — 목생화 · 화생토 · 토생금 · 금생수 · 수생목. 앞의 기운이 뒤의 기운을 키워 줍니다.</li>
+        <li><strong>상극</strong> — 목극토 · 토극수 · 수극화 · 화극금 · 금극목. 앞의 기운이 뒤의 기운을 누릅니다.</li>
+      </ul>
+      <p>
+        상극은 나쁜 것이 아니라 <strong>서로를 다스려 균형을 만드는 힘</strong>입니다. 그래서 청월당은
+        부족한 기운을 ‘모자란 것’으로만 보지 않고, 그 기운이 들어오는 날을 좋은 날로도 읽습니다.
+      </p>
+
+      <h4>오늘의 행운 아이템은 이렇게 골라요</h4>
+      <p>
+        결과 화면의 <strong>오늘의 행운 아이템</strong>은 내 사주에서 가장 부족한 오행과 오늘 일진을 함께 보고,
+        그 기운을 채워 줄 상품 2가지를 골라 보여 드립니다. 날짜가 바뀌면 추천 상품과 문구도 매일 새로 바뀝니다.
+        타로 탭에서 카드를 뽑으면 결과 아래에 <strong>타로가 전하는 행운 아이템</strong>도 함께 나오는데,
+        이때는 뽑힌 카드의 기운과 그 기운이 이어지는 오행에서 하나씩 고르고, 사주 결과에 나온 상품과는 겹치지 않게 합니다.
+        표시된 가격은 기준일 시점의 판매가라서 쿠팡에서 실시간으로 달라질 수 있고,
+        링크를 통해 구매가 이루어지면 운영자에게 일정액의 수수료가 지급됩니다.
+      </p>
+    </article>
+
+    <!-- 2. 십성과 합충 -->
+    <article class="guide-card" id="guide-sipseong">
+      <h3>십성(十星)과 합(合)·충(沖) 기초</h3>
+      <p>
+        <strong>십성</strong>은 내 일간과 다른 글자의 오행·음양 관계를 다섯 묶음, 열 가지 이름으로 나눈 것입니다.
+        결과 화면의 기둥 아래에 적히는 이름이 바로 이 십성이고, 오늘의 총운도 오늘 일진이 어떤 십성으로
+        들어오는지에서 출발합니다.
+      </p>
+      <ul>
+        <li><strong>비겁(比劫)</strong> 비견·겁재 — 나와 같은 기운. 자아, 동료, 경쟁, 추진력.</li>
+        <li><strong>식상(食傷)</strong> 식신·상관 — 내가 낳는 기운. 표현, 재능, 생산, 말과 글.</li>
+        <li><strong>재성(財星)</strong> 편재·정재 — 내가 다루는 기운. 재물, 성과, 현실 감각.</li>
+        <li><strong>관성(官星)</strong> 편관·정관 — 나를 누르는 기운. 책임, 규율, 직장, 평가.</li>
+        <li><strong>인성(印星)</strong> 편인·정인 — 나를 돕는 기운. 배움, 보호, 휴식, 문서.</li>
+      </ul>
+
+      <h4>합과 충</h4>
+      <p>
+        지지끼리는 서로 끌어당기거나(합) 부딪히는(충) 관계를 맺습니다. 오늘의 지지가 내 일지와
+        어떤 관계인지에 따라 사람·일정 운이 달라집니다.
+      </p>
+      <ul>
+        <li><strong>육합</strong> — 자축 · 인해 · 묘술 · 진유 · 사신 · 오미. 일이 부드럽게 이어지고 인연이 붙는 흐름.</li>
+        <li><strong>충</strong> — 자오 · 축미 · 인신 · 묘유 · 진술 · 사해. 마찰과 변동이 생기기 쉬워 일정에 여유를 두는 게 좋습니다.</li>
+      </ul>
+
+      <h4>총운 점수는 이렇게 계산합니다</h4>
+      <p>
+        재물·일·대인·컨디션 네 가지 기본 점수에 <strong>오늘 일진의 십성</strong>, <strong>부족한 오행 보완</strong>,
+        <strong>합·충 여부</strong>를 더하고 빼서 55점에서 97점 사이로 정리합니다. 점수가 낮게 나오는 날은
+        나쁜 날이 아니라 <strong>무리하지 않고 회복에 쓰기 좋은 날</strong>로 보시면 됩니다.
+      </p>
+      <ul>
+        <li><strong>85점 이상</strong> — 흐름을 크게 타기 좋은 날. 미뤄 둔 일을 밀어붙여 보세요.</li>
+        <li><strong>70점대</strong> — 무난한 날. 하던 일을 꾸준히 이어 가기 좋습니다.</li>
+        <li><strong>62점 이하</strong> — 속도를 줄이는 날. 큰 결정은 하루 미루고 컨디션을 챙기세요.</li>
+      </ul>
+      <p>
+        만세력 계산은 1900년부터 2100년까지의 절기표를 기준으로 하며, 오늘 일진은 한국시간(KST)으로
+        자정에 새로 바뀝니다.
+      </p>
+    </article>
+
+    <!-- 3. 타로 가이드 -->
+    <article class="guide-card" id="guide-tarot">
+      <h3>원카드 타로, 이렇게 읽어요</h3>
+      <p>
+        원카드 타로는 카드 한 장으로 오늘의 메시지를 받는 가장 간단한 방식입니다. 청월당은
+        <strong>메이저 아르카나 7장</strong>(바보 · 마법사 · 여황제 · 전차 · 운명의 수레바퀴 · 별 · 태양) 중에서
+        한 장을 뽑습니다. 정답을 맞히는 점술이 아니라, 오늘 하루를 한 번 돌아보게 하는 거울로 쓰세요.
+      </p>
+
+      <h4>세 장의 자리</h4>
+      <ul>
+        <li><strong>I. 직관</strong> — 지금 마음이 먼저 반응하는 쪽. 고민을 정리할 때 택해 보세요.</li>
+        <li><strong>II. 흐름</strong> — 일이 굴러가는 방향. 진행 중인 일의 속도를 볼 때 좋습니다.</li>
+        <li><strong>III. 결실</strong> — 오늘 하루가 남기는 것. 저녁에 돌아보며 택해 보세요.</li>
+      </ul>
+
+      <h4>정방향과 역방향</h4>
+      <p>
+        같은 카드라도 <strong>정방향</strong>은 기운이 자연스럽게 흐르는 상태로, <strong>역방향</strong>은 그 기운이
+        조금 막혀 있거나 지나치게 쓰이고 있다는 뜻으로 읽습니다. 역방향이 나왔다고 나쁜 일이 생기는 것은 아니고,
+        <strong>한 번 더 살펴볼 지점</strong>을 알려 주는 신호입니다.
+      </p>
+
+      <h4>주제별 포인트</h4>
+      <ul>
+        <li><strong>금전·재물</strong> — 들어오는 돈보다 새는 돈을 먼저 보세요. 지출 습관이 카드에 그대로 드러납니다.</li>
+        <li><strong>연애·인간관계</strong> — 상대의 마음을 추측하기보다 내가 먼저 건넨 말과 태도를 돌아보세요.</li>
+        <li><strong>일·학업·진로</strong> — 오늘 할 수 있는 가장 작은 한 걸음을 카드에서 찾아보세요.</li>
+        <li><strong>오늘의 조언</strong> — 하루 전체를 한 문장으로 정리한 카드입니다. 아침에 뽑으면 좋습니다.</li>
+      </ul>
+      <p>
+        뽑은 카드는 브라우저에 저장되어 다시 들어와도 마지막 카드가 보입니다. 다시 뽑으면 새로운 카드가 나올 수 있으니,
+        기억하고 싶은 카드는 화면을 캡처해 두세요.
+      </p>
+    </article>
+
+    <!-- 4. FAQ -->
+    <article class="guide-card" id="guide-faq">
+      <h3>자주 묻는 질문</h3>
+
+      <details class="faq-item">
+        <summary>생년월일과 태어난 시간은 어디에 저장되나요?</summary>
+        <div class="faq-body">
+          입력한 값은 <strong>서버로 전송되지 않습니다.</strong> 사주 계산은 모두 이용자의 브라우저 안에서 이루어지고,
+          값은 브라우저의 저장 공간(로컬 스토리지)에만 남습니다. 브라우저의 인터넷 기록·사이트 데이터를 지우면 함께 사라집니다.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>태어난 시간을 모르면 어떻게 하나요?</summary>
+        <div class="faq-body">
+          ‘모름’을 선택하시면 됩니다. 이때는 연·월·일 세 기둥으로 풀이하고 시주는 계산하지 않습니다.
+          시간을 넣으면 네 기둥으로 풀이가 넓어지고, 시주의 십성까지 함께 볼 수 있습니다.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>음력 생일인데 그대로 넣어도 되나요?</summary>
+        <div class="faq-body">
+          청월당은 <strong>양력 기준</strong>으로 계산합니다. 음력 생일은 양력으로 바꾼 날짜를 넣어 주세요.
+          절기 경계(입춘·절입일)에 걸친 날짜라면 하루 차이로 연주나 월주가 달라질 수 있습니다.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>같은 날 다시 보면 결과가 같은가요?</summary>
+        <div class="faq-body">
+          사주 운세는 오늘의 일진을 기준으로 계산하므로 <strong>하루 동안 같은 결과</strong>가 나옵니다.
+          자정(한국시간)이 지나 일진이 바뀌면 내용도 새로 바뀝니다. 타로는 카드를 다시 뽑으면 다른 카드가 나올 수 있습니다.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>총운 점수는 어떻게 계산되나요?</summary>
+        <div class="faq-body">
+          오늘 일진이 내 일간에 어떤 십성으로 들어오는지에 따른 기본 점수에, 부족한 오행을 오늘이 채워 주는지,
+          내 일지와 오늘 지지가 합인지 충인지를 더하고 빼서 계산합니다. 결과 화면의 <strong>점수 근거 칩</strong>에서
+          어떤 요소가 반영됐는지 확인할 수 있습니다.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>띠별 오늘의 운세는 어떻게 정해지나요?</summary>
+        <div class="faq-body">
+          오늘 일진의 지지(地支)와 열두 띠의 지지가 <strong>육합·삼합·충</strong> 중 무엇을 이루는지를 먼저 보고,
+          거기에 오늘 날짜와 띠를 섞은 값으로 점수와 문구를 정합니다. 그래서 <strong>같은 날에는 같은 띠의 결과가 같고</strong>,
+          날짜가 바뀌면 새로 계산됩니다. 사주 화면의 내 일간 풀이와 함께 보면 더 재미있습니다.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>꿈해몽은 어떤 기준으로 정리했나요?</summary>
+        <div class="faq-body">
+          예로부터 전해 내려오는 <strong>민간 해몽과 상징</strong>을 바탕으로 정리한 오락 콘텐츠입니다.
+          같은 꿈도 그날의 마음 상태에 따라 다르게 느껴지니, 해석은 참고로만 보고 <strong>오늘의 처방</strong> 한 줄을
+          챙기는 정도로 가볍게 즐겨 주세요.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>행운 번호로 로또를 사도 되나요?</summary>
+        <div class="faq-body">
+          1~45 가운데 서로 다른 6개를 <strong>오늘 날짜와 닉네임·생년월일</strong>을 섞어 뽑은 재미용 숫자입니다.
+          당첨을 보장하지 않고, 같은 날 같은 조건이면 같은 번호가 나옵니다. 구매는 본인의 판단과 책임으로 해 주세요.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>완전히 무료인가요? 회원가입이 필요한가요?</summary>
+        <div class="faq-body">
+          사주·오늘 운세·원카드 타로 모두 무료이며 회원가입도 없습니다. 앱 설치나 결제 정보 입력도 필요하지 않습니다.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>결과가 실제와 다른 것 같은데요.</summary>
+        <div class="faq-body">
+          청월당의 풀이는 <strong>재미와 참고를 위한 오락 콘텐츠</strong>입니다. 의학·법률·투자 같은 중요한 결정의
+          근거로 쓰지 마시고, 판단이 필요한 일은 전문가와 상담하세요.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>사이트에 광고가 있나요?</summary>
+        <div class="faq-body">
+          운영을 위해 쿠팡 파트너스 제휴 링크(<strong>오늘의 행운 아이템</strong>)를 두고 있고, 카카오 애드핏 광고 게재를 준비하고 있습니다.
+          광고와 제휴 링크를 통해 구매가 이루어지면 운영자에게 일정액의 수수료가 지급될 수 있으며,
+          상품 가격은 이용자에게 달라지지 않습니다.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>휴대폰에서도 잘 보이나요?</summary>
+        <div class="faq-body">
+          네. 화면 폭에 맞춰 배치가 자동으로 바뀌는 반응형 화면이라, 스마트폰·태블릿·PC에서 모두 같은 내용을 볼 수 있습니다.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>결과를 친구에게 보낼 수 있나요?</summary>
+        <div class="faq-body">
+          화면 아래 <strong>공유하기</strong> 버튼을 누르면 사이트 주소가 복사됩니다. 카카오톡·메시지에 붙여넣으면
+          미리보기 카드와 함께 전달됩니다. 친구의 생년월일은 친구가 직접 입력해야 합니다.
+        </div>
+      </details>
+    </article>
+
+    <!-- 5. 이용안내 · 개인정보처리방침 -->
+    <article class="guide-card" id="guide-policy">
+      <h3>이용안내</h3>
+      <ul>
+        <li><strong>서비스</strong> — 만세력(절기) 기준 사주 네 기둥과 오행 분포, 오늘 일진(십성·합충) 풀이, 원카드 타로, 12띠별 오늘의 운세, 꿈해몽 사전, 오늘의 행운 번호·컬러·방위를 제공합니다.</li>
+        <li><strong>이용료</strong> — 전부 무료입니다. 회원가입과 로그인이 없습니다.</li>
+        <li><strong>업데이트</strong> — 오늘의 운세는 한국시간 자정에 새 일진으로 바뀝니다.</li>
+        <li><strong>콘텐츠 성격</strong> — 오락과 참고를 위한 콘텐츠이며, 의료·법률·금전적 판단의 근거가 아닙니다.</li>
+        <li><strong>제휴·광고</strong> — 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다. 카카오 애드핏 광고는 승인 후 게재됩니다.</li>
+        <li><strong>저작권</strong> — 사이트의 글·화면 구성·계산 로직은 청월당에 있으며, 무단 복제·재배포할 수 없습니다.</li>
+        <li><strong>문의</strong> — 유튜브 <strong>@cheongwoldang</strong> 채널 댓글로 남겨 주세요.</li>
+      </ul>
+
+      <h3 style="margin-top:20px;">개인정보처리방침</h3>
+      <p>청월당은 이용자의 개인정보를 소중히 다루며, 아래와 같이 처리 방침을 알려 드립니다. (시행일 2026년 12월 8일)</p>
+      <ol>
+        <li><strong>수집하는 개인정보</strong> — 회원가입이 없어 이름·연락처·주민등록번호·이메일 등을 수집하지 않습니다.</li>
+        <li><strong>입력값의 처리</strong> — 생년월일·태어난 시간·성별은 <strong>서버로 전송되거나 저장되지 않으며</strong>, 이용자의 브라우저 안에서만 사주 계산에 쓰입니다.</li>
+        <li><strong>브라우저 저장</strong> — 다시 방문했을 때 같은 화면을 보여 드리기 위해 입력값과 마지막 타로 카드를 이용자의 브라우저(로컬 스토리지)에 저장합니다. 브라우저의 사이트 데이터를 지우면 즉시 삭제됩니다.</li>
+        <li><strong>제3자 제공</strong> — 이용자의 개인정보를 제3자에게 제공하거나 판매하지 않습니다.</li>
+        <li><strong>외부 서비스</strong> — 글꼴(Google Fonts·jsDelivr)을 불러오고, 쿠팡 파트너스 링크와 애드핏 광고를 통해 접속 기록·쿠키가 생성될 수 있습니다. 이때도 입력한 생년월일·시간은 전달되지 않습니다.</li>
+        <li><strong>이용자의 권리</strong> — 언제든지 브라우저 설정에서 저장된 데이터를 삭제할 수 있습니다.</li>
+        <li><strong>문의처</strong> — 별도 개인정보를 수집·저장하지 않는 무료 웹 서비스입니다. 개인정보 관련 문의는 유튜브 <strong>@cheongwoldang</strong> 채널 댓글로 받습니다.</li>
+      </ol>
+      <p class="guide-meta">
+        본 방침은 2026년 12월 8일부터 적용됩니다. 내용이 바뀌면 이 페이지에 먼저 알립니다.
+      </p>
+    </article>
+  </section>
+
+
+  <p class="copyright">© 2026 청월당 · CHEONGWOLDANG</p>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  /* ============================================================
+     청월당 사주 계산 엔진
+     만세력(절기) 기준 연·월·일·시주 + 오늘 일진 + 십성(十星) +
+     오행 보완(용신) + 지지 육합·충 판정 + 총운 합산
+     ============================================================ */
+  const STEMS = ["갑", "을", "병", "정", "무", "기", "경", "신", "임", "계"];
+  const STEM_HAN = ["甲", "乙", "丙", "丁", "戊", "己", "庚", "辛", "壬", "癸"];
+  const BRANCHES = ["자", "축", "인", "묘", "진", "사", "오", "미", "신", "유", "술", "해"];
+  const BRANCH_HAN = ["子", "丑", "寅", "卯", "辰", "巳", "午", "未", "申", "酉", "戌", "亥"];
+  const ZODIACS = ["쥐띠", "소띠", "호랑이띠", "토끼띠", "용띠", "뱀띠", "말띠", "양띠", "원숭이띠", "닭띠", "개띠", "돼지띠"];
+  const OHENG_NAMES = ["목(木)", "화(火)", "토(土)", "금(金)", "수(水)"];
+  const OHENG_KEYS = ["목", "화", "토", "금", "수"];
+  const OHENG_COLORS = ["#6dd3b3", "#e57a8a", "#e6b86a", "#d8dce6", "#7aa8ff"];
+  const STEM_OHENG = [0, 0, 1, 1, 2, 2, 3, 3, 4, 4];      // 0목 1화 2토 3금 4수
+  const BRANCH_OHENG = [4, 2, 0, 0, 2, 1, 1, 2, 3, 3, 2, 4];
+  const BRANCH_MAIN_STEM = [9, 5, 0, 1, 4, 2, 3, 5, 6, 7, 4, 8]; // 지지 지장간 본기
+  const SIJI_LABELS = ["자시", "축시", "인시", "묘시", "진시", "사시", "오시", "미시", "신시", "유시", "술시", "해시"];
+  const YUKHAP = [[0, 1], [2, 11], [3, 10], [4, 9], [5, 8], [6, 7]];  // 자축 인해 묘술 진유 사신 오미
+  const CHUNG = [[0, 6], [1, 7], [2, 8], [3, 9], [4, 10], [5, 11]];   // 자오 축미 인신 묘유 진술 사해
+  /* 계절(월지)에 따른 오행의 힘: 0=왕 1=상 2=휴 3=수 4=사 (작을수록 강함) */
+  const SEASON_RANK = {
+    0: [0, 1, 4, 3, 2],
+    1: [2, 0, 1, 4, 3],
+    2: [4, 3, 2, 0, 1],
+    3: [1, 4, 3, 2, 0],
+    4: [3, 2, 0, 1, 4]
+  };
+
+  const TAROT_CARDS = [
+    { name: "0. 바보 (The Fool)", up: "새로운 시작에 두려움이 없는 날이에요. 가볍게 던진 아이디어가 뜻밖의 기회로 이어집니다.", rev: "충동적인 결정은 한 번만 더 점검하세요. 작은 확인이 손실을 막아줍니다." },
+    { name: "I. 마법사 (The Magician)", up: "지금 가진 재료만으로도 충분히 결과를 만들 수 있어요. 실행력이 돋보이는 하루입니다.", rev: "말만 앞서기 쉬우니 오늘 할 일 1가지만 딱 끝내는 데 집중해 보세요." },
+    { name: "III. 여황제 (The Empress)", up: "풍요와 결실의 기운이 강합니다. 금전·인간관계 모두 부드럽게 풀리는 흐름이에요.", rev: "욕심을 조금 내려놓고 주변 사람과 나누면 오히려 더 크게 돌아옵니다." },
+    { name: "VII. 전차 (The Chariot)", up: "망설이던 일을 밀어붙이기 딱 좋은 날! 속도감 있게 치고 나가면 승산이 있어요.", rev: "방향을 잠깐 확인하고 가세요. 브레이크 없이 달리면 지칠 수 있습니다." },
+    { name: "X. 운명의 수레바퀴 (Wheel of Fortune)", up: "좋은 전환점이 찾아옵니다. 우연히 들어온 연락이나 제안에 귀를 기울여 보세요.", rev: "잠시 흐름이 바뀌는 구간이니 무리한 변화보단 기존 것을 지키는 게 유리해요." },
+    { name: "XVII. 별 (The Star)", up: "희망과 영감이 가득한 카드입니다. 꾸준히 준비해 온 일에서 밝은 조짐이 보여요.", rev: "기대치가 너무 높으면 지칠 수 있어요. 오늘 이룬 작은 성과부터 칭찬해 주세요." },
+    { name: "XIX. 태양 (The Sun)", up: "오늘 최고의 길조! 자신감 있게 움직일수록 주변의 도움과 성과가 따라옵니다.", rev: "작은 오해만 조심하면 전반적으로 밝고 무난한 하루가 될 거예요." }
+  ];
+
+  /* 1900~2100년, 1월부터 12월까지 '월을 여는 12절기'(소한·입춘·경칩·청명·입하·망종·소서·입추·백로·한로·입동·대설)의
+     한국시간(KST) 날짜를 두 자리씩 이어 붙인 표입니다. 연당 24자. */
+  const TERM_START_YEAR = 1900;
+  const TERM_TABLE = "060406050606080808090807060406050606080808090808060506060607080808090808060507060707080909090808070506050606070808090807060406050606080808090808060506060607080808090808060507060707080909090808070506050606070808090807060406050606080808090808060506060606080808090808060507060707080909090808070506050606070808090807060406050606080808090808060506060606080808090808060507060707080909090808070506050606070808090807060406050606080808090808060406050606080808090808060507060607080809090808060506050606070808080807060406050606080808090808060406050606080808090808060506060607080809090808060506050606070808080807060406050606080808090807060406050606080808090808060506060607080809090808060506050606070808080807060406050606080808090807060406050606080808090808060506060607080809090808060506050606070808080707060406050606070808090807060406050606080808090808060506060607080808090808060506050606070808080707060406050606070808090807060406050606080808090808060506060606080808090808060506050606070808080707060406050606070808090807060406050606080808090808060506060606080808090808060506050606070808080707060406050606070808090807060406050606080808090808060506060606080808090808060506050506070808080707060406050606070808090807060406050606080808090808060506050606080808090808060506050506070708080707060406050606070808080807060406050606080808090808060406050606080808090808060505050506070708080707050406050606070808080807060406050606080808090807060406050606080808090808060505050506070708080707050406050606070808080807060406050606070808090807060406050606080808090808060505050506070707080707050406050606070808080807060406050606070808090807060406050606080808090808060505050506070707080707050406050606070808080707060406050606070808090807060406050606080808090808060505050505070707080707050406050606070808080707060406050606070808090807060406050606080808090808060505050505070707080707050406050606070808080707060406050606070808090807060406050606080808090808060505050505070707080707050406050506070708080707060406050606070808090807060406050606080808090808060505040505070707080707050406050506070708080707060406050606070808080807060406050606080808090808060405040505070707080707050405050506070708080707050406050606070808080807060406050606070808090807060405040505070707080707050405050506070708080707050406050606070808080807060406050606070808090807060405040505070707080707050405050506070707080707050406050606070808080807060406050606070808090807060405040505070707080707050405050505070707080707050406050606070808080707060406050606070808090807060405040505070707080707050405050505070707080707050406050606070808080707060406050606070808090807060405040505070707080707050405050505070707080707050406050506070708080707060406050606070808090807060405040505070707080707050405050505070707080707050406050506070708080707060406050606070808080807060405040505070707080707050405040505070707080707050406050506070708080707060406050606070808080807060405040505070707080707050305040505070707080707050405050506070708080707060406050606070808080807060405040505060707080707050305040505070707080707050405050506070707080707050406050606070808080807060405040505060707080706050305040505070707080707050405050505070707080707050406050606070808080807060405040505060707080706050305040505070707080707050405050505070707080707050406050606070808080707060405040505060707080706050305040505070707080707050405050505070707080707050406050606070808080707060405040505060707080706050305040505070707080707050405050505070707080707050406050506070708080707060405040505060707080706050305040505070707080707050405040505070707080707050406050506070708080707060405040505060707070706050305040505070707080707050405040505070707080707050406050506070708080707060405040505060707070706050305040505060707080707050405040505070707080707050405050506070708080707060405040505060707070706050305040505060707080707050305040505070707080707050405050506070707080707050405040505060707070706050305040505060707080706050305040505070707080707050405050505070707080707050405040505060707070706050305040505060707080706050305040505070707080707050405050505070707080707050405040505060707070606050305040505060707080706050305040505070707080707050405050505070707080707050405040405060607070606050305040505060707080706050305040505070707080707050405050505070707080707050405040405060607070606050305040505060707080706050305040505070707080707050405040505070707080707050405040405060607070606050305040505060707070706050305040505060707080707050405040505070707080707050405040405060607070606050305040505060707070706050305040505060707080707050405040505070707080707050404040405060606070606050305040505060707070706050305040505060707080707050305040505070707080707050404040404060606070606040305040505060707070706050305040505060707080707050305040505070707080707050404040404060606070606040305040505060707070706050305040505060707080706050305040505070707080707050405050505070707080707";
+  const S_TERM_MIN = [0, 21208, 42467, 63836, 85337, 107014, 128867, 150921, 173149, 195551, 218072, 240693, 263343, 285989, 308563, 331033, 353350, 375494, 397447, 419210, 440795, 462224, 483532, 504758];
+
+  function pad2(n) { return (n < 10 ? "0" : "") + n; }
+  function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+
+  /* 절기일: 표 범위(1900~2100) 밖이면 근사식으로 계산 */
+  function termDay(year, month) {
+    const idx = (year - TERM_START_YEAR) * 24 + (month - 1) * 2;
+    if (idx >= 0 && idx + 2 <= TERM_TABLE.length) {
+      const v = parseInt(TERM_TABLE.substr(idx, 2), 10);
+      if (!isNaN(v)) return v;
+    }
+    const n = (month - 1) * 2;
+    const ms = 31556925974.7 * (year - 1900) + S_TERM_MIN[n] * 60000 + Date.UTC(1900, 0, 6, 2, 5) + 9 * 3600000;
+    return new Date(ms).getUTCDate();
+  }
+
+  function dayNumber(y, m, d) {
+    return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(2000, 0, 1)) / 86400000);
+  }
+
+  /* 일주: 60갑자 일진 (기준 2000-01-01 = 무오일 계열 오프셋 검증 완료) */
+  function dayPillar(y, m, d) {
+    const n = dayNumber(y, m, d);
+    return { stem: ((n + 4) % 10 + 10) % 10, branch: ((n + 6) % 12 + 12) % 12 };
+  }
+
+  /* 연·월·일주: 연주는 입춘, 월주는 절입일 기준 */
+  function solarPillars(y, m, d) {
+    const ipchun = termDay(y, 2);
+    const sajuYear = (m > 2 || (m === 2 && d >= ipchun)) ? y : y - 1;
+    const yStem = ((sajuYear - 4) % 10 + 10) % 10;
+    const yBranch = ((sajuYear - 4) % 12 + 12) % 12;
+    const mBranch = (d >= termDay(y, m)) ? (m % 12) : ((m - 1) % 12);
+    const mStem = (yStem * 2 + 2 + ((mBranch - 2 + 12) % 12)) % 10;
+    const dp = dayPillar(y, m, d);
+    return {
+      yStem: yStem, yBranch: yBranch,
+      mStem: mStem, mBranch: mBranch,
+      dStem: dp.stem, dBranch: dp.branch,
+      sajuYear: sajuYear
+    };
+  }
+
+  /* 시주: 오서둔법(五鼠遁) — 일간에 따라 시천간이 정해진다 */
+  function hourPillar(dayStem, hourBranch) {
+    return { stem: (dayStem * 2 + hourBranch) % 10, branch: hourBranch };
+  }
+
+  /* 십성 판정: 일간과 대상 천간의 오행 생극·음양 관계 */
+  function tenGod(dayStem, targetStem) {
+    const a = STEM_OHENG[dayStem];
+    const b = STEM_OHENG[targetStem];
+    const samePolarity = (dayStem % 2) === (targetStem % 2);
+    let group, name, han;
+    if (a === b) {
+      group = "비겁"; name = samePolarity ? "비견" : "겁재"; han = samePolarity ? "比肩" : "劫財";
+    } else if (b === (a + 1) % 5) {
+      group = "식상"; name = samePolarity ? "식신" : "상관"; han = samePolarity ? "食神" : "傷官";
+    } else if (b === (a + 2) % 5) {
+      group = "재성"; name = samePolarity ? "편재" : "정재"; han = samePolarity ? "偏財" : "正財";
+    } else if (b === (a + 3) % 5) {
+      group = "관성"; name = samePolarity ? "편관" : "정관"; han = samePolarity ? "偏官" : "正官";
+    } else {
+      group = "인성"; name = samePolarity ? "편인" : "정인"; han = samePolarity ? "偏印" : "正印";
+    }
+    return { group: group, name: name, han: han };
+  }
+
+  function ohengRelation(dayStem, targetStem) {
+    const a = STEM_OHENG[dayStem], b = STEM_OHENG[targetStem];
+    if (a === b) return "같은 오행(비화)";
+    if (b === (a + 1) % 5) return "상생 · 내가 키우는 기운";
+    if (b === (a + 2) % 5) return "상극 · 내가 다루는 기운";
+    if (b === (a + 3) % 5) return "상극 · 나를 누르는 기운";
+    return "상생 · 나를 돕는 기운";
+  }
+
+  function seasonIndex(branch) {
+    if (branch === 2 || branch === 3) return 0;              // 봄 (인·묘)
+    if (branch === 5 || branch === 6) return 1;              // 여름 (사·오)
+    if (branch === 8 || branch === 9) return 2;              // 가을 (신·유)
+    if (branch === 11 || branch === 0) return 3;             // 겨울 (해·자)
+    return 4;                                                // 환절기 (진·술·축·미)
+  }
+
+  function hasPair(list, a, b) {
+    for (let i = 0; i < list.length; i++) {
+      if ((list[i][0] === a && list[i][1] === b) || (list[i][0] === b && list[i][1] === a)) return true;
+    }
+    return false;
+  }
+
+  /* 한국 시간 기준 오늘 */
+  function kstToday() {
+    const now = new Date();
+    const shifted = new Date(now.getTime() + (now.getTimezoneOffset() * 60000) + 9 * 3600000);
+    return { y: shifted.getFullYear(), m: shifted.getMonth() + 1, d: shifted.getDate() };
+  }
+
+  function dayKeyOf(t) { return t.y + "-" + pad2(t.m) + "-" + pad2(t.d); }
+
+  function hashSeed(str) {
+    let h = 2166136261;
+    for (let i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return Math.abs(h);
+  }
+
+  /* 십성별 기본 점수 [재물, 일, 대인, 컨디션] */
+  const TEN_GOD_BASE = {
+    비겁: [66, 72, 76, 72],
+    식상: [74, 76, 70, 68],
+    재성: [78, 74, 68, 70],
+    관성: [68, 78, 66, 64],
+    인성: [68, 70, 74, 78]
+  };
+  const CAT_KEYS = ["재물", "일", "대인", "컨디션"];
+  const CAT_LABELS = { 재물: "💰 재물운", 일: "💼 일·사업", 대인: "💘 대인운", 컨디션: "🌿 컨디션" };
+
+  const CAT_TEXTS = {
+    비겁: {
+      재물: "경쟁과 동업의 기운이 강한 날. 지출은 한 번 더 확인하면 새는 돈을 막을 수 있어요.",
+      일: "추진력은 좋지만 독단은 금물. 동료와 역할을 나누면 일이 빨라져요.",
+      대인: "동료·친구와의 끈이 두터워지는 날. 먼저 연락한 사람이 좋은 인연을 얻어요.",
+      컨디션: "체력은 좋지만 과욕은 금물. 무리한 운동보다 가벼운 산책이 좋아요."
+    },
+    식상: {
+      재물: "아이디어와 재능이 돈으로 이어지는 날. 작은 판매·부업 시도가 잘 맞아요.",
+      일: "기획·발표·영업처럼 표현하는 일이 풀리는 날. 먼저 말을 꺼내보세요.",
+      대인: "말과 표현이 매끄러운 날. 다만 직설적인 농담은 한 번만 참아보세요.",
+      컨디션: "활동량이 늘어 피로가 쌓이기 쉬운 날. 물을 자주 마시고 일찍 쉬세요."
+    },
+    재성: {
+      재물: "들어오는 돈의 흐름이 가장 또렷한 날. 청구·정산·거래를 오늘 처리하면 좋아요.",
+      일: "결과와 성과가 눈에 보이는 날. 미뤄둔 계약·정산을 정리하기 좋아요.",
+      대인: "실속 있는 인맥이 늘어나는 날. 소개 자리에서 호감을 얻어요.",
+      컨디션: "몸보다 머리가 바쁜 날. 점심 후 10분 눈을 감으면 오후가 가벼워져요."
+    },
+    관성: {
+      재물: "지출보다 관리가 필요한 날. 고정비 점검과 예산 정리가 재물을 지켜줘요.",
+      일: "평가·보고·책임이 따르는 일에 강한 날. 약속을 지키면 신뢰가 쌓여요.",
+      대인: "규칙과 예의가 중요한 날. 웃어넘길 일도 한 번 더 확인하면 오해를 막아요.",
+      컨디션: "긴장이 몸에 남기 쉬운 날. 어깨·목을 풀고 카페인은 줄여보세요."
+    },
+    인성: {
+      재물: "큰 지출보다 준비가 유리한 날. 공부·자격에 쓰는 돈은 아깝지 않아요.",
+      일: "공부·검토·준비에 힘이 실리는 날. 문서와 계획을 다듬으면 다음이 편해져요.",
+      대인: "윗사람·멘토의 도움이 따르는 날. 도움을 청하면 흔쾌히 손을 내밀어요.",
+      컨디션: "회복과 휴식이 잘 맞는 날. 따뜻한 차 한 잔과 짧은 낮잠이 보약이에요."
+    }
+  };
+
+  const TG_MEANING = {
+    비견: "나와 똑같은 기운이 더해진 날", 겁재: "나와 같은 기운이 경쟁으로 작용하는 날",
+    식신: "내가 편안하게 뻗어나가는 기운", 상관: "내 재능이 밖으로 드러나는 기운",
+    편재: "크게 움직이는 재물의 기운", 정재: "안정적으로 쌓이는 재물의 기운",
+    편관: "나를 강하게 누르는 기운", 정관: "나를 바르게 세우는 기운",
+    편인: "남다른 방식으로 나를 돕는 기운", 정인: "나를 감싸고 채워주는 기운"
+  };
+
+  /* ============================================================
+     행운 아이템 상품 풀
+     - 링크는 모두 운영자 쿠팡파트너스 ID(AF6385840)로 발급한 단축링크이고,
+       2026-12-12에 81개 전부 302 리다이렉트와 lptag=AF6385840 연결을 확인했다.
+       (기존 21종 + 2026-12-08 추가 발급한 전 분야 17종 + 2026-12-09 추가 발급한 20종
+       + 2026-12-12 추가 발급한 데일리 코너용 23종 = 81종)
+     - oheng: 이 상품이 채워 주는 기운 (사주에서 부족한 오행과 이어진다)
+     ============================================================ */
+  const OHENG_HAN = { 목: "木", 화: "火", 토: "土", 금: "金", 수: "水" };
+  const OHENG_LUCKY_COLOR = { 목: "세이지 그린", 화: "버건디", 토: "골드", 금: "아이보리", 수: "네이비" };
+
+  /* 부족한 오행별 안내 문구 */
+  const OHENG_ADVICE = {
+    목: "새 일을 벌이고 계획을 세우는 성장의 기운이에요. 손끝과 자리를 가볍게 만드는 아이템으로 채워보세요.",
+    화: "드러내고 데우는 열정의 기운이에요. 몸과 집안을 따뜻하게 하는 아이템이 잘 맞아요.",
+    토: "흔들리지 않고 중심을 잡는 안정의 기운이에요. 제자리를 지켜 주는 아이템으로 채워보세요.",
+    금: "마무리하고 정돈하는 결단의 기운이에요. 집안과 몸을 깔끔하게 하는 아이템이 잘 맞아요.",
+    수: "말리고 채우는 지혜의 기운이에요. 물과 소리로 쉬어가는 아이템으로 채워보세요."
+  };
+
+  const PRODUCTS = [
+    /* ── IT·가전 ── */
+    { id: "logitech-m331", name: "로지텍 무소음 무선 마우스 M331", price: "24,870원", note: "리뷰 2만 7천 · 로켓배송", cat: "IT·가전", oheng: "목", reason: "새 일을 벌일 때 손끝부터 가볍게", link: "https://link.coupang.com/a/jh82uPGA56" },
+    { id: "sony-xm5", name: "소니 WH-1000XM5 노이즈캔슬링 헤드폰", price: "379,000원", note: "정가 519,000원 · 26% 할인", cat: "IT·가전", oheng: "수", reason: "소음을 덮고 잠깐 쉬어가는 시간", link: "https://link.coupang.com/a/jh6reTxhXU" },
+    { id: "airpods-pro3", name: "Apple 에어팟 프로 3 (USB-C)", price: "296,000원", note: "정가 369,000원 · 19% 할인", cat: "IT·가전", oheng: "수", reason: "출퇴근길을 조용히 채우는 휴식", link: "https://link.coupang.com/a/jh6tvnsDaS" },
+    { id: "dyson-airwrap", name: "다이슨 에어랩 i.d. 멀티 스타일러", price: "499,000원", note: "정가 699,000원 · 28% 할인", cat: "IT·가전", oheng: "화", reason: "머리부터 달라지는 날, 표현이 살아나요", link: "https://link.coupang.com/a/jjoEr3VBQq" },
+    { id: "tefal-vacuum", name: "테팔 에어포스라이트 무선청소기", price: "107,100원", note: "리뷰 2,802개 · 가성비 무선", cat: "IT·가전", oheng: "금", reason: "바닥부터 정리되는 결단의 청소", link: "https://link.coupang.com/a/jiZgZr6Toi" },
+    { id: "cuckoo-vacuum", name: "쿠쿠 파워클린 슬림 무선청소기", price: "145,800원", note: "정가 162,000원 · 10% 할인", cat: "IT·가전", oheng: "금", reason: "가볍게 쓸고 끝내는 정리 습관", link: "https://link.coupang.com/a/jiZj129GTc" },
+    { id: "lg-cordzero", name: "LG 코드제로 A5 무선청소기", price: "362,690원", note: "정가 650,000원 · 44% 할인", cat: "IT·가전", oheng: "금", reason: "먼지까지 마무리하는 코드제로", link: "https://link.coupang.com/a/jiZlsU0xsi" },
+    /* ── 생활·주방 ── */
+    { id: "philips-airfryer", name: "필립스 보이는 에어프라이어 4.2L", price: "67,100원~", note: "정가 199,300원 · 쿠폰 적용가", cat: "생활·주방", oheng: "화", reason: "집밥 열기로 하루를 데워보세요", link: "https://link.coupang.com/a/jh5ZXJzN9w" },
+    { id: "brita-marella", name: "브리타 마렐라 XL 정수기", price: "32,900원", note: "정가 49,400원 · 33% 할인", cat: "생활·주방", oheng: "수", reason: "물 한 잔으로 시작하는 맑은 하루", link: "https://link.coupang.com/a/jjoiyJCbts" },
+    { id: "philips-steamer", name: "필립스 핸디형 스팀다리미 1000", price: "28,540원", note: "정가 59,000원 · 51% 할인", cat: "생활·주방", oheng: "금", reason: "구김을 펴면 하루가 정돈돼요", link: "https://link.coupang.com/a/jjqJjn2b2O" },
+    { id: "homeplanet-humid", name: "홈플래닛 초음파 가습기 4L", price: "23,690원", note: "정가 49,500원 · 52% 할인", cat: "생활·주방", oheng: "수", reason: "마른 하루에 물기를 더하는 기본", link: "https://link.coupang.com/a/jhR8dBzMEC" },
+    { id: "duplex-humid", name: "듀플렉스 복합식 가습기 6L", price: "56,900원", note: "정가 대비 75% 할인 · 복합식", cat: "생활·주방", oheng: "토", reason: "집안 습도를 고르게 잡아주는 중심", link: "https://link.coupang.com/a/jhSbydzhIa" },
+    { id: "xiaomi-humid", name: "샤오미 스마트 가습기2 4.5L", price: "77,900원", note: "리뷰 3,031개 · 스마트 제어", cat: "생활·주방", oheng: "수", reason: "스마트하게 습도를 지켜주는 회복", link: "https://link.coupang.com/a/jhSpClrbBk" },
+    /* ── 뷰티·케어 ── */
+    { id: "oralb-pro1000", name: "오랄비 전동칫솔 PRO 1000", price: "49,500원", note: "정가 71,100원 · 30% 할인", cat: "뷰티·케어", oheng: "금", reason: "매일의 마무리를 깔끔하게", link: "https://link.coupang.com/a/jh88ukdzVY" },
+    { id: "cellimax-pad", name: "셀리맥스 어성초 BHA 필링 패드 60매 × 2", price: "19,800원", note: "정가 34,000원 · 41% 할인", cat: "뷰티·케어", oheng: "목", reason: "하루를 가볍게 여는 스킨케어 루틴", link: "https://link.coupang.com/a/jjokbPy49Q" },
+    /* ── 계절·온열 ── */
+    { id: "duracool-cushion", name: "듀라쿨텍 전기방석 45×45", price: "24,900원", note: "정가 50,000원 · 50% 할인", cat: "계절·온열", oheng: "화", reason: "앉은 자리부터 따뜻하게", link: "https://link.coupang.com/a/jhZCjIxz08" },
+    { id: "hanil-blanket", name: "한일의료기 탄소열선 전기요 (M)", price: "28,900원", note: "정가 79,500원 · 63% 할인", cat: "계절·온열", oheng: "화", reason: "잠자리 온기를 채워 회복까지", link: "https://link.coupang.com/a/jhZMhuyeUS" },
+    { id: "homeplanet-heater", name: "홈플래닛 접이식 파티션 히터", price: "32,990원", note: "정가 38,990원 · 15% 할인", cat: "계절·온열", oheng: "화", reason: "발밑 온도로 집안 중심을 잡아요", link: "https://link.coupang.com/a/jhZXNFaRgq" },
+    /* ── 충전·모바일 ── */
+    { id: "homeplanet-gan", name: "홈플래닛 GaN 65W 3포트 충전기", price: "13,630원", note: "정가 45,000원 · 69% 할인", cat: "충전·모바일", oheng: "목", reason: "들고 다니는 충전으로 시작이 빨라져요", link: "https://link.coupang.com/a/jh0ttaXomi" },
+    { id: "klife-powerbank", name: "KLIFE 보조배터리 10,000mAh", price: "13,900원", note: "정가 35,900원 · 61% 할인", cat: "충전·모바일", oheng: "토", reason: "밖에서도 중심을 잃지 않는 여유", link: "https://link.coupang.com/a/jh0xskKvlc" },
+    { id: "homeplanet-stand", name: "홈플래닛 15W 무선충전 거치대", price: "7,990원", note: "정가 19,900원 · 59% 할인", cat: "충전·모바일", oheng: "토", reason: "책상 위 제자리를 만들어 주는 거치", link: "https://link.coupang.com/a/jh0AQ5uk8G" },
+    /* ── 식품·음료 ── */
+    { id: "samdasoo-green-2l-6", name: "제주삼다수 그린 무라벨 2L 6개", price: "6,450원", note: "평점 4.8 · 리뷰 1,932,893 · 로켓배송", cat: "식품·음료", oheng: "수", reason: "물 한 병으로 하루의 흐름을 맑게 여는 기본", link: "https://link.coupang.com/a/jjIPctLWa4" },
+    { id: "tamsa-spring-2l-12", name: "탐사 샘물 2L 12개", price: "5,590원", note: "정가 9,980원 · 43% 할인 · 평점 4.9 · 리뷰 624,396 · 로켓배송", cat: "식품·음료", oheng: "수", reason: "부담 없이 채워 두는 생활 속 수기운", link: "https://link.coupang.com/a/jjIQQ523C8" },
+    { id: "gomgom-americano-hazelnut-100", name: "곰곰 아메리카노 헤이즐넛 100개입", price: "10,560원", note: "정가 17,500원 · 39% 할인 · 평점 4.7 · 리뷰 25,823 · 로켓배송", cat: "식품·음료", oheng: "화", reason: "향 한 모금으로 아침의 불씨를 피워요", link: "https://link.coupang.com/a/jjIWPQKbkX" },
+    { id: "haru-nuts-mixnut-30", name: "하루견과 더 오리지널 믹스넛 20g 30개", price: "19,900원", note: "정가 27,900원 · 28% 할인 · 평점 4.6 · 리뷰 4,219 · 로켓배송", cat: "식품·음료", oheng: "목", reason: "하루 한 봉, 작은 씨앗처럼 기운을 심어요", link: "https://link.coupang.com/a/jjIXFGOc9s" },
+    /* ── 생활·생필품 ── */
+    { id: "komem-3ply-toilet-30x2", name: "코멧 순백 3겹 라벤더 바닐라 롤화장지 30m 30개입 2개", price: "21,990원", note: "정가 39,900원 · 44% 할인 · 평점 5.0 · 리뷰 967,254 · 로켓배송", cat: "생활·생필품", oheng: "토", reason: "집안 기본을 채우면 마음의 중심이 잡혀요", link: "https://link.coupang.com/a/jjIRSjMJ5g" },
+    { id: "hugley-capsule-detergent-100", name: "허글리 8IN1 딥클린 초고농축 캡슐 세탁세제 코튼캔디향 100개입", price: "13,910원", note: "정가 16,300원 · 14% 할인 · 평점 5.0 · 리뷰 36,170 · 판매자배송", cat: "생활·생필품", oheng: "토", reason: "묵은때를 씻어내면 새 일이 들어올 자리가 생겨요", link: "https://link.coupang.com/a/jjISVMqRfE" },
+    { id: "pigeon-fabric-softener-20l", name: "피죤 레귤러 섬유유연제 핑크로즈 20L 1개", price: "25,600원", note: "정가 38,200원 · 32% 할인 · 평점 5.0 · 리뷰 329,900 · 로켓배송", cat: "생활·생필품", oheng: "금", reason: "부드러운 향으로 옷장까지 정돈되는 하루", link: "https://link.coupang.com/a/jjITUxBEbY" },
+    { id: "hetlas-diffuser-blackcherry-3", name: "헤트라스 대용량 디퓨저 블랙체리 3개", price: "25,350원", note: "평점 4.5 · 리뷰 104,101 · 로켓배송", cat: "생활·생필품", oheng: "토", reason: "집 안 공기를 바꾸면 머무는 시간이 좋아져요", link: "https://link.coupang.com/a/jjIUMA2FGu" },
+    { id: "denti-bonjorno-toothpaste-5", name: "덴티본조르노 구취케어 치약 170g 5개", price: "22,120원", note: "정가 35,900원 · 38% 할인 · 평점 5.0 · 리뷰 139,763 · 로켓배송", cat: "생활·생필품", oheng: "금", reason: "하루의 끝을 깔끔하게 닫는 정리의 힘", link: "https://link.coupang.com/a/jjIVCkIeaG" },
+    { id: "tamsa-wipes-classic-10", name: "탐사 클래식 물티슈 캡형 100매 10개", price: "7,890원", note: "정가 10,400원 · 24% 할인 · 평점 4.6 · 리뷰 334,844 · 로켓배송", cat: "생활·생필품", oheng: "금", reason: "손끝부터 가볍게, 매일 쓰는 정리 습관", link: "https://link.coupang.com/a/jjIB0xT8x2" },
+    /* ── 건강·헬스 ── */
+    { id: "koryo-eundan-vitc-1000-20", name: "고려은단 비타민C 1000 플러스 100ml 20개", price: "9,500원", note: "정가 9,900원, 쿠폰 적용가 9,500원 · 평점 4.8 · 리뷰 47,796 · 로켓배송", cat: "건강·헬스", oheng: "화", reason: "한 포로 채우는 활력의 시작", link: "https://link.coupang.com/a/jjIYwjGn3Q" },
+    { id: "lactofit-diet-probiotics-60p", name: "락토핏 다이어트 유산균 60p 120g 1개", price: "13,930원", note: "정가 25,900원 · 46% 할인 · 평점 4.7 · 리뷰 23,918 · 로켓배송", cat: "건강·헬스", oheng: "수", reason: "속부터 편안해야 흐름이 트여요", link: "https://link.coupang.com/a/jjIZubCP1w" },
+    /* ── 패션·잡화 ── */
+    { id: "swisston-backpack-st4d18", name: "스위스톤 대용량 노트북 백팩 확장형 ST4D18", price: "29,800원", note: "정가 98,000원 · 69% 할인 · 평점 4.7 · 리뷰 2,294 · 로켓배송", cat: "패션·잡화", oheng: "목", reason: "새 일을 향해 짐을 싸는 가벼운 결심", link: "https://link.coupang.com/a/jjI0zkTuNM" },
+    { id: "abner-card-wallet", name: "어버너 사피아노 소가죽 기본 카드지갑", price: "15,800원", note: "정가 22,000원 · 28% 할인 · 평점 4.8 · 리뷰 245 · 로켓배송", cat: "패션·잡화", oheng: "토", reason: "재물을 담는 지갑은 작고 단단하게", link: "https://link.coupang.com/a/jjI1zIwqHY" },
+    { id: "komem-auto-umbrella-uv", name: "코멧 UV 99.9% 자외선 차단 3단 원터치 자동 우산", price: "5,990원", note: "정가 14,290원 · 58% 할인 · 평점 4.5 · 리뷰 3,845 · 로켓배송", cat: "패션·잡화", oheng: "수", reason: "갑작스러운 비도 막아주는 작은 준비", link: "https://link.coupang.com/a/jjI5bMIZlA" },
+    /* ── 차량·취미·문구 ── */
+    { id: "febreze-car-diffuser-4p", name: "페브리즈 차량용 방향제 2.2ml x 4p 맑은 하늘 바람", price: "14,900원", note: "평점 4.6 · 리뷰 424 · 로켓배송", cat: "차량·취미·문구", oheng: "화", reason: "이동하는 공간에도 좋은 기운을 실어요", link: "https://link.coupang.com/a/jjI2rVk4LQ" },
+    { id: "nice-reading-stand-o101", name: "나이스 독서대 O.101", price: "9,350원", note: "평점 4.8 · 리뷰 2,858 · 로켓배송", cat: "차량·취미·문구", oheng: "목", reason: "책을 펴는 자세가 공부운을 만들어요", link: "https://link.coupang.com/a/jjI4lIKB9U" },
+    /* ============================================================
+       2026-12-09 추가 — 유튜브 쇼츠(001~014)·기존 상품과 겹치지 않는 신규 20종
+       ============================================================ */
+    /* ── 생활·주방 ── */
+    { id: "cuckoo-kettle-ckc170tw", name: "쿠쿠 스테인리스 전기주전자 CK-C170TW", price: "44,000원", note: "쿠쿠 정품 · 스테인리스", cat: "생활·주방", oheng: "수", reason: "물 한 잔을 끓이며 하루를 데워요", link: "https://link.coupang.com/a/jk7hQoDJZI" },
+    { id: "cuckoo-ricecooker-cr0675fw", name: "쿠쿠 전기보온 에그밥솥 6인용 CR-0675FW", price: "69,900원", note: "6인용 · 전기보온", cat: "생활·주방", oheng: "화", reason: "갓 지은 밥의 온기로 집안을 채워요", link: "https://link.coupang.com/a/jk7mLxv9EG" },
+    { id: "tefal-pan-acticook-28", name: "테팔 티타늄 1X 액티쿡 프라이팬 28cm", price: "29,900원", note: "정가 77,300원 · 61% 할인", cat: "생활·주방", oheng: "금", reason: "한 끼를 깔끔하게 마무리하는 기본", link: "https://link.coupang.com/a/jk7nRpU17c" },
+    /* ── 뷰티·케어 ── */
+    { id: "roundlab-dokdo-sunscreen-50", name: "라운드랩 1025 독도 선크림 50ml", price: "13,990원", note: "SPF50+ PA++++ · 44% 할인", cat: "뷰티·케어", oheng: "금", reason: "햇볕을 막아 하루를 단단히 지켜요", link: "https://link.coupang.com/a/jk7oQ10EDs" },
+    { id: "drg-redblemish-foam-200", name: "닥터지 약산성 레드 블레미쉬 클리어 수딩 폼 200ml", price: "10,940원", note: "약산성 · 56% 할인", cat: "뷰티·케어", oheng: "금", reason: "하루의 노폐물을 씻어내는 깔끔한 마무리", link: "https://link.coupang.com/a/jk7pN26pOK" },
+    { id: "unix-hairdryer-unb3096", name: "유닉스 헤어드라이기 1800W UN-B3096", price: "23,900원", note: "1800W · 41% 할인", cat: "뷰티·케어", oheng: "화", reason: "머리 끝까지 데우는 온기로 표현을 살려요", link: "https://link.coupang.com/a/jk7qKTNCmq" },
+    { id: "innisfree-canola-honey-lipbalm", name: "이니스프리 유채꿀 립밤 3.5g", price: "5,050원", note: "유채꿀 보습 · 49% 할인", cat: "뷰티·케어", oheng: "목", reason: "작은 촉촉함으로 시작하는 하루", link: "https://link.coupang.com/a/jk7rWXlFPE" },
+    /* ── IT·가전 ── */
+    { id: "galaxy-buds3-fe-smr420n", name: "삼성 갤럭시 버즈3 FE SM-R420N", price: "131,320원", note: "정가 159,000원 · 17% 할인", cat: "IT·가전", oheng: "수", reason: "소리로 채우는 조용한 휴식", link: "https://link.coupang.com/a/jk7u4VXAtw" },
+    { id: "lg-monitor-27up850k", name: "LG전자 4K UHD 울트라 모니터 27UP850K", price: "416,130원", note: "4K UHD · 68.4cm", cat: "IT·가전", oheng: "목", reason: "새 일을 펼치는 넓은 화면", link: "https://link.coupang.com/a/jk7vKQURqe" },
+    { id: "lg-microwave-mwj20edn", name: "LG전자 디오스 오브제 전자레인지 20L MWJ20EDN", price: "152,000원", note: "20L · 판넬터치식 · 15% 할인", cat: "IT·가전", oheng: "화", reason: "한 끼를 데우는 온기", link: "https://link.coupang.com/a/jk7wLfJT0C" },
+    /* ── 계절·온열 ── */
+    { id: "komem-handwarmer-150g-30", name: "코멧 포켓형 손난로 핫팩 150g 30개", price: "10,790원", note: "150g 30개 · 28% 할인", cat: "계절·온열", oheng: "화", reason: "손안의 온기로 겨울을 견뎌요", link: "https://link.coupang.com/a/jk7xM7uawC" },
+    /* ── 충전·모바일 ── */
+    { id: "sinjimoru-usbc-dutch-1m-2p", name: "신지모루 USB-C 더치 패브릭 케이블 1m 2개", price: "5,630원", note: "1m 2개 · 62% 할인", cat: "충전·모바일", oheng: "목", reason: "끊김 없이 이어지는 시작", link: "https://link.coupang.com/a/jk7Gu2GUTc" },
+    /* ── 식품·음료 ── */
+    { id: "nongshim-shinramyun-30", name: "신라면 120g 30개", price: "22,390원", note: "120g 30개", cat: "식품·음료", oheng: "화", reason: "매콤한 한 그릇으로 불씨를 피워요", link: "https://link.coupang.com/a/jk7Cu8dIya" },
+    { id: "cj-hatban-210g-24", name: "햇반 백미밥 210g 24개", price: "26,080원", note: "210g 24개 · 20% 할인", cat: "식품·음료", oheng: "토", reason: "매 끼의 중심을 채우는 든든함", link: "https://link.coupang.com/a/jk7DlLolRQ" },
+    { id: "dongwon-tuna-light-150g-12", name: "동원참치 라이트 스탠다드 150g 12개", price: "23,860원", note: "150g 12개 · 33% 할인", cat: "식품·음료", oheng: "토", reason: "채워두면 마음이 놓이는 비상 식량", link: "https://link.coupang.com/a/jk7D1Rthts" },
+    /* ── 생활·생필품 ── */
+    { id: "kerasys-perfume-shampoo-980x3", name: "케라시스 퍼퓸 샴푸 러블리 앤 로맨틱향 980ml 3개", price: "15,930원", note: "980ml 3개 · 46% 할인", cat: "생활·생필품", oheng: "수", reason: "물로 씻어내는 하루의 리셋", link: "https://link.coupang.com/a/jk7zm6AOEm" },
+    { id: "naturalpong-pine-dishsoap-2", name: "자연퐁 솔잎 주방세제 1.18L 2개", price: "7,820원", note: "1.18L 2개 · 52% 할인", cat: "생활·생필품", oheng: "금", reason: "주방을 깔끔하게 닫는 마무리", link: "https://link.coupang.com/a/jk7BFAnjEa" },
+    /* ── 건강·헬스 ── */
+    { id: "nowfoods-ultra-omega3-180", name: "나우푸드 울트라 오메가3 180정", price: "38,370원", note: "180정 · 10% 할인", cat: "건강·헬스", oheng: "수", reason: "몸속 흐름을 맑게 하는 하루", link: "https://link.coupang.com/a/jk7EVnHvhs" },
+    /* ── 패션·잡화 ── */
+    { id: "k2-burning-neckwarmer", name: "K2 세이프티 버닝 넥워머 넥게이터", price: "13,900원", note: "K2 세이프티 · 30% 할인", cat: "패션·잡화", oheng: "화", reason: "겨울 바람을 막아 주는 온기", link: "https://link.coupang.com/a/jk7yGrI54m" },
+    /* ── 차량·취미·문구 ── */
+    { id: "kapl-mount-car-charger", name: "카플 더마운트 오리지널 차량용 거치대", price: "39,900원", note: "15W 무선충전 · LED", cat: "차량·취미·문구", oheng: "토", reason: "이동하는 공간의 제자리를 잡아줘요", link: "https://link.coupang.com/a/jk7HgvS3a0" },
+
+  /* ============================================================
+     2026-12-12 추가 — 청월당 데일리 코너(오늘의 운세·꿈해몽·행운 번호)용 23종
+     · 유튜브 쇼츠 001~022에 올린 제품과 겹치지 않는 것만 골랐다.
+     · 링크는 운영자 쿠팡파트너스 ID(AF6385840)로 새로 발급했고,
+       23개 전부 302 리다이렉트 + lptag=AF6385840 + 상품ID 일치를 확인했다(2026-12-12).
+     ============================================================ */
+    /* ── 향·무드 ── */
+    { id: "natramake-incense-50g", name: "내추라메이크 천연 인센스 스틱 50g 초련향", price: "13,900원", note: "정가 20,000원 · 30% 할인", cat: "향·무드", oheng: "화", reason: "향을 피워 마음을 가라앉히는 저녁 의식", link: "https://link.coupang.com/a/jphpBtMjLg" },
+    { id: "dsc-star-projector", name: "디에스가추몰 USB 별빛 프로젝터 무드등", price: "10,990원", note: "정가 48,320원 · 77% 할인", cat: "향·무드", oheng: "수", reason: "천장에 별을 띄우고 하루를 닫는 시간", link: "https://link.coupang.com/a/jphtXenREy" },
+    { id: "bleo-wave-moodlight", name: "블레오 별 바다 물결 무드등 16색", price: "9,900원", note: "정가 11,900원 · 16% 할인", cat: "향·무드", oheng: "수", reason: "물결처럼 흐르는 빛으로 방의 기운을 바꿔요", link: "https://link.coupang.com/a/jphuZ2LIYe" },
+    { id: "cocodor-candle-3", name: "코코도르 프리미엄자 캔들 코튼파우더 170g 3개", price: "9,800원", note: "정가 29,400원 · 66% 할인 · 로켓배송", cat: "향·무드", oheng: "화", reason: "향 하나로 방의 공기를 새로 여는 저녁", link: "https://link.coupang.com/a/jphCI0Dboa" },
+    { id: "candlepalace-woodwick-1000", name: "캔들백화점 시그니처 우드심지 캔들 1000g", price: "27,900원", note: "정가 37,000원 · 24% 할인", cat: "향·무드", oheng: "화", reason: "타닥 소리와 함께 오래 타는 큰 캔들", link: "https://link.coupang.com/a/jphDUjVFEO" },
+    { id: "mellowbird-aroma-6", name: "멜로우버디 천연 아로마 블렌딩 오일 6종", price: "24,190원", note: "정가 41,000원 · 41% 할인", cat: "향·무드", oheng: "목", reason: "한 방울로 방의 분위기를 바꾸는 향", link: "https://link.coupang.com/a/jphMP0kzx6" },
+    /* ── 다기·머그 ── */
+    { id: "yoon-ceramic-mug-4", name: "윤도자기 차곡 머그컵 380ml 4종 세트", price: "17,430원", note: "정가 40,000원 · 56% 할인 · 로켓배송", cat: "다기·머그", oheng: "토", reason: "차 한 잔의 온기를 담는 도자의 그릇", link: "https://link.coupang.com/a/jphxo82rDM" },
+    { id: "portmeirion-mug-set", name: "포트메리온 보타닉가든 머그컵 + 코스터 세트", price: "12,520원", note: "정가 31,900원 · 60% 할인 · 로켓배송", cat: "다기·머그", oheng: "금", reason: "손님이 와도 꺼내 놓기 좋은 다기", link: "https://link.coupang.com/a/jphyER0uS4" },
+    { id: "locknlock-metro-tumbler", name: "락앤락 메트로 머그 텀블러 600ml", price: "20,360원", note: "정가 34,700원 · 41% 할인 · 로켓배송", cat: "다기·머그", oheng: "금", reason: "따뜻한 차를 오래 들고 다니는 용기", link: "https://link.coupang.com/a/jphJHrCNHw" },
+    { id: "twinings-classic-20", name: "트와이닝 클래식 차 컬렉션 티백 20개입", price: "11,400원", note: "정가 11,400원 · 로켓배송", cat: "다기·머그", oheng: "수", reason: "20가지 향을 골라 마시는 티타임", link: "https://link.coupang.com/a/jphLLHtByS" },
+    /* ── 수면·회복 ── */
+    { id: "comfour-sleep-mask", name: "컴포럽 프리미엄 암막 수면안대", price: "19,900원", note: "정가 26,900원 · 26% 할인", cat: "수면·회복", oheng: "수", reason: "빛을 가리고 깊이 쉬는 밤을 만들어요", link: "https://link.coupang.com/a/jphwlJDmh2" },
+    { id: "oa-footbath", name: "오아 버블풋 접이식 족욕기 OMS-024WH", price: "43,050원", note: "정가 80,550원 · 46% 할인 · 로켓배송", cat: "수면·회복", oheng: "화", reason: "발끝부터 데우면 하루의 피로가 풀려요", link: "https://link.coupang.com/a/jphHedXA8O" },
+    { id: "epeioss-bathbomb-12", name: "에페이오스 배쓰밤 12종 선물세트 840g", price: "19,560원", note: "정가 29,900원 · 34% 할인", cat: "수면·회복", oheng: "수", reason: "욕조를 향으로 채우는 12가지 밤", link: "https://link.coupang.com/a/jphIauNM7w" },
+    { id: "serenit-meditation-cushion", name: "세레니트 명상 방석 108배 절 전용", price: "19,400원", note: "정가 34,900원 · 44% 할인", cat: "수면·회복", oheng: "토", reason: "허리를 세우고 앉는 10분의 자리", link: "https://link.coupang.com/a/jphOD23LO0" },
+    /* ── 운세·소품 ── */
+    { id: "moreus-hologram-tarot", name: "모어스 홀로그램 운세풀이 타로카드 세트", price: "19,400원", note: "정가 41,600원 · 53% 할인", cat: "운세·소품", oheng: "수", reason: "오늘의 카드를 직접 뽑아 보는 재미", link: "https://link.coupang.com/a/jphE2IrVEO" },
+    { id: "haengwoon-crystal-set", name: "행운공방 천연 수정 원석 파워스톤 세트", price: "13,900원", note: "정가 18,900원 · 26% 할인", cat: "운세·소품", oheng: "금", reason: "손안에 쥐고 마음을 가라앉히는 작은 돌", link: "https://link.coupang.com/a/jphF6mqEUK" },
+    { id: "bonaem-piano-orgel", name: "보냄 엔틱 피아노 오르골 화이트", price: "9,890원", note: "정가 9,890원 · 엔틱 피아노", cat: "운세·소품", oheng: "금", reason: "태엽을 감으면 마음이 느려지는 소리", link: "https://link.coupang.com/a/jphNIR2Jb2" },
+    { id: "themoneyu-dreamcatcher", name: "더머니유 행운 드림캐쳐 브라운", price: "6,900원", note: "정가 20,000원 · 65% 할인", cat: "운세·소품", oheng: "금", reason: "좋은 꿈만 걸러 준다는 작은 장식", link: "https://link.coupang.com/a/jphQwXZFlI" },
+    { id: "haru-star-vase", name: "하루의공간 별 화병", price: "11,160원", note: "정가 12,400원 · 10% 할인", cat: "운세·소품", oheng: "수", reason: "꽃 한 송이로 별을 방에 두는 화병", link: "https://link.coupang.com/a/jphRtbsVl6" },
+    /* ── 문구·다이어리 ── */
+    { id: "indigo-2027-luna-diary", name: "인디고 2027 루나 음력 절기 위클리 다이어리", price: "10,430원", note: "정가 14,800원 · 29% 할인", cat: "문구·다이어리", oheng: "목", reason: "음력과 절기를 한눈에 보는 사주인의 수첩", link: "https://link.coupang.com/a/jphBn9H8Sa" },
+    { id: "dailylang-wood-fountain", name: "데일리랑 천연 원목 우드 만년필 선물세트", price: "49,560원", note: "정가 80,000원 · 38% 할인", cat: "문구·다이어리", oheng: "목", reason: "오늘의 다짐을 손으로 적는 무게", link: "https://link.coupang.com/a/jphPAL2vgy" },
+    /* ── 패션·잡화 · 식물 ── */
+    { id: "ovroom-leather-wallet", name: "오브룸 천연 소가죽 오일 레더 반지갑", price: "23,900원", note: "정가 45,000원 · 46% 할인", cat: "패션·잡화", oheng: "금", reason: "재물을 담는 지갑은 단단한 가죽으로", link: "https://link.coupang.com/a/jphz3aSAiO" },
+    { id: "stucky-ceramic-pot", name: "공기정화식물 스투키 세라믹 원형화분", price: "16,300원", note: "정가 16,300원 · 세라믹 화분 세트", cat: "식물·인테리어", oheng: "목", reason: "자리 옆 초록 하나가 기운을 자라게 해요", link: "https://link.coupang.com/a/jphKOgjx6a" }
+  ];
+
+  /* ============================================================
+     타로 카드별 행운 아이템
+     - 카드마다 어울리는 오행(oheng)과 한 줄 문구를 정해 두고,
+       「뽑은 카드 + 정/역방향 + 오늘 날짜」 시드로 상품 풀에서 2종을 고른다.
+     - 사주 결과에 이미 나온 상품(sajuPickIds)은 제외해서 두 결과가 겹치지 않게 한다.
+     - 상품 풀은 위의 PRODUCTS 81종을 그대로 쓴다.
+     ============================================================ */
+  const TAROT_LUCKY = {
+    "0. 바보 (The Fool)": { oheng: "목",
+      up: "아직 아무것도 정해지지 않은 시작이에요. 손끝과 자리를 가볍게 만드는 것으로 첫걸음을 대신해 보세요.",
+      rev: "충동이 앞서기 쉬운 날이에요. 들고 나는 것을 줄여 주는 아이템으로 속도를 다스려 보세요." },
+    "I. 마법사 (The Magician)": { oheng: "화",
+      up: "가진 재료만으로 결과를 만들어내는 실행력의 날이에요. 몸과 집안을 데우는 아이템이 그 열기를 이어 줍니다.",
+      rev: "말과 계획이 앞서기 쉬워요. 하나를 끝까지 데워 주는 아이템으로 마무리에 힘을 실어 보세요." },
+    "III. 여황제 (The Empress)": { oheng: "토",
+      up: "풍요와 결실이 무르익는 카드예요. 제자리를 지켜 주는 아이템으로 그 자리를 단단하게 해 보세요.",
+      rev: "나누고 덜어내야 다시 채워지는 날이에요. 중심을 잡아 주는 아이템이 도움이 됩니다." },
+    "VII. 전차 (The Chariot)": { oheng: "금",
+      up: "망설이던 일을 밀고 나가기 좋은 날이에요. 마무리와 정돈의 아이템이 속도를 받쳐 줍니다.",
+      rev: "방향을 한 번 확인할 때예요. 흩어진 것을 정리해 주는 아이템으로 브레이크를 걸어 보세요." },
+    "X. 운명의 수레바퀴 (Wheel of Fortune)": { oheng: "목",
+      up: "흐름이 좋은 쪽으로 돌아가는 전환점이에요. 새로 시작하는 자리를 가볍게 해 주는 아이템이 잘 맞습니다.",
+      rev: "잠시 흐름이 바뀌는 구간이에요. 기존 자리를 지켜 주는 아이템으로 중심을 잡아 보세요." },
+    "XVII. 별 (The Star)": { oheng: "수",
+      up: "희망과 영감이 채워지는 카드예요. 물과 소리로 쉬어가는 아이템이 그 빛을 오래 이어 줍니다.",
+      rev: "기대가 앞서 지치기 쉬운 날이에요. 몸을 축축하게 쉬게 하는 아이템으로 회복을 먼저 챙기세요." },
+    "XIX. 태양 (The Sun)": { oheng: "화",
+      up: "오늘 최고의 길조, 자신감이 그대로 성과로 이어지는 날이에요. 집안과 몸을 따뜻하게 하는 아이템이 어울립니다.",
+      rev: "작은 오해만 조심하면 밝은 하루예요. 온기를 고르게 퍼뜨려 주는 아이템으로 마음을 데워 보세요." }
+  };
+
+  /* 상생 순서: 앞의 기운이 뒤의 기운을 키운다 (목→화→토→금→수→목) */
+  const OHENG_NEXT_KEY = { 목: "화", 화: "토", 토: "금", 금: "수", 수: "목" };
+
+  /* 사주 결과에 지금 떠 있는 상품 id — 타로 추천에서 제외한다 */
+  let sajuPickIds = [];
+  let lastTarotData = null;
+
+  /* ============================================================
+     추천 상품 뽑기 공통 규칙
+     - 풀을 순서대로 보며 시드 위치부터 한 바퀴 돌아 서로 다른 상품을 count개 채운다.
+     - 앞 풀에서 모자라면 다음 풀(마지막은 81종 전체)에서 이어 채원다.
+     - exclude에 든 id(사주 결과에 나온 상품)는 절대 고르지 않는다.
+     ============================================================ */
+  function takeUniqueProducts(pools, seed, exclude, count) {
+    const picks = [];
+    const used = exclude.slice();
+    for (let pi = 0; pi < pools.length && picks.length < count; pi++) {
+      const pool = pools[pi];
+      if (!pool || !pool.length) continue;
+      const start = (seed + pi * 7) % pool.length;
+      for (let i = 0; i < pool.length && picks.length < count; i++) {
+        const p = pool[(start + i) % pool.length];
+        if (used.indexOf(p.id) === -1) { picks.push(p); used.push(p.id); }
+      }
+    }
+    return picks;
+  }
+
+  function productsOfOheng(k) {
+    return PRODUCTS.filter(function (p) { return p.oheng === k; });
+  }
+
+  /* 후보 풀에서 제외 목록을 뺀 뒤 시드로 하나 고른다 (없으면 null) */
+  function pickFromPool(pool, seed, exclude) {
+    const list = pool.filter(function (p) { return exclude.indexOf(p.id) === -1; });
+    if (!list.length) return null;
+    return list[seed % list.length];
+  }
+
+  /* 타로 행운 아이템 2종: 카드의 오행에서 1종 + 이어지는 오행에서 1종.
+     사주 결과에 나온 2개는 빼고 고르며, 그 풀에서 다 빠지면 81종 전체에서 채운다 */
+  function pickTarotProducts(cardName, reversed, dayKey) {
+    const trait = TAROT_LUCKY[cardName] || { oheng: "목", up: "", rev: "" };
+    const key = trait.oheng;
+    const nextKey = OHENG_NEXT_KEY[key];
+    const seed = hashSeed(dayKey + "|" + cardName + "|" + (reversed ? "rev" : "up"));
+    const taken = sajuPickIds.slice();
+    const picks = [];
+
+    const main = pickFromPool(productsOfOheng(key), seed, taken)
+      || pickFromPool(productsOfOheng(nextKey), seed, taken);
+    if (main) { picks.push(main); taken.push(main.id); }
+
+    const paired = pickFromPool(productsOfOheng(nextKey), Math.floor(seed / 7), taken)
+      || pickFromPool(productsOfOheng(key), Math.floor(seed / 7), taken);
+    if (paired) { picks.push(paired); taken.push(paired.id); }
+
+    if (picks.length < 2) {
+      takeUniqueProducts([productsOfOheng(key), productsOfOheng(nextKey), PRODUCTS], seed, taken, 2 - picks.length)
+        .forEach(function (p) { picks.push(p); });
+    }
+
+    return {
+      key: key, nextKey: nextKey,
+      picks: picks,
+      line: reversed ? trait.rev : trait.up
+    };
+  }
+
+  /* 상품 카드 1장 마크업 (사주·타로가 같은 디자인을 쓴다) */
+  function productCardHTML(p, badge, reason) {
+    return '<a class="aff-link is-match" href="' + p.link + '" target="_blank" rel="noopener sponsored">'
+      + '<span class="prod-top"><span class="prod-cat">' + p.cat + '</span>' + ohengTag(p.oheng) + '</span>'
+      + '<strong>' + p.name + '</strong>'
+      + '<span>' + p.price + '</span>'
+      + '<em>' + p.note + '</em>'
+      + '<em class="aff-badge">' + badge + '</em>'
+      + '<em class="pick-reason">' + (reason || p.reason) + '</em>'
+      + '</a>';
+  }
+
+  /* 오늘의 추천 2종: 부족한 오행 풀에서 먼저, 모자라면 81종 전체에서 날짜 시드로 채운다 */
+  function pickLuckyProducts(defIndex, seed) {
+    const key = OHENG_KEYS[defIndex];
+    return takeUniqueProducts([productsOfOheng(key), PRODUCTS], seed + (defIndex * 3), [], 2);
+  }
+
+  function ohengTag(oheng) {
+    return '<span class="prod-oheng">' + oheng + '(' + (OHENG_HAN[oheng] || "") + ')</span>';
+  }
+
+  /* 오늘의 추천 카드·문구 렌더 (날짜·일진이 바뀌면 자동으로 바뀐다) */
+  function renderFeatured(r) {
+    const key = OHENG_KEYS[r.def];
+    const picks = pickLuckyProducts(r.def, r.seed);
+    /* 타로 추천이 사주 결과와 겹치지 않도록 지금 떠 있는 상품 id를 기억한다 */
+    sajuPickIds = picks.map(function (p) { return p.id; });
+    const box = document.getElementById("affFeatured");
+    if (box) {
+      box.innerHTML = picks.map(function (p) {
+        return productCardHTML(p, "오늘 기운 보완 아이템");
+      }).join("");
+    }
+    const text = document.getElementById("luckyItemText");
+    if (text) {
+      text.innerHTML = "오늘은 <strong>" + OHENG_NAMES[r.def] + "</strong> 기운이 부족해요. " + OHENG_ADVICE[key]
+        + " 아래 2가지는 오늘 일진과 내 사주를 함께 보고 고른 보완 아이템이에요.";
+    }
+  }
+
+  /* 사주 분석: 입력값과 오늘 날짜로 모든 판정을 계산한다 */
+  function computeSaju(opts) {
+    const y = opts.y, m = opts.m, d = opts.d;
+    const hourBranch = (opts.hour === null || opts.hour === undefined || opts.hour === "" || isNaN(opts.hour)) ? null : Number(opts.hour);
+    const gender = opts.gender || "M";
+    const today = opts.today || kstToday();
+
+    const sp = solarPillars(y, m, d);
+    const hp = hourBranch === null ? null : hourPillar(sp.dStem, hourBranch);
+
+    const pillars = [
+      { key: "year", label: "연주", stem: sp.yStem, branch: sp.yBranch, god: tenGod(sp.dStem, sp.yStem) },
+      { key: "month", label: "월주", stem: sp.mStem, branch: sp.mBranch, god: tenGod(sp.dStem, sp.mStem) },
+      { key: "day", label: "일주", stem: sp.dStem, branch: sp.dBranch, god: null }
+    ];
+    if (hp) pillars.push({ key: "hour", label: "시주", stem: hp.stem, branch: hp.branch, god: tenGod(sp.dStem, hp.stem) });
+
+    /* 오행 분포: 천간 1.0, 지지 1.2, 태어난 달의 지지(월령)에 +0.8 */
+    const counts = [0, 0, 0, 0, 0];
+    const weighted = [0, 0, 0, 0, 0];
+    pillars.forEach((p, i) => {
+      counts[STEM_OHENG[p.stem]]++;
+      weighted[STEM_OHENG[p.stem]] += 1;
+      counts[BRANCH_OHENG[p.branch]]++;
+      weighted[BRANCH_OHENG[p.branch]] += 1.2;
+      if (i === 1) weighted[BRANCH_OHENG[p.branch]] += 0.8;
+    });
+    const totalWeight = weighted.reduce((a, b) => a + b, 0);
+
+    /* 가장 부족한 오행(보완이 필요한 기운) — 같은 값이면 계절의 왕상휴수사로 가른다 */
+    const seasonRank = SEASON_RANK[seasonIndex(sp.mBranch)];
+    let def = 0;
+    for (let i = 1; i < 5; i++) {
+      if (weighted[i] < weighted[def] - 1e-9) def = i;
+      else if (Math.abs(weighted[i] - weighted[def]) < 1e-9) {
+        if (seasonRank[i] > seasonRank[def]) def = i;
+        else if (seasonRank[i] === seasonRank[def] && counts[i] < counts[def]) def = i;
+      }
+    }
+
+    /* 오늘 일진 */
+    const tp = dayPillar(today.y, today.m, today.d);
+    const tg = tenGod(sp.dStem, tp.stem);
+    const tgBranch = tenGod(sp.dStem, BRANCH_MAIN_STEM[tp.branch]);
+    const todayStemOheng = STEM_OHENG[tp.stem];
+    const todayBranchOheng = BRANCH_OHENG[tp.branch];
+    const relation = ohengRelation(sp.dStem, tp.stem);
+
+    /* 부족 오행 보완: 오늘 천간이 채우면 +8, 지지만 채우면 +4 */
+    let bonus = 0;
+    let bonusBy = "";
+    if (todayStemOheng === def) { bonus = 8; bonusBy = "천간"; }
+    else if (todayBranchOheng === def) { bonus = 4; bonusBy = "지지"; }
+
+    const hap = hasPair(YUKHAP, sp.dBranch, tp.branch);
+    const chung = hasPair(CHUNG, sp.dBranch, tp.branch);
+
+    /* 점수: 십성 기본점 + 보완 + 합/충 + 일진 변동 */
+    let arr = TEN_GOD_BASE[tg.group].slice();
+    if (bonus === 8) arr = [arr[0] + 4, arr[1] + 4, arr[2] + 3, arr[3] + 5];
+    else if (bonus === 4) arr = [arr[0] + 2, arr[1] + 2, arr[2] + 2, arr[3] + 2];
+    let adj = bonus === 8 ? 4 : (bonus === 4 ? 2 : 0);
+    if (hap) { arr[2] += 6; arr[3] += 2; adj += 4; }
+    if (chung) { arr[2] -= 3; arr[3] -= 8; adj -= 5; }
+
+    const seed = hashSeed(y + "-" + m + "-" + d + "-" + (hourBranch === null ? "x" : hourBranch) + "-" + gender + "-" + dayKeyOf(today));
+    const jitter = (seed % 5) - 2;
+    const scores = arr.map(v => clamp(v + jitter, 55, 97));
+    const total = clamp(Math.round(0.3 * scores[0] + 0.3 * scores[1] + 0.2 * scores[2] + 0.2 * scores[3]) + adj, 55, 97);
+
+    const cats = CAT_KEYS.map((k, i) => ({ key: k, label: CAT_LABELS[k], score: scores[i], text: CAT_TEXTS[tg.group][k] }));
+    if (hap) cats[2].text += " 오늘 지지와 육합을 이뤄 인연이 자연스럽게 이어져요.";
+    if (chung) cats[3].text += " 오늘 지지와 충을 이뤄 무리한 일정은 줄이는 게 좋아요.";
+
+    const basis = [{ label: tg.name + "(" + tg.han + ") 일진", tone: "up" }];
+    if (bonus) basis.push({ label: "부족한 " + OHENG_NAMES[def] + " 보완 +" + bonus, tone: "up" });
+    if (hap) basis.push({ label: "일지 " + BRANCHES[sp.dBranch] + "·오늘 " + BRANCHES[tp.branch] + " 육합 +6", tone: "up" });
+    if (chung) basis.push({ label: "일지 " + BRANCHES[sp.dBranch] + "·오늘 " + BRANCHES[tp.branch] + " 충 −7", tone: "down" });
+    if (jitter !== 0) basis.push({ label: "일진 변동 " + (jitter > 0 ? "+" : "") + jitter, tone: jitter > 0 ? "up" : "down" });
+
+    const parts = [tg.name + "(" + tg.han + ") 일진"];
+    if (bonus) parts.push("부족한 " + OHENG_NAMES[def] + " 보완");
+    if (hap) parts.push("일지 육합");
+    if (chung) parts.push("일지 충");
+    const strongest = scores.indexOf(Math.max.apply(null, scores));
+    const strongLine = ["돈의 흐름이 가장 또렷한 날이에요.", "일에서 성과를 내기 좋은 날이에요.", "사람을 통해 기회가 오는 날이에요.", "몸과 마음이 가벼운 날이에요."][strongest];
+    const closing = total >= 85 ? "흐름을 크게 타면 좋은 하루예요."
+      : (chung && total < 80 ? "사람과 일정은 한 발짝 여유를 두고 움직이세요."
+      : (total <= 62 ? "무리한 결정은 미루고 컨디션을 챙기세요." : strongLine));
+    const summary = parts.join(" + ") + " → " + total + "점, " + closing;
+
+    const ohengNote = bonus === 8
+      ? "가장 부족한 기운은 " + OHENG_NAMES[def] + " — 오늘 일진(천간 " + STEMS[tp.stem] + ")이 이 기운을 채워줘서 길해요. (+8)"
+      : (bonus === 4
+        ? "가장 부족한 기운은 " + OHENG_NAMES[def] + " — 오늘 일진의 지지가 이 기운을 살짝 채워줘요. (+4)"
+        : "가장 부족한 기운은 " + OHENG_NAMES[def] + " — 오늘 일진에는 이 기운이 없어 스스로 보충하면 좋아요.");
+
+    const iljin = "오늘 일진: " + STEMS[tp.stem] + BRANCHES[tp.branch] + "일 (" + OHENG_KEYS[todayStemOheng] + ")";
+    const iljinSub = "일간 " + STEMS[sp.dStem] + "(" + STEM_HAN[sp.dStem] + ")" + OHENG_KEYS[STEM_OHENG[sp.dStem]]
+      + " 기준 " + tg.name + "(" + tg.han + ") · " + relation
+      + " · 오늘 지지 " + BRANCHES[tp.branch] + "(" + BRANCH_HAN[tp.branch] + ")은 " + tgBranch.name + "(" + tgBranch.han + ")";
+
+    const lucky = { key: OHENG_KEYS[def], color: OHENG_LUCKY_COLOR[OHENG_KEYS[def]], advice: OHENG_ADVICE[OHENG_KEYS[def]] };
+
+    return {
+      y: y, m: m, d: d, gender: gender, hourBranch: hourBranch,
+      pillars: pillars, yBranch: sp.yBranch, dStem: sp.dStem, dBranch: sp.dBranch,
+      counts: counts, weighted: weighted, totalWeight: totalWeight, def: def, ohengNote: ohengNote,
+      today: today, todayStem: tp.stem, todayBranch: tp.branch, todayStemOheng: todayStemOheng, todayBranchOheng: todayBranchOheng,
+      tg: tg, tgBranch: tgBranch, relation: relation, bonus: bonus, bonusBy: bonusBy,
+      hap: hap, chung: chung, jitter: jitter,
+      scores: scores, total: total, cats: cats, basis: basis, summary: summary,
+      iljin: iljin, iljinSub: iljinSub, lucky: lucky, seed: seed
+    };
+  }
+
+  function renderSaju(r) {
+    document.getElementById("zodiacBadge").textContent = ZODIACS[r.yBranch] + " · " + STEMS[r.dStem] + "(" + STEM_HAN[r.dStem] + ")일간";
+    document.getElementById("iljinLine").textContent = r.iljin;
+    document.getElementById("iljinSub").textContent = r.iljinSub;
+
+    const pl = document.getElementById("pillars");
+    pl.className = "pillar-row" + (r.pillars.length === 4 ? " four" : "");
+    pl.innerHTML = r.pillars.map(function (p) {
+      const sub = p.key === "day" ? "일간(나)" : p.god.name;
+      return '<div class="pillar">'
+        + '<div class="p-label">' + p.label + '</div>'
+        + '<div class="p-val">' + STEMS[p.stem] + BRANCHES[p.branch] + '</div>'
+        + '<div class="p-sub">' + sub + '</div>'
+        + '</div>';
+    }).join("");
+
+    const note = document.getElementById("pillarNote");
+    if (note) {
+      note.textContent = r.pillars.length === 4
+        ? "시주까지 4주로 풀이했어요. 시주는 " + SIJI_LABELS[r.hourBranch] + " 기준입니다."
+        : "태어난 시간을 넣으면 시주까지 4주로 풀이해 드려요.";
+    }
+
+    document.getElementById("ohengList").innerHTML = r.weighted.map(function (w, i) {
+      const pct = Math.round((w / r.totalWeight) * 100);
+      return '<div class="oheng-row' + (i === r.def ? ' is-def' : '') + '">'
+        + '<span class="oheng-name">' + OHENG_NAMES[i] + '</span>'
+        + '<div class="oheng-bar-bg"><div class="oheng-bar" style="width:' + Math.max(pct, 3) + '%; background:' + OHENG_COLORS[i] + '"></div></div>'
+        + '<span class="oheng-pct">' + pct + '%</span>'
+        + '</div>';
+    }).join("");
+    document.getElementById("ohengNote").textContent = r.ohengNote;
+
+    document.getElementById("totalScore").textContent = r.total + "점";
+    document.getElementById("totalSummary").textContent = r.summary;
+    document.getElementById("basisRow").innerHTML = r.basis.map(function (b) {
+      return '<span class="basis-chip' + (b.tone === "down" ? " down" : "") + '">' + b.label + '</span>';
+    }).join("");
+
+    document.getElementById("catGrid").innerHTML = r.cats.map(function (c) {
+      return '<div class="cat-item">'
+        + '<div class="cat-head"><span>' + c.label + '</span><span style="color:var(--gold)">' + c.score + '점</span></div>'
+        + '<p class="cat-text">' + c.text + '</p>'
+        + '</div>';
+    }).join("");
+
+    const luckyColors = ["네이비", "골드", "세이지 그린", "아이보리", "버건디"];
+    document.getElementById("luckyStrip").innerHTML = ''
+      + '<div class="lucky-chip"><span>행운의 색</span><strong>' + r.lucky.color + '</strong></div>'
+      + '<div class="lucky-chip"><span>행운의 숫자</span><strong>' + ((r.seed % 9) + 1) + ', ' + (((r.seed >> 3) % 9) + 1) + '</strong></div>'
+      + '<div class="lucky-chip"><span>좋은 시간대</span><strong>오후 ' + ((r.seed % 5) + 1) + '시경</strong></div>';
+    document.getElementById("luckyItemText").textContent = "";
+
+    /* 오늘의 추천 상품 2종과 전체 상품 목록을 그린다 (날짜·일진이 바뀌면 추천도 바뀜) */
+    renderFeatured(r);
+
+    /* 사주 상품이 바뀌었으니 떠 있는 타로 결과도 다시 그려 중복을 피한다 */
+    if (lastTarotData) renderTarot(lastTarotData);
+  }
+
+  let gender = localStorage.getItem("jeomjip_gender") || "M";
+
+  function init() {
+    const savedDate = localStorage.getItem("jeomjip_birthDate");
+    const savedTime = localStorage.getItem("jeomjip_birthTime");
+    if (savedDate) document.getElementById("birthDate").value = savedDate;
+    if (savedTime) document.getElementById("birthTime").value = savedTime;
+    setGender(gender, true);
+
+    const savedTarot = localStorage.getItem("jeomjip_lastTarot");
+    if (savedTarot) {
+      try { renderTarot(JSON.parse(savedTarot)); } catch (e) {}
+    }
+    runSaju(true);
+  }
+
+  function switchTab(name, btn) {
+    document.querySelectorAll(".tab-btn").forEach(function (b) { b.classList.remove("active"); });
+    document.querySelectorAll(".panel").forEach(function (p) { p.classList.remove("active"); });
+    btn.classList.add("active");
+    document.getElementById("panel-" + name).classList.add("active");
+    if (typeof onPanelOpen === "function") onPanelOpen(name);
+  }
+
+  function setGender(g, skipSave) {
+    gender = g;
+    document.getElementById("g-m").classList.toggle("active", g === "M");
+    document.getElementById("g-f").classList.toggle("active", g === "F");
+    if (!skipSave) localStorage.setItem("jeomjip_gender", g);
+  }
+
+  function runSaju(silent) {
+    const dateVal = document.getElementById("birthDate").value;
+    const timeVal = document.getElementById("birthTime").value;
+    if (!dateVal) return;
+    if (!silent) {
+      localStorage.setItem("jeomjip_birthDate", dateVal);
+      localStorage.setItem("jeomjip_birthTime", timeVal);
+    }
+    const parts = dateVal.split("-").map(Number);
+    const y = parts[0], m = parts[1], d = parts[2];
+    if (!y || !m || !d) return;
+    const hour = (timeVal === "unknown") ? null : Number(timeVal);
+    const result = computeSaju({ y: y, m: m, d: d, hour: hour, gender: gender, today: kstToday() });
+    renderSaju(result);
+    document.getElementById("sajuResult").style.display = "block";
+  }
+
+  function pickTarot(idx, btn) {
+    document.querySelectorAll(".tarot-pick").forEach(function (b) { b.classList.remove("picked"); });
+    btn.classList.add("picked");
+    const topic = document.getElementById("tarotTopic").value;
+    const today = dayKeyOf(kstToday());
+    const seed = hashSeed(today + "-" + topic + "-" + idx + "-" + (Date.now() % 7));
+    const card = TAROT_CARDS[seed % TAROT_CARDS.length];
+    const reversed = (seed % 3) === 0;
+    const data = {
+      topic: topic, name: card.name,
+      dir: reversed ? "역방향 (조심할 점)" : "정방향 (긍정 흐름)",
+      msg: reversed ? card.rev : card.up,
+      reversed: reversed, day: today
+    };
+    localStorage.setItem("jeomjip_lastTarot", JSON.stringify(data));
+    renderTarot(data);
+  }
+
+  function renderTarot(data) {
+    const box = document.getElementById("tarotResult");
+    lastTarotData = data;
+    const reversed = (typeof data.reversed === "boolean") ? data.reversed : (data.dir || "").indexOf("역방향") >= 0;
+    const day = data.day || dayKeyOf(kstToday());
+    const lucky = pickTarotProducts(data.name, reversed, day);
+
+    const cards = lucky.picks.map(function (p) {
+      const badge = (p.oheng === lucky.key) ? "카드의 " + lucky.key + " 기운"
+        : (p.oheng === lucky.nextKey ? "이어지는 " + lucky.nextKey + " 기운" : "곁들인 " + p.oheng + " 기운");
+      return productCardHTML(p, badge, p.reason);
+    }).join("");
+
+    const bodyText = (lucky.line ? lucky.line + " " : "")
+      + "오늘 카드의 <strong>" + lucky.key + "(" + (OHENG_HAN[lucky.key] || "") + ")</strong> 기운과 이어지는 <strong>"
+      + lucky.nextKey + "(" + (OHENG_HAN[lucky.nextKey] || "") + ")</strong> 기운에서 하나씩 골랐어요.";
+
+    box.innerHTML = '<h3 class="tarot-name">' + data.name + '</h3>'
+      + '<div class="tarot-dir">' + data.topic + ' · ' + data.dir + '</div>'
+      + '<p class="tarot-msg">' + data.msg + '</p>'
+      + '<div class="aff-card">'
+      + '<div class="aff-head"><span>🔮 타로가 전하는 행운 아이템</span><span>쿠팡 파트너스</span></div>'
+      + '<div class="aff-body">' + bodyText + '</div>'
+      + '<div class="aff-links">' + cards + '</div>'
+      + '<p class="aff-notice">'
+      + '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br />'
+      + '표시 가격·할인율은 2026년 12월 12일 기준이며, 실제 결제 가격과 다를 수 있습니다.'
+      + '</p>'
+      + '</div>';
+    box.style.display = "block";
+  }
+
+  /* ============================================================
+     ✨ 오늘의 운세(띠별) · 🌙 꿈해몽 사전 · 🔢 행운 번호
+     2026-12-12 추가.
+     - 날짜·일진은 위 사주 엔진(kstToday · dayPillar · hashSeed)을 그대로 쓴다.
+     - 점수와 문구는 「오늘 날짜 + 띠」 시드로 정해져 같은 날에는 같은 결과가 나온다.
+     ============================================================ */
+
+  const ZODIAC_EMOJI = ["🐭", "🐮", "🐯", "🐰", "🐲", "🐍", "🐴", "🐑", "🐵", "🐔", "🐶", "🐷"];
+  const ZODIAC_TRAIT = [
+    "쥐띠는 눈치와 계산이 빠른 띠예요",
+    "소띠는 한번 시작한 일을 끝까지 해내는 띠예요",
+    "호랑이띠는 앞장서서 길을 여는 띠예요",
+    "토끼띠는 분위기를 부드럽게 만드는 띠예요",
+    "용띠는 크게 그리고 크게 이루는 띠예요",
+    "뱀띠는 속을 깊게 읽는 지혜로운 띠예요",
+    "말띠는 멈추지 않고 달려가는 띠예요",
+    "양띠는 온기를 나누는 다정한 띠예요",
+    "원숭이띠는 재치와 순발력이 좋은 띠예요",
+    "닭띠는 시작을 정확하게 끊는 띠예요",
+    "개띠는 의리로 사람을 지키는 띠예요",
+    "돼지띠는 복과 여유를 부르는 띠예요"
+  ];
+  /* 삼합: 인오술 · 사유축 · 신자진 · 해묘미 */
+  const SAMHAP = [[2, 6, 10], [5, 9, 1], [8, 0, 4], [11, 3, 7]];
+  const HOUR_RANGES = ["23:30~01:29", "01:30~03:29", "03:30~05:29", "05:30~07:29", "07:30~09:29", "09:30~11:29",
+    "11:30~13:29", "13:30~15:29", "15:30~17:29", "17:30~19:29", "19:30~21:29", "21:30~23:29"];
+
+  /* 오늘 지지와 띠 지지의 관계 */
+  function dailyRelation(todayBranch, zBranch) {
+    if (todayBranch === zBranch) return "same";
+    if (hasPair(YUKHAP, todayBranch, zBranch)) return "yukhap";
+    for (let i = 0; i < SAMHAP.length; i++) {
+      if (SAMHAP[i].indexOf(todayBranch) >= 0 && SAMHAP[i].indexOf(zBranch) >= 0) return "samhap";
+    }
+    if (hasPair(CHUNG, todayBranch, zBranch)) return "chung";
+    return "none";
+  }
+
+  const D_REL_META = {
+    same: { chip: "오늘 지지와 같은 띠", add: 4, lead: "오늘 일진과 같은 지지가 겹쳐 내 기운이 두 배로 올라오는 날이에요." },
+    yukhap: { chip: "오늘 지지와 육합", add: 9, lead: "오늘 일진과 육합을 이뤄 사람과 일이 부드럽게 이어지는 날이에요." },
+    samhap: { chip: "오늘 지지와 삼합", add: 6, lead: "오늘 일진과 삼합을 이뤄 힘이 한 방향으로 모이는 날이에요." },
+    chung: { chip: "오늘 지지와 충", add: -9, lead: "오늘 일진과 충을 이뤄 일정과 감정이 부딪히기 쉬운 날이에요." },
+    none: { chip: "합충 없이 담담", add: 0, lead: "오늘 일진과 특별한 합충 없이 담담하게 흐르는 날이에요." }
+  };
+
+  const D_MONEY = [
+    "들어오는 돈보다 나가는 돈을 먼저 살펴보세요. 작은 지출을 정리하면 하루 끝에 여유가 남습니다.",
+    "미뤄 둔 정산이나 청구를 오늘 처리하면 흐름이 트여요. 금액이 작아도 끝내는 쪽이 이득입니다.",
+    "예상하지 못한 곳에서 작은 이득이 생길 수 있어요. 대신 큰 결제는 하루만 미뤄 보세요.",
+    "지갑을 여는 일이 많은 날이에요. 살 것과 사고 싶은 것을 나눠 적으면 새는 돈이 줄어듭니다.",
+    "부업이나 재능을 파는 일에 힘이 실려요. 오늘 한 번 제안해 보면 반응이 남습니다.",
+    "재물운은 잔잔한 편이에요. 저축과 고정비 점검처럼 조용한 관리가 오히려 점수를 올려요."
+  ];
+  const D_PEOPLE = [
+    "먼저 인사한 사람이 좋은 인연을 가져가는 날이에요. 짧은 안부 한 줄이 관계를 데웁니다.",
+    "말이 오해로 번지기 쉬워요. 중요한 이야기는 얼굴을 보고, 메시지는 한 번 더 읽고 보내세요.",
+    "오래된 인연에게서 연락이 올 수 있어요. 반가운 소식은 미루지 말고 바로 답해 주세요.",
+    "호감이 커지는 날이에요. 함께 밥을 먹거나 걷는 자리가 관계를 한 칸 앞으로 밀어 줍니다.",
+    "상대의 속도를 존중하면 관계가 편해져요. 오늘은 내가 할 말보다 상대의 말을 먼저 들어보세요.",
+    "사람을 통해 기회가 오는 날이에요. 모임이나 소개 자리에서 한마디 건네보세요."
+  ];
+  const D_CLOSING = {
+    high: ["흐름을 크게 타면 좋은 하루예요.", "망설이던 일을 오늘 한 번 밀어붙여 보세요."],
+    mid: ["무리하지 않으면 충분히 좋은 하루예요.", "평소 하던 일을 한 걸음만 더 밀면 성과가 남아요."],
+    low: ["중요한 결정은 미루고 컨디션을 먼저 챙기세요.", "사람과 일정은 한 발짝 여유를 두고 움직이세요."]
+  };
+  const D_RX = [
+    "아침에 물 한 잔으로 시작하고, 오늘 쓸 돈은 지갑이 아니라 메모에 먼저 적어 보세요.",
+    "답이 급한 메시지는 3분만 미뤄 두고 다시 읽어 보세요. 그 사이에 말이 부드러워집니다.",
+    "오후에 10분, 창밖을 보며 숨을 길게 쉬어 보세요. 남은 하루가 가벼워집니다.",
+    "오늘 만나는 사람에게 먼저 안부를 물어보세요. 관계운은 그 한마디에서 시작됩니다.",
+    "미뤄 둔 일 하나를 5분만 손대 보세요. 시작만 해도 하루의 무게가 줄어듭니다.",
+    "자기 전에 오늘 고마웠던 일 세 가지를 적어 보세요. 내일의 기운이 달라집니다.",
+    "큰 지출 전에는 하루만 생각할 시간을 두세요. 오늘의 여유가 내일의 선택을 지켜 줍니다.",
+    "따뜻한 차 한 잔으로 손을 데우고, 오늘 꼭 해야 할 일 하나만 정해 두세요."
+  ];
+  const D_TIME_WARN = [
+    "오전 7~9시(진시)", "오전 11시~오후 1시(오시)", "오후 1~3시(미시)",
+    "오후 5~7시(유시)", "밤 9~11시(해시)", "새벽 1~3시(축시)"
+  ];
+  const D_DIR_WARN = ["북서쪽", "남서쪽", "동북쪽", "남동쪽", "서쪽", "북쪽"];
+  const DIR_HAN = { "동쪽": "東", "서쪽": "西", "남쪽": "南", "북쪽": "北", "중앙": "中", "동남쪽": "東南", "동북쪽": "東北", "서남쪽": "西南", "서북쪽": "西北" };
+
+  /* 오행별 행운 컬러 팔레트 · 기본 방위 */
+  const LUCKY_COLORS = {
+    목: [{ name: "세이지 그린", hex: "#8FA98A" }, { name: "올리브", hex: "#7C8B4E" }, { name: "청록", hex: "#2F6F6A" }],
+    화: [{ name: "버건디", hex: "#7B2233" }, { name: "코랄 레드", hex: "#D4574E" }, { name: "살구", hex: "#E8A87C" }],
+    토: [{ name: "골드", hex: "#D4AF37" }, { name: "황토", hex: "#B98B5E" }, { name: "크림", hex: "#EADFC8" }],
+    금: [{ name: "아이보리", hex: "#F1E9D2" }, { name: "실버 그레이", hex: "#C9CDD6" }, { name: "화이트", hex: "#FAFAF7" }],
+    수: [{ name: "네이비", hex: "#1B2A4A" }, { name: "딥 블루", hex: "#2A4B7C" }, { name: "먹색", hex: "#1A1A1A" }]
+  };
+  const LUCKY_DIRS = {
+    목: ["동쪽", "동남쪽"], 화: ["남쪽", "남서쪽"], 토: ["중앙", "남서쪽"],
+    금: ["서쪽", "서북쪽"], 수: ["북쪽", "동북쪽"]
+  };
+  const LUCKY_AVOID = [
+    "오후에 충동적으로 지르는 결제",
+    "빈말로 하는 약속",
+    "늦은 밤의 과식과 야식",
+    "감정이 섞인 메시지 보내기",
+    "급하게 방향을 바꾸는 결정",
+    "아침을 거르고 커피로만 버티기",
+    "남의 말을 그대로 옮기는 일",
+    "피곤한 상태로 운전대 잡기"
+  ];
+
+  /* ---------- 공통: 오늘 정보 ---------- */
+  function dailyTodayInfo() {
+    const t = kstToday();
+    const tp = dayPillar(t.y, t.m, t.d);
+    const dow = ["일", "월", "화", "수", "목", "금", "토"][new Date(Date.UTC(t.y, t.m - 1, t.d)).getUTCDay()];
+    return {
+      t: t, tp: tp, dow: dow, key: dayKeyOf(t),
+      stemOheng: OHENG_KEYS[STEM_OHENG[tp.stem]],
+      branchOheng: OHENG_KEYS[BRANCH_OHENG[tp.branch]],
+      text: t.y + "년 " + t.m + "월 " + t.d + "일 (" + dow + ")"
+    };
+  }
+
+  /* ---------- ✨ 오늘의 운세 (띠별) ---------- */
+  let dailyZodiac = defaultZodiacIndex();
+
+  function defaultZodiacIndex() {
+    const saved = (typeof localStorage !== "undefined") ? localStorage.getItem("jeomjip_birthDate") : null;
+    if (saved) {
+      const y = Number(String(saved).split("-")[0]);
+      if (y > 1900) return (((y - 4) % 12) + 12) % 12;
+    }
+    return 0;
+  }
+
+  function computeDaily(zBranch, info) {
+    const rel = dailyRelation(info.tp.branch, zBranch);
+    const meta = D_REL_META[rel];
+    const seed = hashSeed(info.key + "|zodiac|" + zBranch);
+    const total = clamp(72 + meta.add + (seed % 18) - 7, 58, 97);
+    const money = clamp(total + ((seed >> 3) % 13) - 6, 55, 97);
+    const people = clamp(total + ((seed >> 7) % 13) - 6, 55, 97);
+    const band = total >= 85 ? "high" : (total >= 70 ? "mid" : "low");
+    const closing = D_CLOSING[band][(seed >> 5) % D_CLOSING[band].length];
+    const summary = meta.lead + " " + ZODIAC_TRAIT[zBranch] + ". " + closing;
+    const key = OHENG_KEYS[BRANCH_OHENG[zBranch]];
+    const nextKey = OHENG_NEXT_KEY[key];
+    return {
+      branch: zBranch, rel: rel, meta: meta, seed: seed,
+      total: total, money: money, people: people,
+      moneyText: D_MONEY[(seed >> 2) % D_MONEY.length],
+      peopleText: D_PEOPLE[(seed >> 6) % D_PEOPLE.length],
+      rx: D_RX[(seed >> 9) % D_RX.length],
+      warnHour: D_TIME_WARN[(seed >> 4) % D_TIME_WARN.length] + "에는 서두른 결정을 피하세요.",
+      warnDir: D_DIR_WARN[(seed >> 8) % D_DIR_WARN.length] + "으로 향하는 약속은 시간을 여유 있게 잡으세요.",
+      color: OHENG_LUCKY_COLOR[key],
+      summary: summary, key: key, nextKey: nextKey
+    };
+  }
+
+  function renderDailyBase() {
+    const info = dailyTodayInfo();
+    dailyInfo = info;
+    const dateEl = document.getElementById("dailyDateLine");
+    if (!dateEl) return;
+    dateEl.textContent = info.text;
+    const gan = STEMS[info.tp.stem] + BRANCHES[info.tp.branch];
+    document.getElementById("dailyIljin").innerHTML = "오늘 일진 " + gan
+      + "일 <small>" + STEM_HAN[info.tp.stem] + BRANCH_HAN[info.tp.branch] + "</small>";
+    document.getElementById("dailyIljinSub").textContent =
+      "천간 " + STEMS[info.tp.stem] + "(" + OHENG_KEYS[STEM_OHENG[info.tp.stem]] + ") · 지지 "
+      + BRANCHES[info.tp.branch] + "(" + OHENG_KEYS[BRANCH_OHENG[info.tp.branch]] + ") — "
+      + OHENG_NAMES[STEM_OHENG[info.tp.stem]] + "과 " + OHENG_NAMES[BRANCH_OHENG[info.tp.branch]] + " 기운이 겹친 날";
+    document.getElementById("dailyOhengRow").innerHTML =
+      '<span class="dh-chip">천간 <b>' + STEMS[info.tp.stem] + "</b> · " + OHENG_KEYS[STEM_OHENG[info.tp.stem]] + "기운</span>"
+      + '<span class="dh-chip">지지 <b>' + BRANCHES[info.tp.branch] + "</b> · " + OHENG_KEYS[BRANCH_OHENG[info.tp.branch]] + "기운</span>"
+      + '<span class="dh-chip">오늘의 기운 <b>' + info.stemOheng + "(" + OHENG_HAN[info.stemOheng] + ")·" + info.branchOheng + "(" + OHENG_HAN[info.branchOheng] + ")</b></span>";
+
+    const grid = document.getElementById("zodiacGrid");
+    grid.innerHTML = ZODIACS.map(function (name, i) {
+      return '<button type="button" class="zodiac-btn' + (i === dailyZodiac ? " active" : "") + '" '
+        + 'data-z="' + i + '" onclick="selectZodiac(' + i + ')" aria-pressed="' + (i === dailyZodiac) + '">'
+        + '<span class="z-emoji" aria-hidden="true">' + ZODIAC_EMOJI[i] + "</span><span>" + name + "</span></button>";
+    }).join("");
+    renderDaily(dailyZodiac);
+  }
+
+  function selectZodiac(i) {
+    dailyZodiac = i;
+    const grid = document.getElementById("zodiacGrid");
+    grid.querySelectorAll(".zodiac-btn").forEach(function (b) {
+      const on = Number(b.getAttribute("data-z")) === i;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    renderDaily(i);
+  }
+
+  function renderDaily(zBranch) {
+    if (!dailyInfo) dailyInfo = dailyTodayInfo();
+    const d = computeDaily(zBranch, dailyInfo);
+    document.getElementById("dailyZodiacTitle").textContent = ZODIAC_EMOJI[zBranch] + " " + ZODIACS[zBranch] + " 오늘의 운세";
+    document.getElementById("dailyZodiacTag").textContent = BRANCHES[zBranch] + "(" + BRANCH_HAN[zBranch] + ") · " + d.meta.chip;
+    document.getElementById("dailyScore").textContent = d.total + "점";
+    document.getElementById("dailySummary").textContent = d.summary;
+    const bar = document.getElementById("dailyGauge");
+    bar.style.width = d.total + "%";
+    bar.classList.toggle("low", d.total < 70);
+    document.getElementById("dailyGaugeNote").textContent = d.total >= 85 ? "매우 좋음" : (d.total >= 70 ? "좋음" : "차분히");
+    document.getElementById("dailyBasis").innerHTML =
+      '<span class="basis-chip">' + d.meta.chip + "</span>"
+      + '<span class="basis-chip' + (d.rel === "chung" ? " down" : "") + '">' + STEMS[dailyInfo.tp.stem] + BRANCHES[dailyInfo.tp.branch] + "일 기준</span>"
+      + '<span class="basis-chip">띠 오행 ' + d.key + "(" + OHENG_HAN[d.key] + ")</span>";
+    document.getElementById("dailyCats").innerHTML =
+      '<div class="cat-item"><div class="cat-head"><span>💰 재물운</span><span style="color:var(--gold)">' + d.money + "점</span></div>"
+      + '<p class="cat-text">' + d.moneyText + "</p></div>"
+      + '<div class="cat-item"><div class="cat-head"><span>💘 대인·애정운</span><span style="color:var(--gold)">' + d.people + "점</span></div>"
+      + '<p class="cat-text">' + d.peopleText + "</p></div>";
+    document.getElementById("dailyRx").innerHTML = "<b>오늘의 처방</b> — " + d.rx;
+    document.getElementById("dailyLucky").innerHTML =
+      '<div class="lucky-chip"><span>주의할 시간</span><strong>' + d.warnHour.replace("에는 서두른 결정을 피하세요.", "") + "</strong></div>"
+      + '<div class="lucky-chip"><span>주의할 방위</span><strong>' + d.warnDir.replace("으로 향하는 약속은 시간을 여유 있게 잡으세요.", "") + "</strong></div>"
+      + '<div class="lucky-chip"><span>행운의 색</span><strong>' + d.color + "</strong></div>";
+
+    /* 띠 오행에 맞는 행운 아이템 2종 (58종 풀에서 날짜·띠 시드로 고른다) */
+    const picks = takeUniqueProducts([productsOfOheng(d.key), productsOfOheng(d.nextKey), PRODUCTS], d.seed, [], 2);
+    document.getElementById("dailyItemText").innerHTML =
+      ZODIACS[zBranch] + "의 지지 <strong>" + BRANCHES[zBranch] + "(" + BRANCH_HAN[zBranch] + ")</strong>는 <strong>"
+      + d.key + "(" + OHENG_HAN[d.key] + ")</strong> 기운 — " + OHENG_ADVICE[d.key]
+      + " 오늘 일진과 견주어 아래 두 가지를 골랐어요.";
+    document.getElementById("dailyItemLinks").innerHTML = picks.map(function (p, idx) {
+      const badge = idx === 0 ? "띠의 " + d.key + " 기운" : "이어지는 " + (p.oheng) + " 기운";
+      return productCardHTML(p, badge);
+    }).join("");
+    document.getElementById("dailyItemLinks").style.gridTemplateColumns = "1fr 1fr";
+  }
+
+  let dailyInfo = null;
+
+  /* ---------- 🌙 꿈해몽 사전 ---------- */
+  const DREAM_CATS = ["전체", "재물·돈", "물·바다·불", "이빨·신체", "조상·귀신", "시험·직장", "연애·결혼", "동물·자연"];
+
+  const DREAMS = [
+    /* ── 재물·돈 ── */
+    { t: "돼지꿈", cat: "재물·돈", type: "길몽", k: "돼지 돈 재물 횡재 복권 저금통", oheng: "토",
+      body: "전통 해몽에서 돼지는 재물과 복을 상징해요. 살찐 돼지가 집으로 들어오거나 안고 있는 꿈은 목돈이 들어오거나 살림이 늘어나는 흐름으로 읽습니다.",
+      fix: "들어온 기회를 흘리지 않게, 오늘은 미뤄 둔 정산이나 청구를 먼저 정리해 보세요." },
+    { t: "똥 밟는 꿈", cat: "재물·돈", type: "길몽", k: "똥 똥물 화장실 재물 횡재", oheng: "토",
+      body: "더러운 것일수록 재물로 보는 것이 옛 해몽의 방식이에요. 똥을 밟거나 똥통에 빠지는 꿈은 생각지 못한 돈이 생기는 꿈으로 풀이합니다.",
+      fix: "웃돈이나 환급금이 있다면 오늘 한 번 확인해 보세요. 작은 돈이 흐름을 엽니다." },
+    { t: "돈을 줍는 꿈", cat: "재물·돈", type: "중립몽", k: "돈 지폐 동전 줍다 주운", oheng: "금",
+      body: "돈을 줍는 꿈은 재물이 들어오는 대신 걱정거리도 함께 온다고 봐요. 특히 누가 지켜보는 앞에서 주웠다면 그 돈에 얽힌 일이 생길 수 있습니다.",
+      fix: "공짜로 생긴 이득일수록 출처를 밝히고, 오늘은 지출을 한 번 더 확인하세요." },
+    { t: "돈을 잃어버리는 꿈", cat: "재물·돈", type: "길몽", k: "돈 잃어버리다 지갑 분실 도난", oheng: "금",
+      body: "잃는 꿈은 반대로 얻는 일로 보는 것이 해몽의 기본이에요. 지갑이나 돈을 잃어버리는 꿈은 오히려 막혀 있던 재물의 흐름이 트이는 신호로 읽습니다.",
+      fix: "오늘은 새로 들어올 자리를 비워 두세요. 정리한 서랍 하나가 좋은 시작입니다." },
+    { t: "복권에 당첨되는 꿈", cat: "재물·돈", type: "예지몽", k: "복권 로또 당첨 번호", oheng: "화",
+      body: "당첨되는 장면이 선명할수록 실제 당첨보다는 기회가 가까이 왔다는 뜻으로 봐요. 누군가와 함께 당첨됐다면 사람을 통해 이득이 오는 흐름입니다.",
+      fix: "오늘 떠오른 아이디어를 적어 두세요. 그 한 줄이 다음 기회의 씨앗이 됩니다." },
+    { t: "보석·금을 줍는 꿈", cat: "재물·돈", type: "길몽", k: "금 금반지 보석 다이아 귀걸이", oheng: "금",
+      body: "반짝이는 금속과 보석은 귀한 인연과 재물을 함께 뜻해요. 금반지를 줍는 꿈은 계약이나 약속이 이익으로 이어지는 꿈으로 풀이합니다.",
+      fix: "오늘 미뤄 둔 연락 한 통을 보내 보세요. 인연이 곧 재물이 됩니다." },
+    { t: "지갑을 잃어버리는 꿈", cat: "재물·돈", type: "흉몽", k: "지갑 분실 카드 현금 잃어버리다", oheng: "금",
+      body: "지갑은 내 재물의 그릇을 뜻해요. 지갑을 잃거나 카드가 사라지는 꿈은 새는 돈이나 관리 소홀을 경고하는 쪽으로 읽습니다.",
+      fix: "오늘 카드 내역과 구독 결제를 한 번 훑어 보세요. 새는 구멍을 막으면 충분합니다." },
+    { t: "남에게 돈을 빌려주는 꿈", cat: "재물·돈", type: "길몽", k: "돈 빌려주다 대출 이자", oheng: "수",
+      body: "베푸는 꿈은 크게 돌아온다고 봐요. 조건 없이 돈을 빌려주는 꿈은 신뢰가 재물로 바뀌는 흐름이고, 이자를 받는 꿈은 성실한 관리의 결실입니다.",
+      fix: "오늘 누군가에게 작은 것을 먼저 베풀어 보세요. 그 마음이 다음 재물을 부릅니다." },
+    { t: "집을 사는 꿈", cat: "재물·돈", type: "길몽", k: "집 건물 부동산 이사 매매", oheng: "토",
+      body: "집은 안정된 기반과 재산을 상징해요. 새집을 사거나 계약하는 꿈은 살림과 일의 기반이 단단해지는 길한 흐름입니다.",
+      fix: "오늘 책상이나 방 한 칸을 정리해 보세요. 자리가 잡히면 일도 잡힙니다." },
+    { t: "도둑이 드는 꿈", cat: "재물·돈", type: "길몽", k: "도둑 도난 강도 집", oheng: "금",
+      body: "도둑은 의외의 재물을 뜻하는 상징이에요. 도둑이 물건을 가져가는 꿈은 오히려 손실이 정리되고 새 수입이 들어오는 꿈으로 봅니다.",
+      fix: "오늘은 잠근 것을 한 번 더 확인하고, 대신 새로 들어올 자리를 마음에 그려 보세요." },
+    { t: "거지가 되는 꿈", cat: "재물·돈", type: "흉몽", k: "거지 가난 파산 빈털터리", oheng: "토",
+      body: "가난해지는 꿈은 재정에 대한 불안이 그대로 나타난 경우가 많아요. 다만 꿈속에서 누가 도와줬다면 막힌 흐름이 풀린다는 신호입니다.",
+      fix: "오늘은 고정비와 저축액을 숫자로 적어 보세요. 보이면 줄일 수 있습니다." },
+
+    /* ── 물·바다·불 ── */
+    { t: "맑은 물이 흐르는 꿈", cat: "물·바다·불", type: "길몽", k: "물 강 시냇물 맑은물 흐르다", oheng: "수",
+      body: "맑고 잔잔한 물은 재물과 마음의 흐름이 깨끗하다는 뜻이에요. 시냇물이 발목을 적시는 꿈은 작은 이익이 꾸준히 들어오는 흐름입니다.",
+      fix: "오늘 물을 자주 마시고, 미뤄 둔 정리를 하나 끝내 보세요. 흐름이 이어집니다." },
+    { t: "바다에 빠지는 꿈", cat: "물·바다·불", type: "흉몽", k: "바다 빠지다 익사 파도 물놀이", oheng: "수",
+      body: "넓은 바다는 감당하기 어려운 일이나 감정을 뜻해요. 빠졌는데 헤엄쳐 나왔다면 위기를 스스로 넘긴다는 뜻이라 결과는 좋습니다.",
+      fix: "오늘 벌인 일이 너무 많다면 하나를 내려놓으세요. 버티는 것보다 줄이는 게 답일 때가 있습니다." },
+    { t: "홍수가 나는 꿈", cat: "물·바다·불", type: "길몽", k: "홍수 큰물 범람 물난리", oheng: "수",
+      body: "큰물이 밀려오는 꿈은 재물이 한꺼번에 들어오는 꿈으로 읽어요. 다만 물이 무서웠다면 그만큼 책임도 커진다는 경고입니다.",
+      fix: "들어올 것을 받을 그릇을 오늘 준비해 두세요. 통장과 서류를 정리하면 좋습니다." },
+    { t: "비를 맞는 꿈", cat: "물·바다·불", type: "길몽", k: "비 소나기 우산 장마 맞다", oheng: "수",
+      body: "비는 하늘의 은혜와 새 소식을 뜻해요. 기분 좋게 비를 맞는 꿈은 좋은 소식이 오고, 우산을 씌워 주는 사람이 있다면 귀인을 만나는 꿈입니다.",
+      fix: "오늘 받은 연락은 미루지 말고 바로 답해 보세요. 소식이 기회로 이어집니다." },
+    { t: "불이 활활 타오르는 꿈", cat: "물·바다·불", type: "길몽", k: "불 화재 활활 타다 모닥불", oheng: "화",
+      body: "불은 열정과 번창을 뜻해요. 불길이 크고 환하게 타오를수록 하는 일이 잘 풀리고 이름이 알려지는 길몽으로 풀이합니다.",
+      fix: "오늘 미뤄 둔 발표나 제안을 꺼내 보세요. 불은 드러낼 때 커집니다." },
+    { t: "집에 불이 나는 꿈", cat: "물·바다·불", type: "길몽", k: "집 화재 불타다 소방차", oheng: "화",
+      body: "집이 타는 꿈은 놀라지만 해몽에서는 살림이 번창한다는 뜻으로 봐요. 불이 꺼지지 않고 활활 타면 그 기운이 오래간다는 신호입니다.",
+      fix: "오늘 집안의 오래된 물건 하나를 정리해 보세요. 새 기운이 들어올 자리가 생깁니다." },
+    { t: "물에 빠져 죽는 꿈", cat: "물·바다·불", type: "길몽", k: "익사 죽다 물 빠지다 강", oheng: "수",
+      body: "죽는 꿈은 대개 '끝나고 새로 시작된다'는 뜻이에요. 물에 잠기는 꿈은 재물이 들어오는 꿈으로 보며, 특히 흙탕물이 아니면 길하게 봅니다.",
+      fix: "오늘 끝낼 일을 하나 정해 마무리하세요. 끝이 있어야 다음이 열립니다." },
+    { t: "흙탕물이 넘치는 꿈", cat: "물·바다·불", type: "흉몽", k: "흙탕물 진흙 탁한물", oheng: "토",
+      body: "탁한 물은 섞인 일과 시끄러운 소문을 뜻해요. 흙탕물에 옷이 젖는 꿈은 말실수나 오해로 곤란을 겪을 수 있다는 경고입니다.",
+      fix: "오늘은 확인되지 않은 이야기를 옮기지 마세요. 입을 닫는 것이 가장 좋은 방어입니다." },
+    { t: "홍수에 집이 잠기는 꿈", cat: "물·바다·불", type: "흉몽", k: "침수 물난리 집 잠기다", oheng: "수",
+      body: "기반이 물에 잠기는 꿈은 감당하기 어려운 지출이나 책임을 뜻해요. 다만 물이 빠지고 집이 남았다면 위기를 넘긴다는 뜻입니다.",
+      fix: "오늘 예정에 없는 지출을 한 번 점검하세요. 미리 막는 것이 가장 싼 방법입니다." },
+    { t: "촛불이 꺼지는 꿈", cat: "물·바다·불", type: "흉몽", k: "촛불 꺼지다 어둠 촛대", oheng: "화",
+      body: "작은 불이 꺼지는 꿈은 의욕이 떨어지거나 관계가 소원해지는 흐름을 뜻해요. 누군가 다시 불을 붙여 줬다면 도움을 받는 꿈입니다.",
+      fix: "오늘은 무리하게 밀어붙이지 말고 일찍 쉬세요. 불은 다시 붙이면 됩니다." },
+    { t: "수영하는 꿈", cat: "물·바다·불", type: "길몽", k: "수영 헤엄 수영장 바다", oheng: "수",
+      body: "물 위를 자유롭게 헤엄치는 꿈은 일과 관계를 내 뜻대로 이끄는 힘을 뜻해요. 힘들게 헤엄쳤다면 목표가 멀지 않다는 신호입니다.",
+      fix: "오늘은 몸을 움직여 보세요. 짧은 산책이나 스트레칭이 흐름을 이어 줍니다." },
+    { t: "우물이 마르는 꿈", cat: "물·바다·불", type: "흉몽", k: "우물 샘 마르다 물이 없다", oheng: "수",
+      body: "우물은 재물과 기운의 근원을 뜻해요. 물이 마르는 꿈은 체력이나 여유가 바닥나고 있다는 신호로 읽습니다.",
+      fix: "오늘은 새로운 일을 벌이지 말고 쉬는 쪽을 고르세요. 채우는 날이 필요합니다." },
+
+    /* ── 이빨·신체 ── */
+    { t: "이빨 빠지는 꿈", cat: "이빨·신체", type: "흉몽", k: "이빨 빠지다 치아 이 피", oheng: "금",
+      body: "이가 빠지는 꿈은 가장 많이 찾는 꿈이에요. 전통적으로는 가족의 건강이나 걱정거리를 조심하라는 뜻이고, 피가 났다면 근심이 곧 정리된다는 쪽으로 봅니다.",
+      fix: "오늘 가족에게 안부 전화를 해 보세요. 한 통이면 충분합니다." },
+    { t: "이빨이 깨지는 꿈", cat: "이빨·신체", type: "흉몽", k: "이빨 부러지다 깨지다 치아", oheng: "금",
+      body: "이가 부러지거나 깨지는 꿈은 자존심이 상하거나 하던 일이 틀어질 수 있다는 신호예요. 다만 떨어진 조각을 주웠다면 회복이 빠릅니다.",
+      fix: "오늘은 반박보다 확인을 먼저 하세요. 한 번 참으면 관계가 남습니다." },
+    { t: "머리카락이 빠지는 꿈", cat: "이빨·신체", type: "흉몽", k: "머리카락 빠지다 탈모 대머리", oheng: "목",
+      body: "머리카락은 생기와 자신감을 뜻해요. 한 움큼 빠지는 꿈은 피로와 스트레스가 쌓였다는 신호이고, 새로 자라는 꿈은 회복을 뜻합니다.",
+      fix: "오늘은 잠을 한 시간 더 자 보세요. 채우는 잠이 가장 빠른 회복입니다." },
+    { t: "피를 흘리는 꿈", cat: "이빨·신체", type: "길몽", k: "피 출혈 다치다 상처", oheng: "화",
+      body: "피는 재물과 생명력을 상징해요. 피를 흘리는 꿈은 오히려 재물이 들어오는 꿈으로 보며, 피가 옷에 묻었다면 큰 이익이 온다고 풀이합니다.",
+      fix: "오늘은 미뤄 둔 돈 이야기를 꺼내 보세요. 정산과 청구에 힘이 실리는 날입니다." },
+    { t: "몸에 상처가 나는 꿈", cat: "이빨·신체", type: "중립몽", k: "상처 다치다 넘어지다 멍", oheng: "금",
+      body: "상처는 작은 시행착오를 뜻해요. 스스로 다친 꿈은 내 판단으로 생긴 손실, 남에게 다친 꿈은 관계에서 생긴 마찰로 나눠 읽습니다.",
+      fix: "오늘은 서두르지 말고 한 번 더 확인하세요. 확인이 상처를 막습니다." },
+    { t: "손톱이 빠지는 꿈", cat: "이빨·신체", type: "흉몽", k: "손톱 발톱 빠지다 부러지다", oheng: "금",
+      body: "손톱은 생활의 작은 힘과 보호를 뜻해요. 빠지거나 부러지는 꿈은 사소한 일로 신경이 쓰이는 날이라는 신호입니다.",
+      fix: "오늘은 작은 약속을 지키는 데 집중하세요. 신뢰는 그렇게 쌓입니다." },
+    { t: "눈이 잘 안 보이는 꿈", cat: "이빨·신체", type: "흉몽", k: "눈 안개 시야 실명 안경", oheng: "수",
+      body: "앞이 흐려 보이는 꿈은 판단이 흐려지고 있다는 신호예요. 안경을 찾거나 누가 길을 알려줬다면 도움을 받아 흐름을 잡는다는 뜻입니다.",
+      fix: "오늘 결정을 미뤄야 할 일 하나를 정해 두세요. 미루는 것도 전략입니다." },
+    { t: "다리를 다치는 꿈", cat: "이빨·신체", type: "흉몽", k: "다리 부러지다 다치다 깁스", oheng: "목",
+      body: "다리는 이동과 진로를 뜻해요. 다리를 다치는 꿈은 하던 일이 잠시 멈추거나 이동 계획이 틀어질 수 있다는 신호로 읽습니다.",
+      fix: "오늘은 이동 일정에 여유를 두세요. 10분 일찍 나서면 마음이 편합니다." },
+    { t: "머리가 커지는 꿈", cat: "이빨·신체", type: "길몽", k: "머리 대머리 커지다", oheng: "수",
+      body: "머리는 생각과 지위를 상징해요. 머리가 커지거나 맑아지는 꿈은 판단력이 좋아지고 윗사람의 인정을 받는 길한 흐름입니다.",
+      fix: "오늘은 생각만 하지 말고 한 줄로 적어 보세요. 정리가 곧 성과입니다." },
+    { t: "배가 아픈 꿈", cat: "이빨·신체", type: "중립몽", k: "배 아프다 속 쓰리다 체하다", oheng: "토",
+      body: "배는 받아들이고 소화하는 힘을 뜻해요. 배가 아픈 꿈은 감당하기 버거운 일이 있다는 신호이고, 편안해졌다면 곧 풀린다는 뜻입니다.",
+      fix: "오늘은 먹는 것을 가볍게 하고, 부탁받은 일 하나는 정중히 미뤄 보세요." },
+
+    /* ── 조상·귀신 ── */
+    { t: "돌아가신 부모님이 나타나는 꿈", cat: "조상·귀신", type: "예지몽", k: "돌아가신 부모님 아버지 어머니 조상", oheng: "토",
+      body: "돌아가신 부모님이 웃으며 나타나면 집안에 좋은 일이 생긴다는 예지몽으로 봐요. 무언가를 건네거나 말없이 바라봤다면 챙기라는 당부로 읽습니다.",
+      fix: "오늘은 가족과 식사 한 끼를 함께하거나, 제사·성묘 계획을 한 번 생각해 보세요." },
+    { t: "조상 묘를 보는 꿈", cat: "조상·귀신", type: "길몽", k: "묘 산소 성묘 무덤 조상", oheng: "토",
+      body: "산소나 묘가 깨끗하고 잘 보이면 집안이 안정되고 자손이 번창한다는 길몽이에요. 묘가 무너져 있으면 손볼 일이 있다는 신호로 봅니다.",
+      fix: "오늘은 집안 어른께 안부를 전해 보세요. 그 연락이 뿌리를 이어 줍니다." },
+    { t: "조상이 웃는 꿈", cat: "조상·귀신", type: "길몽", k: "조상 웃다 할머니 할아버지", oheng: "토",
+      body: "조상이 환하게 웃는 꿈은 가문의 기운이 밝아진다는 뜻이에요. 특히 시험이나 면접을 앞두고 나온다면 좋은 흐름으로 봅니다.",
+      fix: "오늘 준비해 둔 계획을 한 번 소리 내어 읽어 보세요. 자신감이 운을 끌어옵니다." },
+    { t: "귀신이 따라오는 꿈", cat: "조상·귀신", type: "흉몽", k: "귀신 따라오다 유령 무서움", oheng: "수",
+      body: "귀신이 따라오는 꿈은 찜찜한 일이나 해결하지 못한 감정이 붙어 있다는 신호예요. 무섭지 않게 돌아봤다면 곧 정리됩니다.",
+      fix: "오늘은 미뤄 둔 사과나 정리를 하나 끝내 보세요. 붙은 것은 끝내야 떨어집니다." },
+    { t: "귀신과 싸우는 꿈", cat: "조상·귀신", type: "길몽", k: "귀신 싸우다 이기다 퇴치", oheng: "화",
+      body: "귀신과 맞서 싸우는 꿈은 어려운 일을 이겨낼 힘이 있다는 뜻이에요. 이겼다면 경쟁에서 앞서거나 고민이 풀리는 길몽입니다.",
+      fix: "오늘은 피하던 문제 하나를 정면으로 다뤄 보세요. 싸울 준비가 이미 되어 있습니다." },
+    { t: "무덤에서 물건을 줍는 꿈", cat: "조상·귀신", type: "길몽", k: "무덤 묘 줍다 유물", oheng: "토",
+      body: "묘나 무덤에서 물건을 얻는 꿈은 조상의 도움으로 뜻밖의 이득을 얻는 꿈으로 봐요. 다만 기분이 나빴다면 조심하라는 경고도 함께 담깁니다.",
+      fix: "오늘 받은 조언이나 소개를 소중히 여기세요. 사람이 곧 유물입니다." },
+    { t: "제사를 지내는 꿈", cat: "조상·귀신", type: "예지몽", k: "제사 차례 상 차리다 조상", oheng: "토",
+      body: "제사 지내는 꿈은 집안의 안녕과 이어짐을 뜻해요. 상이 풍성했다면 살림이 넉넉해지고, 정성스럽게 지냈다면 걱정이 줄어듭니다.",
+      fix: "오늘은 식탁을 조금 더 정성껏 차려 보세요. 작은 정성이 큰 기운을 부릅니다." },
+    { t: "귀신에게 쫓기는 꿈", cat: "조상·귀신", type: "흉몽", k: "귀신 쫓기다 도망 숨다", oheng: "수",
+      body: "쫓기는 꿈은 책임이나 일정에 밀리고 있다는 마음이 그대로 나타난 것이에요. 숨었는데 들키지 않았다면 잠시 쉬어도 된다는 뜻입니다.",
+      fix: "오늘 할 일 목록에서 하나를 지워 보세요. 줄이는 것도 해내는 일입니다." },
+    { t: "죽은 사람과 함께 길을 가는 꿈", cat: "조상·귀신", type: "예지몽", k: "죽은 사람 유명인 함께 걷다", oheng: "토",
+      body: "돌아가신 사람과 동행하는 꿈은 큰 변화를 앞두고 있다는 예지몽으로 읽어요. 길이 밝고 편안했다면 그 변화는 좋은 쪽입니다.",
+      fix: "오늘은 새로운 제안에 귀를 기울여 보세요. 문이 열리는 소리는 작게 납니다." },
+    { t: "무덤이 무너지는 꿈", cat: "조상·귀신", type: "흉몽", k: "무덤 무너지다 묘 파헤치다", oheng: "토",
+      body: "묘가 무너지거나 파헤쳐지는 꿈은 집안의 기반이 흔들린다는 신호로 봐요. 다만 무너진 자리에 새 흙을 덮었다면 회복이 빠릅니다.",
+      fix: "오늘은 가족과 돈·집안 이야기를 한 번 꺼내 보세요. 미리 맞추면 흔들리지 않습니다." },
+
+    /* ── 시험·직장 ── */
+    { t: "시험에 떨어지는 꿈", cat: "시험·직장", type: "길몽", k: "시험 떨어지다 불합격 수험생", oheng: "수",
+      body: "떨어지는 꿈은 반대로 합격을 뜻하는 대표적인 역몽이에요. 시험지를 못 받았거나 답을 몰라 당황했다면 오히려 기대 이상의 결과가 옵니다.",
+      fix: "오늘은 준비한 것을 한 번 더 훑어보세요. 마지막 확인이 결과를 바꿉니다." },
+    { t: "시험에 합격하는 꿈", cat: "시험·직장", type: "중립몽", k: "시험 합격 붙다 점수", oheng: "수",
+      body: "합격하는 꿈은 바람이 그대로 나타난 경우가 많아요. 꿈속에서 기뻤다면 긴장을 풀라는 신호, 불안했다면 실전 준비를 더 하라는 뜻입니다.",
+      fix: "오늘은 결과보다 과정을 점검해 보세요. 준비가 쌓이면 불안이 줄어듭니다." },
+    { t: "시험을 못 치르는 꿈", cat: "시험·직장", type: "흉몽", k: "시험 늦다 못 가다 수험표", oheng: "수",
+      body: "시험 시간에 늦거나 자리를 못 찾는 꿈은 준비 부족과 조급함이 만든 꿈이에요. 다만 그래도 시험을 봤다면 기회를 놓치지 않는다는 뜻입니다.",
+      fix: "오늘은 일정과 준비물을 미리 챙겨 두세요. 10분의 여유가 하루를 지킵니다." },
+    { t: "승진하는 꿈", cat: "시험·직장", type: "길몽", k: "승진 진급 발령 사장", oheng: "화",
+      body: "승진하는 꿈은 노력이 인정받는 흐름이에요. 자리만 올라가고 일이 많았다면 책임이 늘어난다는 뜻이니 균형을 함께 보세요.",
+      fix: "오늘은 성과를 한 줄로 정리해 두세요. 말할 수 있어야 인정받습니다." },
+    { t: "퇴사하는 꿈", cat: "시험·직장", type: "중립몽", k: "퇴사 사직서 그만두다 이직", oheng: "금",
+      body: "퇴사하는 꿈은 지금의 방식을 벗어나고 싶은 마음의 표현이에요. 홀가분했다면 새 길로 갈 준비가 된 것이고, 후회했다면 조건을 다시 볼 때입니다.",
+      fix: "오늘은 옮기고 싶은 이유를 세 줄로 적어 보세요. 이유가 보이면 선택이 쉬워집니다." },
+    { t: "상사에게 야단맞는 꿈", cat: "시험·직장", type: "길몽", k: "상사 야단 꾸지람 사장 화내다", oheng: "화",
+      body: "전통 해몽에서는 윗사람에게 꾸지람을 듣는 꿈이 오히려 신뢰가 쌓이는 꿈으로 풀이돼요. 관심을 받고 있다는 뜻이기도 합니다.",
+      fix: "오늘은 지적받은 부분을 하나만 고쳐 보세요. 그 한 가지가 평가를 바꿉니다." },
+    { t: "이력서를 내는 꿈", cat: "시험·직장", type: "길몽", k: "이력서 지원 면접 취업", oheng: "목",
+      body: "새 자리를 향해 문을 두드리는 꿈은 시작의 기운이 살아 있다는 뜻이에요. 면접을 봤다면 좋은 인연이 곧 닿는다는 흐름입니다.",
+      fix: "오늘은 소개나 지원 기회 하나에 답해 보세요. 첫걸음이 가장 무겁고 가장 중요합니다." },
+    { t: "회의에서 발표하는 꿈", cat: "시험·직장", type: "길몽", k: "회의 발표 프레젠테이션 말하다", oheng: "화",
+      body: "여럿 앞에서 이야기하는 꿈은 표현력과 영향력이 커지는 신호예요. 말이 막히지 않았다면 실제 자리에서도 좋은 평가를 받습니다.",
+      fix: "오늘은 하고 싶은 말을 소리 내어 세 번 연습해 보세요. 발표는 준비가 절반입니다." },
+    { t: "사무실이 으스스한 꿈", cat: "시험·직장", type: "흉몽", k: "사무실 회사 어둠 으스스", oheng: "수",
+      body: "일하는 공간이 어둡고 으스스한 꿈은 사람 사이의 긴장이나 불편한 분위기를 뜻해요. 누군가 불을 켰다면 도와줄 사람이 있다는 신호입니다.",
+      fix: "오늘은 불필요한 한마디를 참아 보세요. 분위기는 말에서 갈립니다." },
+    { t: "월급을 받는 꿈", cat: "시험·직장", type: "길몽", k: "월급 봉투 급여 돈 받다", oheng: "금",
+      body: "월급이나 봉투를 받는 꿈은 노력의 대가가 들어오는 꿈이에요. 금액이 컸다면 그만큼 평가가 올라간다는 뜻으로 읽습니다.",
+      fix: "오늘은 받은 것 중 일부를 먼저 저축해 보세요. 남기는 습관이 다음 달을 바꿉니다." },
+
+    /* ── 연애·결혼 ── */
+    { t: "결혼하는 꿈", cat: "연애·결혼", type: "중립몽", k: "결혼 웨딩드레스 예식 신부 신랑", oheng: "화",
+      body: "결혼하는 꿈은 전통적으로 이별이나 관계의 변화로 읽는 역몽이에요. 즐거웠다면 새 인연이, 불안했다면 지금 관계를 점검하라는 뜻입니다.",
+      fix: "오늘은 가까운 사람에게 고마운 마음을 한 번 표현해 보세요. 관계가 정리됩니다." },
+    { t: "이별하는 꿈", cat: "연애·결혼", type: "길몽", k: "이별 헤어지다 이혼 떠나다", oheng: "금",
+      body: "헤어지는 꿈은 오히려 관계가 깊어진다는 역몽으로 봐요. 미련 없이 보냈다면 마음의 정리가 끝났다는 뜻이기도 합니다.",
+      fix: "오늘은 마음에 남은 말을 정리해 적어 보세요. 안 보내도 적으면 가벼워집니다." },
+    { t: "키스하는 꿈", cat: "연애·결혼", type: "길몽", k: "키스 뽀뽀 입맞춤 입술", oheng: "화",
+      body: "키스는 가까워짐과 신뢰를 뜻해요. 좋아하는 사람과 했다면 관계가 한 단계 올라가고, 낯선 사람과 했다면 새 인연이 다가온다는 신호입니다.",
+      fix: "오늘은 먼저 다가가 보세요. 한 걸음이 관계의 온도를 바꿉니다." },
+    { t: "애인과 싸우는 꿈", cat: "연애·결혼", type: "중립몽", k: "싸우다 다투다 애인 갈등", oheng: "화",
+      body: "싸우는 꿈은 쌓인 감정이 꿈에서 풀린 경우가 많아요. 꿈속에서 화해했다면 실제 관계는 더 단단해지고, 헤어졌다면 대화가 필요하다는 신호입니다.",
+      fix: "오늘은 잘잘못보다 내 마음을 말해 보세요. 감정은 말로 풀어야 합니다." },
+    { t: "임신하는 꿈", cat: "연애·결혼", type: "길몽", k: "임신 배 아기 태몽", oheng: "수",
+      body: "임신하는 꿈은 새 일이나 재물이 자라고 있다는 길몽이에요. 배가 부르고 편안했다면 그 일이 잘 무르익고 있다는 뜻입니다.",
+      fix: "오늘은 준비 중인 일에 물과 시간을 주세요. 서두르면 익지 않습니다." },
+    { t: "아기를 낳는 꿈", cat: "연애·결혼", type: "길몽", k: "출산 아기 낳다 분만", oheng: "목",
+      body: "아기를 낳는 꿈은 오래 준비한 일이 결실을 맺는 꿈이에요. 건강한 아기였다면 그 결과가 오래간다는 뜻으로 봅니다.",
+      fix: "오늘은 미뤄 둔 마무리 하나를 끝내세요. 결실은 끝맺음에서 옵니다." },
+    { t: "아기가 우는 꿈", cat: "연애·결혼", type: "중립몽", k: "아기 울다 젖병 돌보다", oheng: "수",
+      body: "아기 울음은 도움이 필요한 일이나 새로운 소식을 뜻해요. 달래서 조용해졌다면 곧 정리되고, 계속 울었다면 돌봄이 필요한 일이 있다는 신호입니다.",
+      fix: "오늘은 누군가의 부탁 하나에 답해 보세요. 작은 돌봄이 관계를 살립니다." },
+    { t: "연인을 잃어버리는 꿈", cat: "연애·결혼", type: "흉몽", k: "잃어버리다 애인 찾다 실종", oheng: "금",
+      body: "연인을 놓치거나 찾지 못하는 꿈은 관계에 대한 불안이 나타난 것이에요. 다시 만났다면 신뢰가 회복된다는 뜻으로 읽습니다.",
+      fix: "오늘은 상대의 이야기를 끝까지 들어 보세요. 들어주는 것이 가장 큰 안심입니다." },
+    { t: "첫사랑이 나타나는 꿈", cat: "연애·결혼", type: "예지몽", k: "첫사랑 옛연인 그리운 사람", oheng: "목",
+      body: "첫사랑이 나오는 꿈은 지금의 나에게 새로운 설렘이 필요하다는 신호예요. 그 사람과 대화했다면 미뤄 둔 감정이 정리될 시기입니다.",
+      fix: "오늘은 오래 미뤄 둔 취미나 만남 하나를 잡아 보세요. 설렘은 새로 만들 수 있습니다." },
+    { t: "결혼식에서 도망치는 꿈", cat: "연애·결혼", type: "흉몽", k: "결혼식 도망 예식 웨딩", oheng: "금",
+      body: "결혼식에서 도망치는 꿈은 큰 결정을 앞두고 마음이 흔들린다는 뜻이에요. 누가 붙잡았다면 주변의 도움으로 결정을 내리게 됩니다.",
+      fix: "오늘은 결정을 하루 미뤄도 괜찮아요. 대신 왜 망설이는지 적어 보세요." },
+
+    /* ── 동물·자연 ── */
+    { t: "뱀을 보는 꿈", cat: "동물·자연", type: "길몽", k: "뱀 구렁이 독사 태몽 재물", oheng: "목",
+      body: "뱀은 재물과 지혜, 태몽을 함께 뜻하는 대표적인 길조예요. 뱀이 집으로 들어오거나 몸을 감으면 큰 재물이 들어온다는 꿈으로 풀이합니다.",
+      fix: "오늘은 미뤄 둔 돈 이야기를 꺼내 보세요. 흐름이 열려 있습니다." },
+    { t: "뱀에게 물리는 꿈", cat: "동물·자연", type: "길몽", k: "뱀 물리다 이빨 독", oheng: "화",
+      body: "뱀에게 물리는 꿈은 아프지만 재물운이 강해지는 길몽이에요. 특히 손이나 발을 물렸다면 일이나 재물이 내게 붙는다는 뜻입니다.",
+      fix: "오늘은 좋은 제안을 거절하지 마세요. 물린 자리가 곧 인연입니다." },
+    { t: "용이 하늘로 오르는 꿈", cat: "동물·자연", type: "길몽", k: "용 승천 하늘 구름", oheng: "토",
+      body: "용이 하늘로 오르는 꿈은 가장 큰 길몽 중 하나예요. 하는 일이 크게 트이고 이름이 알려지며, 시험·승진·사업에서 좋은 결과를 뜻합니다.",
+      fix: "오늘은 미뤄 둔 도전 하나를 시작하세요. 오르는 기운은 잡을 때 붙습니다." },
+    { t: "호랑이를 타는 꿈", cat: "동물·자연", type: "길몽", k: "호랑이 범 타다 산", oheng: "목",
+      body: "호랑이는 권력과 큰 힘을 뜻해요. 호랑이를 타고 산을 내려오는 꿈은 큰 권한이나 좋은 자리를 얻는 꿈으로 봅니다.",
+      fix: "오늘은 맡은 일에서 앞장서 보세요. 리더의 자리는 먼저 서는 사람에게 옵니다." },
+    { t: "개에게 물리는 꿈", cat: "동물·자연", type: "길몽", k: "개 물리다 강아지 짖다", oheng: "토",
+      body: "개에게 물리는 꿈은 충직한 인연이 생기거나 좋은 소식이 온다는 꿈으로 읽어요. 짖기만 했다면 가까운 사람의 도움을 받는다는 뜻입니다.",
+      fix: "오늘은 오래된 친구에게 연락해 보세요. 의리는 그렇게 이어집니다." },
+    { t: "고양이가 따라오는 꿈", cat: "동물·자연", type: "흉몽", k: "고양이 야옹 따라오다", oheng: "수",
+      body: "고양이는 매력이지만 배신이나 은밀한 일을 뜻하기도 해요. 낯선 고양이가 따라오는 꿈은 조심할 사람이 있다는 신호로 읽습니다.",
+      fix: "오늘은 중요한 이야기를 넓게 퍼뜨리지 마세요. 말은 좁게, 행동은 분명하게." },
+    { t: "집에 새가 들어오는 꿈", cat: "동물·자연", type: "길몽", k: "새 들어오다 참새 제비", oheng: "화",
+      body: "새가 집으로 들어오는 꿈은 반가운 소식과 손님이 오는 꿈이에요. 새가 노래했다면 기쁜 일이, 날아갔다면 소식이 멀어진다는 뜻입니다.",
+      fix: "오늘은 집안을 조금 정돈해 두세요. 손님과 소식이 들어올 자리가 생깁니다." },
+    { t: "까치가 우는 꿈", cat: "동물·자연", type: "길몽", k: "까치 울다 새 소식", oheng: "화",
+      body: "까치는 반가운 소식을 뜻하는 대표적인 길조예요. 아침에 우는 까치를 보는 꿈은 기다리던 연락이나 좋은 소식이 온다는 뜻입니다.",
+      fix: "오늘은 연락을 기다리지 말고 먼저 보내 보세요. 소식은 왕복에서 커집니다." },
+    { t: "나무가 무성한 꿈", cat: "동물·자연", type: "길몽", k: "나무 숲 잎 푸르다", oheng: "목",
+      body: "나무는 성장과 건강, 집안의 기반을 뜻해요. 잎이 무성하고 열매가 맺힌 꿈은 하는 일이 잘 자라고 가족이 편안하다는 뜻입니다.",
+      fix: "오늘은 미뤄 둔 공부나 운동을 10분만 해 보세요. 자라는 것은 매일에서 옵니다." },
+    { t: "꽃이 피는 꿈", cat: "동물·자연", type: "길몽", k: "꽃 피다 벚꽃 장미 꽃밭", oheng: "화",
+      body: "꽃이 피는 꿈은 기쁨과 연애, 좋은 평가를 뜻해요. 활짝 핀 꽃을 보는 꿈은 오래 준비한 일이 드러나 칭찬을 받는다는 흐름입니다.",
+      fix: "오늘은 나를 조금 꾸며 보세요. 드러나는 날에는 준비가 힘입니다." },
+    { t: "벌에 쏘이는 꿈", cat: "동물·자연", type: "길몽", k: "벌 쏘이다 꿀벌 벌집", oheng: "화",
+      body: "벌에 쏘이는 꿈은 아프지만 재물과 좋은 소식이 들어오는 길몽이에요. 벌집을 얻었다면 큰 이득이 온다는 뜻으로 봅니다.",
+      fix: "오늘은 작은 아이디어를 하나 팔아 보세요. 쓰이는 순간 재물이 됩니다." },
+    { t: "거미가 집을 짓는 꿈", cat: "동물·자연", type: "길몽", k: "거미 거미줄 집짓다", oheng: "토",
+      body: "거미는 재물과 기회를 잡는 힘을 뜻해요. 거미가 줄을 치고 있는 꿈은 노력이 결실로 이어지고, 거미줄이 크면 그만큼 크게 들어옵니다.",
+      fix: "오늘은 오래 준비한 계획을 한 줄 더 구체적으로 적어 보세요." },
+    { t: "쥐가 집에 들어오는 꿈", cat: "동물·자연", type: "길몽", k: "쥐 들어오다 쥐떼 창고", oheng: "수",
+      body: "쥐는 재물을 뜻하는 길조예요. 쥐가 창고나 부엌에 들어오는 꿈은 곳간이 차고 돈이 모인다는 꿈으로 풀이합니다.",
+      fix: "오늘은 고정비와 저축을 한 번 점검해 보세요. 모으는 자리에 돈이 붙습니다." },
+    { t: "소를 끌고 가는 꿈", cat: "동물·자연", type: "길몽", k: "소 황소 끌고가다 목장", oheng: "토",
+      body: "소는 재물과 성실함, 농사의 결실을 뜻해요. 소를 끌고 오는 꿈은 큰 재물이 들어오고, 끌고 가는 꿈은 오래 쌓은 것이 결실을 이룬다는 뜻입니다.",
+      fix: "오늘은 미뤄 둔 일을 끝까지 해 보세요. 성실함이 곧 재물입니다." },
+    { t: "땅이 갈라지는 꿈", cat: "동물·자연", type: "흉몽", k: "땅 갈라지다 지진 구멍", oheng: "토",
+      body: "땅이 갈라지는 꿈은 기반이 흔들리는 느낌이나 갑작스러운 변화를 뜻해요. 다만 갈라진 틈에서 물이나 새싹이 보였다면 회복이 빠릅니다.",
+      fix: "오늘은 믿고 있던 조건 하나를 다시 확인해 보세요. 미리 알면 대비할 수 있습니다." }
+  ];
+
+  let dreamCat = "전체";
+
+  function normText(s) {
+    return String(s || "").toLowerCase().replace(/\s+/g, "");
+  }
+
+  function dreamProduct(d) {
+    const pool = productsOfOheng(d.oheng);
+    const seed = hashSeed(d.t + "|" + d.oheng);
+    const list = pool.length ? pool : PRODUCTS;
+    return list[seed % list.length];
+  }
+
+  function renderDreamList() {
+    const q = normText(document.getElementById("dreamSearch").value);
+    /* 검색어가 있으면 제목 > 키워드 > 본문 > 카테고리 순으로 점수를 매겨 관련도 높은 꿈부터 보여준다 */
+    const scored = [];
+    DREAMS.forEach(function (d) {
+      if (dreamCat !== "전체" && d.cat !== dreamCat) return;
+      if (!q) { scored.push({ d: d, s: 0 }); return; }
+      let score = 0;
+      if (normText(d.t).indexOf(q) >= 0) score += 6;
+      if (normText(d.k).indexOf(q) >= 0) score += 3;
+      if (normText(d.body + d.fix).indexOf(q) >= 0) score += 1;
+      if (normText(d.cat).indexOf(q) >= 0) score += 0.5;
+      if (score > 0) scored.push({ d: d, s: score });
+    });
+    scored.sort(function (a, b) { return b.s - a.s; });
+    const rows = scored.map(function (x) { return x.d; });
+    const box = document.getElementById("dreamList");
+    const count = document.getElementById("dreamCount");
+    if (!rows.length) {
+      count.textContent = "「" + document.getElementById("dreamSearch").value + "」에 맞는 꿈을 찾지 못했어요.";
+      box.innerHTML = '<div class="dream-empty">검색어 <b>' + escapeHtml(document.getElementById("dreamSearch").value)
+        + "</b> 로는 꿈을 찾지 못했어요.<br />다른 낱말(예: 돼지, 물, 이빨, 뱀)로 찾아보시거나 카테고리를 <b>전체</b>로 바꿔 보세요.</div>";
+      return;
+    }
+    count.textContent = (dreamCat === "전체" ? "전체" : dreamCat) + " 꿈풀이 " + rows.length + "편"
+      + (q ? " · 검색어 「" + document.getElementById("dreamSearch").value + "」" : " · 궁금한 꿈을 검색해 보세요");
+    const badgeClass = { "길몽": "gil", "흉몽": "hyung", "예지몽": "yeji", "중립몽": "jung" };
+    box.innerHTML = rows.map(function (d) {
+      const p = dreamProduct(d);
+      return '<article class="dream-card" data-cat="' + d.cat + '">'
+        + '<div class="dream-head"><h3>' + d.t + '</h3><span class="badge ' + (badgeClass[d.type] || "jung") + '">' + d.type + "</span></div>"
+        + '<p class="dream-body">' + d.body + "</p>"
+        + '<p class="dream-fix"><b>오늘의 처방</b>' + d.fix + "</p>"
+        + '<a class="dream-item" href="' + p.link + '" target="_blank" rel="noopener sponsored" title="' + p.name + '">'
+        + "🛍️ 행운 아이템 · " + p.name + " · " + p.price + "</a>"
+        + "</article>";
+    }).join("");
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function setDreamCat(cat, btn) {
+    dreamCat = cat;
+    document.querySelectorAll("#dreamChips .chip").forEach(function (b) { b.classList.remove("active"); });
+    if (btn) btn.classList.add("active");
+    renderDreamList();
+  }
+
+  function initDreamPanel() {
+    document.getElementById("dreamTotal").textContent = DREAMS.length + "편";
+    document.getElementById("dreamChips").innerHTML = DREAM_CATS.map(function (c) {
+      return '<button type="button" class="chip' + (c === dreamCat ? " active" : "") + '" onclick="setDreamCat(\'' + c + "', this)\">" + c + "</button>";
+    }).join("");
+    document.getElementById("dreamSearch").addEventListener("input", renderDreamList);
+    renderDreamList();
+  }
+
+  /* ---------- 🔢 행운 번호 ---------- */
+  function mulberry32(a) {
+    return function () {
+      a |= 0; a = (a + 0x6D2B79F5) | 0;
+      let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function computeLucky(nick, birth) {
+    const info = dailyInfo || dailyTodayInfo();
+    const seedStr = info.key + "|lucky|" + normText(nick) + "|" + (birth || "");
+    const seed = hashSeed(seedStr);
+    const rnd = mulberry32(seed);
+    const pool = [];
+    for (let i = 1; i <= 45; i++) pool.push(i);
+    for (let i = pool.length - 1; i > 0; i--) {
+      const j = Math.floor(rnd() * (i + 1));
+      const tmp = pool[i]; pool[i] = pool[j]; pool[j] = tmp;
+    }
+    const nums = pool.slice(0, 6).sort(function (a, b) { return a - b; });
+    const ohengKey = STEM_OHENG[info.tp.stem] === 3 || STEM_OHENG[info.tp.stem] === 4
+      ? OHENG_KEYS[STEM_OHENG[info.tp.stem]]
+      : OHENG_KEYS[BRANCH_OHENG[info.tp.branch]];
+    const colors = LUCKY_COLORS[ohengKey];
+    const color = colors[seed % colors.length];
+    const dirs = LUCKY_DIRS[ohengKey];
+    const dir = dirs[(seed >> 4) % dirs.length];
+    const hour = HOUR_RANGES[(seed >> 6) % 12];
+    const hourLabel = SIJI_LABELS[(seed >> 6) % 12] + " (" + hour + ")";
+    const avoid = LUCKY_AVOID[(seed >> 8) % LUCKY_AVOID.length];
+    const nickLine = nick ? nick + "님은 " : "";
+    const line = "오늘 " + STEMS[info.tp.stem] + BRANCHES[info.tp.branch] + "일의 " + ohengKey + "(" + OHENG_HAN[ohengKey]
+      + ") 기운을 " + nickLine + "의 기운과 섞었어요. " + OHENG_ADVICE[ohengKey];
+    return { nums: nums, color: color, dir: dir, hour: hourLabel, avoid: avoid, line: line, ohengKey: ohengKey };
+  }
+
+  function drawLuckyNumbers() {
+    const nick = (document.getElementById("luckyNick").value || "").trim();
+    const birth = document.getElementById("luckyBirth").value || "";
+    if (nick) { try { localStorage.setItem("cheongwoldang_luckyNick", nick); } catch (e) {} }
+    const r = computeLucky(nick, birth);
+    document.getElementById("luckyResult").style.display = "block";
+    document.getElementById("luckyBalls").innerHTML = r.nums.map(function (n, i) {
+      return '<div class="lball" style="animation-delay:' + (i * 0.07) + 's">' + n + "</div>";
+    }).join("");
+    document.getElementById("luckySwatch").style.background = r.color.hex;
+    document.getElementById("luckyColorMeta").innerHTML = "<b>" + r.color.name + "</b>" + r.color.hex + " · " + r.ohengKey + " 기운";
+    document.getElementById("luckyDir").textContent = r.dir + " (" + (DIR_HAN[r.dir] || "") + ")";
+    document.getElementById("luckyTime").textContent = r.hour;
+    document.getElementById("luckyAvoid").textContent = r.avoid;
+    document.getElementById("luckyLine").innerHTML = "<b>한 줄 총평</b> — " + r.line;
+
+    /* 오늘의 오행에 맞춘 행운 아이템 2종 (81종 풀 · 날짜+입력값 시드) */
+    const itemSeed = hashSeed(nick + "|" + birth + "|" + r.nums.join("-"));
+    const picks = takeUniqueProducts([productsOfOheng(r.ohengKey), PRODUCTS], itemSeed, [], 2);
+    document.getElementById("luckyNumItemText").innerHTML =
+      "오늘은 <strong>" + r.ohengKey + "(" + OHENG_HAN[r.ohengKey] + ")</strong> 기운을 숫자와 색으로 뽑았어요. "
+      + OHENG_ADVICE[r.ohengKey] + " 그 기운을 오늘 곁에 두기 좋은 두 가지예요.";
+    document.getElementById("luckyNumItemLinks").innerHTML = picks.map(function (p) {
+      return productCardHTML(p, "오늘의 " + r.ohengKey + " 기운");
+    }).join("");
+  }
+
+  /* ---------- 탭 전환 훅 (기존 switchTab에서 호출) ---------- */
+  let dreamReady = false;
+
+  /* 처음 화면에서 오늘의 운세를 미리 계산해 둔다 (탭을 열면 바로 보인다) */
+  function bootDaily() {
+    if (!document.getElementById("zodiacGrid")) return;
+    renderDailyBase();
+    const tag = document.getElementById("dailyDaysLeft");
+    if (tag) tag.textContent = "12띠별";
+    const lt = document.getElementById("luckyDateTag");
+    if (lt) {
+      const t = dailyTodayInfo();
+      lt.textContent = STEMS[t.tp.stem] + BRANCHES[t.tp.branch] + "일 기준";
+    }
+  }
+
+  function onPanelOpen(name) {
+    if (name === "daily") {
+      if (!dailyInfo) renderDailyBase();
+    } else if (name === "dream") {
+      if (!dreamReady) { initDreamPanel(); dreamReady = true; }
+    } else if (name === "lucky") {
+      const t = dailyTodayInfo();
+      const el = document.getElementById("luckyDateTag");
+      if (el) el.textContent = STEMS[t.tp.stem] + BRANCHES[t.tp.branch] + "일 기준";
+      if (document.getElementById("luckyResult").style.display === "none" || document.getElementById("luckyResult").childElementCount === 0) {
+        const savedNick = (function () { try { return localStorage.getItem("cheongwoldang_luckyNick") || ""; } catch (e) { return ""; } })();
+        if (savedNick) document.getElementById("luckyNick").value = savedNick;
+        drawLuckyNumbers();
+      }
+    }
+  }
+
+  bootDaily();
+
+  if (typeof window !== "undefined") {
+    window.CheongwoldangShop = {
+      PRODUCTS: PRODUCTS, pickLuckyProducts: pickLuckyProducts,
+      pickTarotProducts: pickTarotProducts, renderFeatured: renderFeatured,
+      currentSajuPickIds: function () { return sajuPickIds.slice(); }
+    };
+    window.CheongwoldangSaju = {
+      computeSaju: computeSaju, dayPillar: dayPillar, solarPillars: solarPillars,
+      tenGod: tenGod, hourPillar: hourPillar, termDay: termDay, kstToday: kstToday
+    };
+  }
+
+  init();
+  /* ===== 공유하기 (링크 복사) ===== */
+  let toastTimer = null;
+  function toast(msg) {
+    const el = document.getElementById("toast");
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove("show"); }, 2200);
+  }
+
+  function legacyCopy(text) {
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, ta.value.length);
+      const ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function sharePage() {
+    const url = window.location.href;
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(url).then(
+        function () { toast("링크를 복사했어요! 카카오톡에 붙여넣기 해보세요 🔮"); },
+        function () { legacyCopy(url) ? toast("링크를 복사했어요!") : toast("주소창의 주소를 복사해 주세요."); }
+      );
+    } else {
+      legacyCopy(url) ? toast("링크를 복사했어요!") : toast("주소창의 주소를 복사해 주세요.");
+    }
+  }
+</script>
+</body>
+</html>
