@@ -1302,7 +1302,7 @@
       <div class="form-grid">
         <div class="field">
           <label for="birthDate">생년월일 (양력)</label>
-          <input type="date" id="birthDate" value="1996-05-15" />
+          <input type="date" id="birthDate" value="1999-01-01" />
         </div>
         <div class="field">
           <label for="birthTime">태어난 시간</label>
@@ -1495,7 +1495,7 @@
 
       <div class="field const-born">
         <label for="constBirth">생년월일 (넣으면 별자리 자동 선택)</label>
-        <input type="date" id="constBirth" value="1996-05-15" />
+        <input type="date" id="constBirth" value="1999-01-01" />
       </div>
 
       <p class="section-hint">날짜를 넣으면 내 별자리가 바로 잡히고, 아래에서 직접 골라도 됩니다. 오늘 12별자리 중 내 순위도 함께 알려 드려요.</p>
@@ -3152,7 +3152,7 @@
       "오늘의 기운은 " + info.stemOheng + "(" + OHENG_HAN[info.stemOheng] + ") — 12별자리의 오행과 견줘 오늘의 점수를 매겨요.";
   }
 
-  let constIndex = 1;      /* 기본 생년월일 1996-05-15 → 황소자리 */
+  let constIndex = 9;      /* 기본 생년월일 1999-01-01 → 염소자리 */
   let constReady = false;
   let constInfo = null;
 
