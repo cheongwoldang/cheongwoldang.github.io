@@ -3812,6 +3812,9 @@
        3) 사전 111편에서 가장 가까운 표제어를 골라 판정·조언·행운 아이템을 만든다.
      ========================================================================== */
 
+  /* 유튜브 쇼츠(@cheongwoldang·데일리 셀렉트)에 이미 올린 제품 — 꿈 풀이 행운 아이템에서 제외 */
+  const DQA_SHORTS_IDS = ["klife-powerbank"];
+
   const DQA_EXAMPLES = [
     "어제 맑은 물에서 금반지 줍는 꿈을 꿨어요",
     "뱀이 나를 쫓아오는 꿈을 꿨어요",
@@ -4552,9 +4555,10 @@
       itemOheng = symbols.map(function (s) { return s.oheng; })[0] || "목";
     }
 
-    /* 행운 아이템 2종 — 사이트의 기존 쿠팡 풀에서 오행에 맞춰 고른다 */
+    /* 행운 아이템 2종 — 사이트의 기존 쿠팡 풀에서 오행에 맞춰 고른다.
+       DQA_SHORTS_IDS는 유튜브 쇼츠에 이미 올린 제품이라 여기서는 빼 둔다(쇼츠 미중복). */
     const pools = productsOfOheng(itemOheng);
-    const items = takeUniqueProducts([pools, PRODUCTS], seed, [], 2);
+    const items = takeUniqueProducts([pools, PRODUCTS], seed, DQA_SHORTS_IDS, 2);
     const itemLine = "이 꿈에서 읽힌 <strong>" + itemOheng + "(" + (OHENG_HAN[itemOheng] || "") + ")</strong> 기운을 오늘 곁에 두기 좋은 두 가지예요.";
 
     return {
