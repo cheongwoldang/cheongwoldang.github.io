@@ -2310,12 +2310,12 @@
 
   const PRODUCTS = [
     /* ============================================================
-       240종 상품 풀 (2026-12-14 갱신)
+       260종 상품 풀 (2026-12-15 갱신)
        - 운영자 쿠팡파트너스 ID(AF6385840)로 발급한 단축링크만 쓴다.
-       - 240개 전부 302 리다이렉트 + lptag=AF6385840 + 상품ID 일치를 확인했다.
+       - 260개 전부 302 리다이렉트 + lptag=AF6385840 + 상품ID 일치를 확인했다.
        - 판매자 쿠팡(주) 직매입·로켓배송 상품만 골라 짝퉁·병행수입 위험을 줄였다.
        - 유튜브 쇼츠 001~030에 올린 제품과 겹치지 않는다(기존 13종 교체 포함).
-       - 오행마다 48종씩 고르게 채워 사주·타로·꿈 풀이 추천이 겹치지 않게 했다.
+       - 오행마다 52종씩 고르게 채워 사주·타로·꿈 풀이 추천이 겹치지 않게 했다.
        ============================================================ */
     /* ── IT·가전 ── */
     { id: "tefal-vacuum", name: "테팔 에어포스라이트 무선청소기", price: "107,100원", note: "리뷰 2,802개 · 가성비 무선", cat: "IT·가전", oheng: "금", reason: "바닥부터 정리되는 결단의 청소", link: "https://link.coupang.com/a/jiZgZr6Toi" },
@@ -2615,7 +2615,28 @@
     { id: "kamil-handnail-cream-3", name: "카밀 핸드 앤 네일 크림 클래식 100ml 3개", price: "7,740원", note: "정가 21,600원 · 64% 할인 · 리뷰 5만 4천 · 로켓배송", cat: "뷰티·케어", oheng: "수", reason: "손끝을 눅여 주는 수기의 보습", link: "https://link.coupang.com/a/jsOOn66JQy" },
     { id: "lotte-aluminum-dehumidifier-12l", name: "롯데알미늄 제습기 12L, LDH-7000N", price: "179,000원", note: "정가 349,000원 · 49% 할인 · 리뷰 8,879 · 로켓배송", cat: "IT·가전", oheng: "수", reason: "습기를 걷어 쉼을 되찾아요", link: "https://link.coupang.com/a/jsOP87Vt0K" },
     { id: "cetaphil-gentle-bodywash-1l", name: "세타필 울트라 젠틀 리프레싱 바디워시 1L", price: "15,460원", note: "정가 26,500원 · 42% 할인 · 리뷰 2만 1천 · 로켓배송", cat: "뷰티·케어", oheng: "수", reason: "물로 씻어 내려 가볍게 시작해요", link: "https://link.coupang.com/a/jsOQWrr3PU" },
-    { id: "songwol-hotel-towel-crush-150g-5", name: "송월타월 호텔수건 크러쉬 150g 30수 면사 5개", price: "16,590원", note: "30수 면사 · 리뷰 2만 2천 · 로켓배송", cat: "생활·생필품", oheng: "수", reason: "씻고 닦는 사이 채워지는 여유", link: "https://link.coupang.com/a/jsORRMZw72" }
+    { id: "songwol-hotel-towel-crush-150g-5", name: "송월타월 호텔수건 크러쉬 150g 30수 면사 5개", price: "16,590원", note: "30수 면사 · 리뷰 2만 2천 · 로켓배송", cat: "생활·생필품", oheng: "수", reason: "씻고 닦는 사이 채워지는 여유", link: "https://link.coupang.com/a/jsORRMZw72" },
+    /* ── 2026-12-15 추가 20종 (로켓배송·쿠팡 직매입/브랜드관 정품, 쇼츠 001~034 미중복) ── */
+    { id: "tamsa-a4-copy-paper-80g-2500", name: "탐사 복사용지 80g, A4, 2500매", price: "22,990원", note: "정가 34,000원 · 32% 할인 · 로켓배송", cat: "문구·사무", oheng: "목", reason: "종이 한 장에 생각을 옮겨 적는 정리", link: "https://link.coupang.com/a/jurYk8XZa8" },
+    { id: "tamsa-soil-moisture-meter", name: "탐사 토양 수분 측정기, 1개", price: "4,990원", note: "정가 9,900원 · 49% 할인 · 로켓배송", cat: "식물·인테리어", oheng: "목", reason: "마른 흙을 알아채는 작은 감각", link: "https://link.coupang.com/a/jusb3z9l48" },
+    { id: "tamsa-repotting-soil-50l", name: "탐사 쑥쑥크는 모종 분갈이 상토 50L", price: "10,990원", note: "정가 15,000원 · 26% 할인 · 로켓배송", cat: "식물·인테리어", oheng: "목", reason: "옮겨 심어 새 뿌리 내리는 자리", link: "https://link.coupang.com/a/jusuLO83rh" },
+    { id: "tamsa-wall-calendar-2027-a3", name: "탐사 2027 A3 패턴 벽걸이 달력 월캘린더", price: "6,890원", note: "정가 13,300원 · 48% 할인 · 로켓배송", cat: "문구·다이어리", oheng: "목", reason: "한 달을 벽에 걸어 두는 마음", link: "https://link.coupang.com/a/juswbacJP2" },
+    { id: "homeplanet-tablet-stand-140cm", name: "홈플래닛 140cm 자바라 스탠드 태블릿 거치대", price: "19,490원", note: "정가 31,500원 · 38% 할인 · 로켓배송", cat: "IT·가전", oheng: "금", reason: "눈높이 맞춰 세우는 오늘의 자세", link: "https://link.coupang.com/a/jusow1HRUO" },
+    { id: "homeplanet-digital-clock-white", name: "홈플래닛 디지털 탁상용 시계, 화이트", price: "4,890원", note: "정가 14,200원 · 65% 할인 · 로켓배송", cat: "생활·문구", oheng: "금", reason: "초침 소리로 흐름을 알아채는 시간", link: "https://link.coupang.com/a/jusrwXn8CG" },
+    { id: "homeplanet-2in1-vacuum-mc607b", name: "홈플래닛 2 IN 1 유선 청소기, 화이트, MC607B", price: "21,990원", note: "유선 2 IN 1 · 로켓배송", cat: "IT·가전", oheng: "금", reason: "작은 틈부터 털어내는 하루", link: "https://link.coupang.com/a/jusxXpDwPs" },
+    { id: "minix-dishwasher-pro-3p", name: "미닉스 미니 식기세척기 PRO 3인용, 그레이지", price: "319,000원", note: "정가 619,000원 · 48% 할인 · 로켓배송", cat: "IT·가전", oheng: "금", reason: "설거지 뒤에 남는 저녁의 여유", link: "https://link.coupang.com/a/juszYVSJqe" },
+    { id: "centrum-advance-multivitamin-100", name: "센트룸 어드밴스 성인용 멀티비타민 타블렛, 100정", price: "36,000원", note: "정가 48,040원 · 25% 할인 · 로켓배송", cat: "건강·헬스", oheng: "수", reason: "하루 한 알로 채우는 기운", link: "https://link.coupang.com/a/jusC9wgXcW" },
+    { id: "haitai-pear-juice-238ml-12", name: "해태 갈아만든배, 238ml, 12개", price: "8,000원", note: "정가 8,400원 · 4% 할인 · 로켓배송", cat: "식품·음료", oheng: "수", reason: "목을 적시면 말이 부드러워져요", link: "https://link.coupang.com/a/jusHbObrzw" },
+    { id: "tamsa-sparkling-grapefruit-350ml-20", name: "탐사 스파클링 자몽, 350ml, 20개", price: "7,850원", note: "정가 13,600원 · 42% 할인 · 로켓배송", cat: "식품·음료", oheng: "수", reason: "톡 쏘는 한 모금으로 바꾸는 기분", link: "https://link.coupang.com/a/jusJdPWFHw" },
+    { id: "haitai-apple-juice-195ml-24", name: "해태htb 과일촌 아침에 사과 주스, 195ml, 24개", price: "16,230원", note: "195ml 24개입 · 로켓배송", cat: "식품·음료", oheng: "수", reason: "아침을 여는 상큼한 시작", link: "https://link.coupang.com/a/jusLu8wjqS" },
+    { id: "gongon-kimchi-2kg", name: "곰곰 국내산 포기 김치, 2kg", price: "14,170원", note: "정가 16,990원 · 16% 할인 · 로켓배송", cat: "식품·음료", oheng: "토", reason: "밥상 한켠을 든든히 채우는 기본", link: "https://link.coupang.com/a/jusM8hM4l2" },
+    { id: "gongon-rice-10kg", name: "곰곰 2026년산 햅쌀 소중한 우리쌀 상등급, 10kg", price: "33,990원", note: "정가 42,800원 · 20% 할인 · 로켓배송", cat: "식품·음료", oheng: "토", reason: "한 끼를 책임지는 단단한 뿌리", link: "https://link.coupang.com/a/jusQkXTYAe" },
+    { id: "comet-embossed-vinyl-gloves-500", name: "코멧 도톰한 엠보싱 위생장갑, 500개입", price: "9,990원", note: "정가 11,500원 · 13% 할인 · 로켓배송", cat: "생활·생필품", oheng: "토", reason: "손끝부터 가볍게 시작하는 살림", link: "https://link.coupang.com/a/jusTDThXXM" },
+    { id: "comet-nitrile-gloves-m-100", name: "코멧 니트릴장갑 화이트, M, 100개입", price: "7,290원", note: "정가 20,900원 · 65% 할인 · 로켓배송", cat: "생활·주방", oheng: "토", reason: "요리 앞에서 손을 지키는 마음", link: "https://link.coupang.com/a/jusVGkSJ7Q" },
+    { id: "homeplanet-neck-massager-vnm01", name: "홈플래닛 더 가벼운 무선 목 어깨 마사지기, V-NM01", price: "27,890원", note: "정가 49,000원 · 43% 할인 · 로켓배송", cat: "건강·헬스", oheng: "화", reason: "굳은 어깨를 풀어 주는 온기", link: "https://link.coupang.com/a/jusg7np3g4" },
+    { id: "tefal-blendeo-plus-blender", name: "테팔 블렌데오 플러스 블렌더 믹서기", price: "31,540원", note: "정가 62,000원 · 49% 할인 · 로켓배송", cat: "생활·주방", oheng: "화", reason: "재료를 곱게 갈아 하루를 섞는 손", link: "https://link.coupang.com/a/jusXj8cxt6" },
+    { id: "lanvin-eclat-arpege-edp-100", name: "랑방 에끌라 드 아르페쥬 오 퍼퓸, 100ml", price: "52,200원", note: "정가 60,000원 · 13% 할인 · 로켓배송", cat: "뷰티·향", oheng: "화", reason: "나를 위해 남기는 마지막 향", link: "https://link.coupang.com/a/jusZyMd3HE" },
+    { id: "xiaomi-multicooker-mec01", name: "샤오미 멀티쿠커, MEC01", price: "39,600원", note: "정가 49,800원 · 20% 할인 · 로켓배송", cat: "생활·주방", oheng: "화", reason: "한 냄비로 따뜻함을 데우는 시간", link: "https://link.coupang.com/a/jus0NHFnNI" }
   ];
 
   /* ============================================================
@@ -2623,7 +2644,7 @@
      - 카드마다 어울리는 오행(oheng)과 한 줄 문구를 정해 두고,
        「뽑은 카드 + 정/역방향 + 오늘 날짜」 시드로 상품 풀에서 2종을 고른다.
      - 사주 결과에 이미 나온 상품(sajuPickIds)은 제외해서 두 결과가 겹치지 않게 한다.
-     - 상품 풀은 위의 PRODUCTS 240종을 그대로 쓴다.
+     - 상품 풀은 위의 PRODUCTS 260종을 그대로 쓴다.
      ============================================================ */
   const TAROT_LUCKY = {
     "0. 바보 (The Fool)": { oheng: "목",
