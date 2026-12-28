@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>청월당 · 사주·타로·별자리 운세·꿈해몽</title>
-<meta name="description" content="생년월일만 넣으면 오늘의 사주 오행 풀이와 원카드 타로, 12띠별·12별자리 오늘의 운세, 꿈해몽 사전, 행운 번호·컬러·방위까지 무료로. 30초면 끝나는 오늘의 운세." />
+<title>청월당 · 사주·타로·2027 신년운세 토정비결·별자리 운세·꿈해몽</title>
+<meta name="description" content="생년월일만 넣으면 오늘의 사주 오행 풀이와 원카드 타로, 12띠별·12별자리 오늘의 운세, 2027 정미년 신년운세·토정비결, 꿈해몽 사전, 행운 번호·컬러·방위까지 무료로. 30초면 끝나는 오늘의 운세." />
 <meta name="theme-color" content="#0c0e17" />
 <meta name="robots" content="index,follow" />
 <meta name="google-site-verification" content="k8qNiebqFyeLxiL2EZIeMKb1ee0Yw2ZT6lSzGRSScGg" />
@@ -25,8 +25,8 @@
 -->
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="청월당" />
-<meta property="og:title" content="청월당 · 사주·타로·별자리 운세·꿈해몽" />
-<meta property="og:description" content="오늘의 사주 오행 풀이 + 원카드 타로 + 12띠별·12별자리 운세 + 꿈해몽 사전 + 행운 번호. 30초면 끝나요 🔮" />
+<meta property="og:title" content="청월당 · 사주·타로·2027 신년운세 토정비결·별자리 운세·꿈해몽" />
+<meta property="og:description" content="오늘의 사주 오행 풀이 + 원카드 타로 + 2027 정미년 신년운세·토정비결 + 12띠별·12별자리 운세 + 꿈해몽 사전 + 행운 번호. 30초면 끝나요 🔮" />
 <meta property="og:url" content="https://cheongwoldang.github.io/" />
 <meta property="og:image" content="https://cheongwoldang.github.io/og-image.png" />
 <link rel="canonical" href="https://cheongwoldang.github.io/" />
@@ -34,8 +34,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="청월당 · 사주·타로·별자리 운세·꿈해몽" />
-<meta name="twitter:description" content="오늘의 사주 오행 풀이 + 원카드 타로 + 띠별·별자리 운세 + 꿈해몽 + 행운 번호." />
+<meta name="twitter:title" content="청월당 · 사주·타로·2027 신년운세 토정비결·별자리 운세·꿈해몽" />
+<meta name="twitter:description" content="오늘의 사주 오행 풀이 + 원카드 타로 + 2027 정미년 신년운세·토정비결 + 띠별·별자리 운세 + 꿈해몽 + 행운 번호." />
 <meta name="twitter:image" content="https://cheongwoldang.github.io/og-image.png" />
 
 <style>
@@ -1365,6 +1365,135 @@
     .cat-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .cat-grid.three .cat-item:nth-child(3) { grid-column: auto; }
   }
+
+  /* ============================================================
+     🎋 2027 신년운세 · 토정비결 (2026-12-28 추가)
+     기존 사주·오늘의 운세 화면의 색·타이포를 그대로 이어 쓴다.
+     ============================================================ */
+  /* 7번째 탭: 6개 탭 아래 한 줄을 꽉 채우는 신년운세 전용 탭 */
+  .tab-btn.ny-tab {
+    flex: 1 1 100%;
+    border: 1px solid var(--border);
+    background: linear-gradient(135deg, rgba(230, 184, 106, 0.10), rgba(229, 122, 138, 0.08));
+    color: var(--gold);
+  }
+
+  .tab-btn.ny-tab.active {
+    background: linear-gradient(135deg, rgba(230, 184, 106, 0.28), rgba(229, 122, 138, 0.16));
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  .ny-hero {
+    padding: 14px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(229, 122, 138, 0.15), rgba(230, 184, 106, 0.12));
+    border: 1px solid var(--border);
+    margin-bottom: 14px;
+  }
+
+  .ny-hero-top { font-size: 13.5px; font-weight: 700; color: var(--text); line-height: 1.5; }
+  .ny-hero-top b { color: var(--gold); }
+  .ny-hero-sub { margin: 6px 0 10px; font-size: 11.5px; line-height: 1.6; color: var(--text-muted); }
+  .ny-hero-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+
+  .ny-gwae {
+    padding: 16px 14px;
+    border-radius: 16px;
+    background: linear-gradient(150deg, rgba(230, 184, 106, 0.20), rgba(122, 168, 255, 0.10) 60%, rgba(229, 122, 138, 0.10));
+    border: 1px solid var(--border);
+    text-align: center;
+    margin-bottom: 12px;
+  }
+
+  .ny-gwae-top { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 8px; }
+  .ny-gwae-no { font-family: Hahmlet, "Noto Serif KR", serif; font-size: 26px; font-weight: 700; color: var(--gold); letter-spacing: 0.02em; }
+  .ny-gwae-grade { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--border); background: var(--gold-soft); color: var(--gold); white-space: nowrap; }
+  .ny-gwae-grade.great { background: rgba(230, 184, 106, 0.26); }
+  .ny-gwae-grade.good { background: rgba(109, 211, 179, 0.14); border-color: rgba(109, 211, 179, 0.4); color: var(--jade); }
+  .ny-gwae-grade.mid { background: rgba(122, 168, 255, 0.12); border-color: rgba(122, 168, 255, 0.35); color: var(--sky); }
+  .ny-gwae-grade.care { background: rgba(229, 122, 138, 0.14); border-color: rgba(229, 122, 138, 0.38); color: var(--rose); }
+  .ny-gwae-read { font-family: Hahmlet, "Noto Serif KR", serif; font-size: 17px; font-weight: 700; color: var(--text); letter-spacing: 0.04em; }
+  .ny-gwae-han { margin-top: 3px; font-family: Hahmlet, "Noto Serif KR", serif; font-size: 12px; color: var(--text-muted); letter-spacing: 0.12em; }
+  .ny-gwae-parts { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 10px; }
+  .ny-gwae-parts span { font-size: 10.5px; color: var(--text-muted); padding: 4px 8px; border-radius: 999px; background: rgba(12, 14, 23, 0.35); border: 1px solid var(--border-soft); }
+
+  .ny-summary { margin: 10px 0 12px; font-size: 13px; line-height: 1.65; color: var(--text); }
+
+  .ny-samjae {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: var(--bg-elev);
+    border: 1px solid var(--border-soft);
+    margin: 4px 0 14px;
+  }
+
+  .ny-samjae.is-on { background: linear-gradient(135deg, rgba(229, 122, 138, 0.14), rgba(230, 184, 106, 0.10)); border-color: rgba(229, 122, 138, 0.35); }
+  .ny-samjae.is-off { background: linear-gradient(135deg, rgba(109, 211, 179, 0.12), rgba(122, 168, 255, 0.08)); border-color: rgba(109, 211, 179, 0.32); }
+  .ny-samjae-badge { flex-shrink: 0; font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 999px; white-space: nowrap; margin-top: 1px; }
+  .ny-samjae.is-on .ny-samjae-badge { background: rgba(229, 122, 138, 0.18); border: 1px solid rgba(229, 122, 138, 0.45); color: var(--rose); }
+  .ny-samjae.is-off .ny-samjae-badge { background: rgba(109, 211, 179, 0.16); border: 1px solid rgba(109, 211, 179, 0.42); color: var(--jade); }
+  .ny-samjae-title { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+  .ny-samjae-body { font-size: 11.5px; line-height: 1.6; color: var(--text-muted); }
+
+  .ny-sec-head {
+    margin: 18px 0 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--gold);
+    font-family: Hahmlet, "Noto Serif KR", serif;
+    letter-spacing: 0.02em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .ny-cat { background: var(--bg-elev); border: 1px solid var(--border-soft); border-radius: 12px; padding: 12px; }
+  .ny-cat-bar-bg { height: 6px; border-radius: 999px; background: rgba(255, 255, 255, 0.07); overflow: hidden; margin: 2px 0 8px; }
+  .ny-cat-bar { height: 100%; border-radius: 999px; background: linear-gradient(90deg, #c79345, #e6b86a); }
+  .ny-cat-bar.low { background: linear-gradient(90deg, #b4654a, #e57a8a); }
+
+  .ny-month-summary { margin: 0 0 10px; font-size: 11.5px; line-height: 1.6; color: var(--text-muted); }
+  .ny-month-summary b { color: var(--gold); font-weight: 700; }
+  .ny-month-summary b.care { color: var(--rose); }
+  .ny-months { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .ny-month { background: var(--bg-elev); border: 1px solid var(--border-soft); border-radius: 12px; padding: 10px 11px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .ny-month.is-best { border-color: rgba(230, 184, 106, 0.65); background: linear-gradient(160deg, rgba(230, 184, 106, 0.14), var(--bg-elev) 65%); }
+  .ny-month.is-care { border-color: rgba(229, 122, 138, 0.45); }
+  .ny-m-top { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; }
+  .ny-m-name { font-family: Hahmlet, "Noto Serif KR", serif; font-size: 15px; font-weight: 700; color: var(--text); }
+  .ny-m-gan { font-size: 11px; color: var(--text-muted); }
+  .ny-m-score { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+  .ny-m-score b { font-size: 14px; color: var(--gold); font-family: Hahmlet, "Noto Serif KR", serif; }
+  .ny-month.is-care .ny-m-score b { color: var(--rose); }
+  .ny-m-badge { font-size: 9.5px; font-weight: 700; padding: 2px 6px; border-radius: 999px; background: var(--gold-soft); color: var(--gold); border: 1px solid var(--border); white-space: nowrap; }
+  .ny-month.is-care .ny-m-badge { background: rgba(229, 122, 138, 0.12); color: var(--rose); border-color: rgba(229, 122, 138, 0.32); }
+  .ny-m-rel { font-size: 10px; color: var(--jade); }
+  .ny-m-rel.is-chung { color: var(--rose); }
+  .ny-m-tip { margin: 0; font-size: 11px; line-height: 1.5; color: var(--text-muted); word-break: keep-all; }
+  .ny-m-bar-bg { height: 4px; border-radius: 999px; background: rgba(255, 255, 255, 0.07); overflow: hidden; margin-top: 2px; }
+  .ny-m-bar { height: 100%; border-radius: 999px; background: linear-gradient(90deg, #c79345, #e6b86a); }
+  .ny-month.is-care .ny-m-bar { background: linear-gradient(90deg, #b4654a, #e57a8a); }
+
+  .ny-motto { margin-top: 10px; padding: 12px 14px; border-radius: 12px; background: linear-gradient(135deg, rgba(109, 211, 179, 0.10), rgba(230, 184, 106, 0.10)); border: 1px solid var(--border); }
+  .ny-motto span { display: block; font-size: 11px; color: var(--text-muted); margin-bottom: 3px; }
+  .ny-motto strong { font-family: Hahmlet, "Noto Serif KR", serif; font-size: 14px; font-weight: 700; color: var(--gold); line-height: 1.5; }
+
+  .lucky-chip .ny-lucky-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.35); vertical-align: -1px; margin-right: 4px; }
+
+  @media (min-width: 680px) {
+    .ny-months { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .ny-cat-grid { grid-template-columns: repeat(4, 1fr); }
+  }
+
+  @media (max-width: 380px) {
+    .ny-samjae { flex-direction: column; gap: 6px; }
+    .ny-gwae-no { font-size: 23px; }
+  }
 </style>
 
 <!-- ===== Google 애널리틱스 4 (GA4) — 방문자 통계 ===== -->
@@ -1386,7 +1515,7 @@
       </svg>
     </div>
     <h1>청월당</h1>
-    <p class="subtitle">사주 오행 · 띠별·별자리 운세 · 꿈해몽 · 원카드 타로</p>
+    <p class="subtitle">사주 오행 · 2027 신년운세 · 띠별·별자리 운세 · 꿈해몽 · 원카드 타로</p>
   </header>
 
   <!-- ==========================================================================
@@ -1403,7 +1532,7 @@
        ※ 승인 전에는 이 자리에 아무 문구도 표시하지 않습니다.
        ========================================================================== -->
 
-  <!-- ===== 탭 (2026-12-12 데일리 코너 3개 + 별자리 운세 추가) ===== -->
+  <!-- ===== 탭 (2026-12-12 데일리 코너 3개 + 별자리 운세, 2026-12-28 2027 신년운세·토정비결 추가) ===== -->
   <div class="tabs">
     <button type="button" class="tab-btn active" onclick="switchTab('saju', this)">🔮 사주</button>
     <button type="button" class="tab-btn" onclick="switchTab('tarot', this)">🃏 타로</button>
@@ -1411,6 +1540,7 @@
     <button type="button" class="tab-btn" onclick="switchTab('constellation', this)">⭐ 별자리 운세</button>
     <button type="button" class="tab-btn" onclick="switchTab('dream', this)">🌙 꿈해몽</button>
     <button type="button" class="tab-btn" onclick="switchTab('lucky', this)">🔢 행운 번호</button>
+    <button type="button" class="tab-btn ny-tab" onclick="switchTab('newyear', this)">🎋 2027 신년운세 · 토정비결</button>
   </div>
 
   <!-- SAJU PANEL -->
@@ -1755,6 +1885,100 @@
   </section>
 
   <!-- ==========================================================================
+       🎋 2027 신년운세 · 토정비결 — 2026-12-28 추가
+       2027 정미(丁未)년(붉은 양의 해)을 양력 생년월일만으로 풀어낸다.
+       전통 토정비결의 144괘(상괘 8 × 중괘 6 × 하괘 3) 구조를 본떠 청월당 방식으로
+       괘를 뽑고, 같은 생년월일이면 언제 봐도 같은 결과가 나온다.
+       ========================================================================== -->
+  <section id="panel-newyear" class="panel">
+    <div class="card">
+      <h2 class="card-title"><span>🎋 2027 신년운세 · 토정비결</span><span class="mini-tag">정미(丁未)년</span></h2>
+
+      <div class="ny-hero">
+        <div class="ny-hero-top">2027년은 <b>정미(丁未)년</b> — 천간 정(丁)은 불(火), 지지 미(未)는 양(羊)·토(土)</div>
+        <div class="ny-hero-sub">붉은 양의 해예요. 입춘(2027년 2월 4일)을 지나면 정미년 기운이 본격적으로 시작되고, 144괘 토정비결 스타일로 한 해의 흐름을 풀어 드려요.</div>
+        <div class="ny-hero-chips">
+          <span class="dh-chip">천간 <b>정(丁)</b> · 화(火)</span>
+          <span class="dh-chip">지지 <b>미(未)</b> · 토(土)·양</span>
+          <span class="dh-chip">144괘 <b>상·중·하</b></span>
+        </div>
+      </div>
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="nyBirth">생년월일 (양력)</label>
+          <input type="date" id="nyBirth" value="1995-06-01" min="1900-01-01" max="2026-12-31" />
+        </div>
+        <div class="field">
+          <label for="nyName">이름 (선택)</label>
+          <input type="text" id="nyName" maxlength="12" placeholder="예: 김민수" autocomplete="off" />
+        </div>
+      </div>
+      <p class="section-hint">생년월일만 넣으면 돼요. 띠는 입춘을 기준으로 정하고, 같은 생년월일이면 언제 봐도 같은 2027 신년운세가 나와요.</p>
+
+      <button type="button" class="primary-btn" onclick="runNewyear()">2027 신년운세 · 토정비결 보기</button>
+    </div>
+
+    <div class="card" id="nyResult" style="display:none;">
+      <h2 class="card-title"><span id="nyResultTitle">2027 신년운세 · 토정비결</span><span class="mini-tag" id="nyResultTag"></span></h2>
+
+      <div class="ny-gwae" id="nyGwae"></div>
+
+      <div class="score-box">
+        <div>
+          <div class="mini-label">2027년 총운</div>
+          <div class="score-num" id="nyScore">—</div>
+        </div>
+        <div class="score-desc" id="nyGradeLine"></div>
+      </div>
+      <div class="gauge-wrap">
+        <div class="gauge-bg"><div class="gauge-bar" id="nyGauge"></div></div>
+        <span class="gauge-note" id="nyGaugeNote"></span>
+      </div>
+      <p class="ny-summary" id="nySummary"></p>
+      <div class="basis-row" id="nyBasis"></div>
+
+      <div class="ny-samjae" id="nySamjae"></div>
+
+      <div class="ny-sec-head"><span>오행 균형 · 2027 정미년 상생 포인트</span><span class="mini-tag" id="nyOhengTag"></span></div>
+      <div class="oheng-list" id="nyOhengList"></div>
+      <p class="oheng-note" id="nyOhengNote"></p>
+
+      <div class="ny-sec-head"><span>분야별 운세</span><span class="mini-tag">2027년 한 해</span></div>
+      <div class="cat-grid ny-cat-grid" id="nyCats"></div>
+
+      <div class="ny-sec-head"><span>1월~12월 월별 운세</span><span class="mini-tag">2027 정미년</span></div>
+      <p class="ny-month-summary" id="nyMonthSummary"></p>
+      <div class="ny-months" id="nyMonths"></div>
+
+      <div class="ny-sec-head"><span>2027년 행운 포인트</span><span class="mini-tag">색 · 방위 · 숫자</span></div>
+      <div class="lucky-strip" id="nyLuckyStrip"></div>
+      <div class="ny-motto" id="nyMotto"></div>
+
+      <div class="aff-card">
+        <div class="aff-head">
+          <span>🛍️ 2027년 행운 아이템</span>
+          <span>쿠팡 파트너스</span>
+        </div>
+        <div class="aff-body" id="nyItemText"></div>
+        <div class="aff-links" id="nyItemLinks"></div>
+        <p class="aff-notice">
+          이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br />
+          표시 가격·할인율은 2026년 12월 28일 기준이며, 실제 결제 가격과 다를 수 있습니다.
+        </p>
+      </div>
+
+      <button type="button" class="primary-btn share-btn" onclick="shareNewyear()">🔗 내 2027 신년운세 요약 복사 · 공유</button>
+      <p class="share-hint" style="text-align:center;">결과 요약과 청월당 주소가 함께 복사돼요.</p>
+
+      <p class="calc-note">
+        2027 신년운세는 양력 생년월일과 2027 정미년 간지를 조합해, 전통 토정비결의 144괘(상괘 8 × 중괘 6 × 하괘 3) 구조를 본떠 뽑은 청월당 자체 계산 방식이에요.
+        같은 생년월일이면 언제 봐도 같은 결과가 나오며, 재미와 참고를 위한 오락 콘텐츠입니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
        [광고 슬롯 2 · 하단 배너]  카카오 애드핏 전용 자리입니다.
        광고단위가 승인되면 아래 주석을 풀고 data-ad-unit 값을 발급받은 값으로 바꿔 주세요.
 
@@ -1773,7 +1997,7 @@
   </div>
 
   <p class="disclaimer">
-    <strong>안내</strong> — 청월당의 사주·타로·꿈해몽 풀이는 <strong>재미와 참고를 위한 오락 콘텐츠</strong>입니다.
+    <strong>안내</strong> — 청월당의 사주·타로·신년운세·꿈해몽 풀이는 <strong>재미와 참고를 위한 오락 콘텐츠</strong>입니다.
     의학적·법적·금전적 판단의 근거로 사용하지 마시고, 중요한 결정은 전문가와 상담하세요.
     입력한 생년월일·시간은 서버로 전송되지 않고 <strong>이용자의 브라우저에만</strong> 저장됩니다.
   </p>
@@ -1996,6 +2220,16 @@
       </details>
 
       <details class="faq-item">
+        <summary>2027 신년운세·토정비결은 어떻게 보나요?</summary>
+        <div class="faq-body">
+          생년월일(양력)을 넣으면 2027 정미(丁未)년의 <strong>144괘(상괘 8 × 중괘 6 × 하괘 3) 구조를 본떠</strong> 한 해의 괘를 뽑고,
+          총운·오행 균형·분야별 운세·1~12월 월별 운세·삼재 여부·행운 아이템까지 한 번에 풀어 드려요.
+          띠는 입춘을 기준으로 정하고, 같은 생년월일이면 언제 봐도 같은 결과가 나옵니다.
+          2027년 정미년의 삼재는 돼지·토끼·양띠가 날삼재(2025~2027년)에 해당해요.
+        </div>
+      </details>
+
+      <details class="faq-item">
         <summary>꿈해몽은 어떤 기준으로 정리했나요?</summary>
         <div class="faq-body">
           예로부터 전해 내려오는 <strong>민간 해몽과 상징</strong>을 바탕으로 별·달·하늘 꿈부터 일상에서 자주 꾸는 꿈까지 정리한 오락 콘텐츠입니다.
@@ -2056,7 +2290,7 @@
     <article class="guide-card" id="guide-policy">
       <h3>이용안내</h3>
       <ul>
-        <li><strong>서비스</strong> — 만세력(절기) 기준 사주 네 기둥과 오행 분포, 오늘 일진(십성·합충) 풀이, 원카드 타로, 12띠별·12별자리 오늘의 운세, 꿈해몽 사전, 오늘의 행운 번호·컬러·방위를 제공합니다.</li>
+        <li><strong>서비스</strong> — 만세력(절기) 기준 사주 네 기둥과 오행 분포, 오늘 일진(십성·합충) 풀이, 원카드 타로, 12띠별·12별자리 오늘의 운세, 2027 신년운세·토정비결, 꿈해몽 사전, 오늘의 행운 번호·컬러·방위를 제공합니다.</li>
         <li><strong>이용료</strong> — 전부 무료입니다. 회원가입과 로그인이 없습니다.</li>
         <li><strong>업데이트</strong> — 오늘의 운세는 한국시간 자정에 새 일진으로 바뀝니다.</li>
         <li><strong>콘텐츠 성격</strong> — 오락과 참고를 위한 콘텐츠이며, 의료·법률·금전적 판단의 근거가 아닙니다.</li>
@@ -3418,7 +3652,7 @@
     "오후 5~7시(유시)", "밤 9~11시(해시)", "새벽 1~3시(축시)"
   ];
   const D_DIR_WARN = ["북서쪽", "남서쪽", "동북쪽", "남동쪽", "서쪽", "북쪽"];
-  const DIR_HAN = { "동쪽": "東", "서쪽": "西", "남쪽": "南", "북쪽": "北", "중앙": "中", "동남쪽": "東南", "동북쪽": "東北", "서남쪽": "西南", "서북쪽": "西北" };
+  const DIR_HAN = { "동쪽": "東", "서쪽": "西", "남쪽": "南", "북쪽": "北", "중앙": "中", "동남쪽": "東南", "동북쪽": "東北", "서남쪽": "西南", "서북쪽": "西北", "남동쪽": "東南", "남서쪽": "西南", "북동쪽": "東北", "북서쪽": "西北" };
 
   /* 오행별 행운 컬러 팔레트 · 기본 방위 */
   const LUCKY_COLORS = {
@@ -5222,6 +5456,669 @@
     }).join("");
   }
 
+  /* ============================================================
+     🎋 2027 신년운세 · 토정비결 — 2026-12-28 추가
+     - 2027년 = 정미(丁未)년 (천간 정=화, 지지 미=토·양) · 붉은 양의 해
+     - 전통 토정비결의 144괘(상괘 8 × 중괘 6 × 하괘 3) 구조를 본떠,
+       양력 생년월일 + 2027 정미년 간지로 괘 번호를 뽑는다 (청월당 자체 방식).
+     - 144괘 원문(한자·독음)은 옛 토정비결 구절을 그대로 쓰고, 풀이 문장은 청월당이 새로 썼다.
+     - 같은 생년월일이면 언제 봐도 같은 결과가 나온다 (날짜와 무관, 2027년 고정).
+     - 2027 삼재: 돼지·토끼·양띠(해·묘·미) = 날삼재 (2025 들 → 2026 눌 → 2027 날).
+       삼합 묶음의 다음 세 해가 삼재라서 원숭이·쥐·용띠는 2024년에 마쳤고 다음은 2034~2036년이다.
+     ============================================================ */
+  const NY_YEAR = 2027;
+  const NY_STEM = 3;     /* 정(丁) */
+  const NY_BRANCH = 7;   /* 미(未) */
+
+  const NY_SANG = ["", "하늘의 해", "땅의 해", "불의 해", "우레의 해", "바람의 해", "물의 해", "산의 해", "연못의 해"];
+  const NY_SANG_HAN = ["", "天道剛健", "厚德載物", "日麗中天", "雷動風行", "風行草偃", "水潤萬物", "山高水長", "澤潤生民"];
+  const NY_JUNG = ["", "시작의 결", "성장의 결", "도약의 결", "전환의 결", "수렴의 결", "완성의 결"];
+  const NY_HA = ["", "결실의 끝", "조율의 끝", "점검의 끝"];
+
+  /* 괘 등급: 대길 6 · 길 3 · 평 0 · 신중 −4 */
+  const NY_GRADE = {
+    great: { label: "대길(大吉)", add: 6 },
+    good: { label: "길(吉)", add: 3 },
+    mid: { label: "평(平)", add: 0 },
+    care: { label: "신중(愼重)", add: -4 }
+  };
+
+  /* 144괘 — [원문 8자, 독음, 등급, 풀이] */
+  const NY_GWAE = {
+    111: ["東風解氷 枯木逢春", "동풍해빙 고목봉춘", "great", "봄바람이 얼음을 풀고 마른 나무에 새순이 돋는 괘 — 막혀 있던 일이 풀리고 새 기회가 들어와요."],
+    112: ["望月圓滿 更有虧時", "망월원만 갱유휴시", "mid", "보름달도 차면 기우는 법 — 지금의 만족에 머물지 말고 다음 채비를 해 두세요."],
+    113: ["鶯上柳枝 片片黃金", "앵상류지 편편황금", "great", "꾀꼬리가 버들가지에 앉아 금빛을 반짝이는 괘 — 작은 재능 하나가 반짝 가치를 만들어요."],
+    121: ["圍碁消日 落子丁丁", "위기소일 낙자정정", "mid", "바둑판처럼 한 수 한 수 음미하며 승부를 미루는 해 — 조급함을 내려놓고 흐름을 읽어요."],
+    122: ["畵虎不成 反爲狗子", "화호불성 반위구자", "care", "호랑이를 그리려다 개가 되는 꼴 — 욕심을 부린 계획은 하나 줄이고 기본기부터 다져요."],
+    123: ["雖曰箕箒 舊主尙存", "수왈기추 구주상존", "care", "자리를 옮겨도 옛 인연이 남아 있는 괘 — 새 일에 옛 문제를 끌고 가지 않도록 정리해요."],
+    131: ["老人對酌 醉睡昏昏", "노인대작 취수혼혼", "mid", "느긋하게 마주 앉아 취해 쉬는 괘 — 서두르지 말고 쉬어 가며 하던 일을 이어요."],
+    132: ["草綠江邊 郁郁靑靑", "초록강변 욱욱청청", "good", "강가 풀이 무성하듯 기운이 활기차게 자라는 해 — 몸과 마을 가까운 곳부터 살려 보세요."],
+    133: ["雪滿窮巷 孤松獨立", "설만궁항 고송독립", "care", "눈 덮인 골목에 소나무 한 그루 — 외롭더라도 소신을 지키면 결국 알아봐 줘요."],
+    141: ["萬頃蒼波 一葉片舟", "만경창파 일엽편주", "care", "넓은 물결 위에 작은 배 한 척 — 큰 무리보다 작고 확실한 계획으로 움직이세요."],
+    142: ["百人作之 年祿長久", "백인작지 연록장구", "great", "백 사람이 힘을 모으면 받을 몫도 길게 이어지는 해 — 사람과 함께하는 일에서 복이 커져요."],
+    143: ["夜雨行人 進退苦苦", "야우행인 진퇴고고", "care", "비 오는 밤길처럼 가도 서도 고단한 괘 — 큰 결정은 미루고 몸부터 챙기세요."],
+    151: ["緣木求魚 事事多滯", "연목구어 사사다체", "care", "나무에서 물고기를 찾는 격 — 방법을 바꾸지 않으면 일이 자꾸 막혀요."],
+    152: ["火及棟梁 燕雀何知", "화급동량 연작하지", "care", "큰 불이 대들보까지 옮겨 붙었는데 작은 새는 모르는 괘 — 위험 신호를 미리 살펴요."],
+    153: ["年雖値凶 飢者逢豐", "연수치흉 기자봉풍", "mid", "흉년이라도 굶는 사람까지는 가지 않는 해 — 어려워도 최소한의 복은 남아 있어요."],
+    161: ["春雨霏霏 一枝梅花", "춘우비비 일지매화", "good", "봄비가 내린 뒤 가지에 매화가 피는 괘 — 어려움 뒤에 귀한 결실이 한 가지 맺혀요."],
+    162: ["夏雲起處 魚龍浴水", "하운기처 어룡욕수", "good", "여름 구름이 솟고 물속 고기가 용으로 몸을 씻는 괘 — 배움이 쌓여 실력으로 드러나요."],
+    163: ["白露旣降 秋扇停止", "백로기강 추선정지", "mid", "찬 이슬이 내린 뒤 부채를 거두는 괘 — 때가 지난 일은 미련 없이 정리하세요."],
+
+    211: ["晝耕夜讀 錦衣還鄕", "주경야독 금의환향", "great", "낮에 일하고 밤에 배워 마침내 빛나 돌아오는 괘 — 꾸준한 노력이 명예로 돌아와요."],
+    212: ["金入練爐 終成大器", "금입련로 종성대기", "great", "쇠가 불 속에서 단단한 그릇이 되는 괘 — 힘든 과정이 실력을 완성해 줘요."],
+    213: ["平地風波 驚人損財", "평지풍파 경인손재", "care", "평지에도 뜻밖의 파도가 일어 돈이 새어 나가는 괘 — 갑작스러운 제안을 경계하세요."],
+    221: ["不知安分 反有乖常", "부지안분 반유괴상", "care", "분수를 모르고 넘보면 도리어 어그러지는 괘 — 내 몫에 집중하는 편이 이뤄요."],
+    222: ["靑天白日 陰雨濛濛", "청천백일 음우몽몽", "mid", "맑은 대낮에 갑자기 비가 내리는 괘 — 컨디션과 일정에 여유를 두면 흔들림이 적어요."],
+    223: ["一枝花凋 一枝花開", "일지화조 일지화개", "mid", "한 가지는 지고 한 가지는 피는 괘 — 잃은 쪽보다 새로 피는 쪽을 가꾸세요."],
+    231: ["逢時不爲 更待何時", "봉시불위 갱대하시", "care", "좋은 때를 만나고도 움직이지 않으면 언제 기회를 잡나요 — 준비됐다면 한 발만 내디뎌요."],
+    232: ["夜逢山君 進退兩難", "야봉산군 진퇴양난", "care", "밤길에 호랑이를 만난 괘 — 무리한 도전보다 안전한 자리를 지키는 게 낫습니다."],
+    233: ["潛龍得珠 變化無窮", "잠룡득주 변화무궁", "great", "잠겨 있던 용이 보배를 얻어 조화를 부리는 괘 — 숨은 재능이 세상에 드러나요."],
+    241: ["居家不安 出他深閑", "거가불안 출타심한", "mid", "집에 있으면 마음이 편치 않고 나서면 여유가 생기는 괘 — 환경을 바꾸면 답이 보여요."],
+    242: ["古人塚上 今人葬之", "고인총상 금인장지", "care", "남의 터 위에 또 무덤을 쓰는 격 — 검증되지 않은 자리보다 새로 마련한 길이 좋아요."],
+    243: ["傳相告引 罪及念外", "전상고인 죄급염외", "care", "서로 말이 옮겨 붙어 뜻밖의 일까지 번지는 괘 — 입조심이 곧 재물을 지켜요."],
+    251: ["蓬萊求仙 反似虛妄", "봉래구선 반사허망", "care", "봉래산에서 신선을 찾아도 헛걸음인 괘 — 막연한 기대보다 현실의 작은 걸음을 택하세요."],
+    252: ["靡室靡家 窮居無聊", "미실미가 궁거무료", "care", "기댈 곳이 마땅치 않아 마음이 겉도는 괘 — 기초를 단단히 다지는 데 시간을 쓰세요."],
+    253: ["花爛春城 萬化方暢", "화란춘성 만화방창", "great", "봄날 꽃이 성에 가득 피어 모든 것이 무럭무럭 자라는 괘 — 기회가 넓게 열려요."],
+    261: ["千里他鄕 喜逢故人", "천리타향 희봉고인", "good", "먼 타향에서 반가운 옛 인연을 만나는 괘 — 사람을 통해 길이 열려요."],
+    262: ["三年不雨 年事可知", "삼년불우 연사가지", "care", "오랫동안 비가 오지 않아 올해 일이 뻔히 보이는 괘 — 준비 없이 뛰어들면 비용만 커져요."],
+    263: ["淸風明月 獨坐叩盆", "청풍명월 독좌고분", "mid", "맑은 달 아래 홀로 앉아 그릇을 두드리는 괘 — 조용히 나를 돌아보는 시간이 보약이에요."],
+
+    311: ["忙忙歸客 臨渡無船", "망망귀객 임도무선", "care", "바쁜 나그네가 나루터에 닿았지만 배가 없는 괘 — 서두르기 전에 준비를 한 번 더 확인하세요."],
+    312: ["靑鳥傳信 鰥者得配", "청조전신 환자득배", "good", "파랑새가 소식을 전해 외로웠던 이가 짝을 얻는 괘 — 반가운 연락이 들어와요."],
+    313: ["事多愴忙 晝出魍魎", "사다창망 주출망량", "care", "일이 정신없이 몰리고 대낮에도 헛것이 보이는 괘 — 일정을 줄이고 한 가지씩 처리하세요."],
+    321: ["方病大腫 扁鵲難醫", "방병대종 편작난의", "care", "명의도 손쓰기 어려운 큰 병의 괘 — 몸의 신호를 무시하지 말고 미리 돌보세요."],
+    322: ["暮春三月 花落結實", "모춘삼월 화락결실", "good", "봄 끝에 꽃이 지고 열매가 맺히는 괘 — 화려함보다 실속 있는 결실을 챙기세요."],
+    323: ["有弓無矢 來賊何防", "유궁무시 내적하방", "care", "활은 있고 화살은 없어 막을 수 없는 괘 — 준비 없는 도전은 보류하는 게 좋아요."],
+    331: ["陽翟大賈 手弄千金", "양적대고 수롱천금", "great", "큰 장사꾼이 손안에서 천금을 굴리는 괘 — 재물의 흐름이 크게 열려요."],
+    332: ["北邙山下 新建茅屋", "북망산하 신건모옥", "care", "산 아래 새 초막을 짓는 괘 — 새 기초를 세우되 터를 잘 살펴야 오래가요."],
+    333: ["射虎南山 連貫五中", "사호남산 연관오중", "great", "남산에서 호랑이를 쏘아 다섯 발을 맞히는 괘 — 실력이 성과로 증명돼요."],
+    341: ["萬里長程 去去高山", "만리장정 거거고산", "care", "가도 가도 높은 산이 이어지는 먼 길의 괘 — 체력을 나눠 쓰고 목표를 낮춰 가세요."],
+    342: ["年少靑春 足踏紅塵", "연소청춘 족답홍진", "care", "어린 나이에 세상을 먼저 밟는 괘 — 서두른 경험이 탈이 되지 않게 안전장치를 두세요."],
+    343: ["驅馳四方 山程水程", "구치사방 산정수정", "mid", "사방을 뛰어다니며 산도 물도 만나는 괘 — 바쁘게 움직이되 쉬는 날을 정해 두세요."],
+    351: ["未嫁閨女 弄珠不當", "미가규녀 농주부당", "care", "아직 때가 아닌데 구슬만 굴리고 있는 괘 — 순서를 지키면 일이 매끄러워져요."],
+    352: ["靑龍朝天 雲行雨施", "청룡조천 운행우시", "great", "푸른 용이 하늘에 올라 비를 내리는 괘 — 크게 도약하기 좋은 해예요."],
+    353: ["弱小滕國 間於齊楚", "약소등국 간어제초", "care", "작은 나라가 두 강국 사이에 낀 괘 — 힘든 줄다리기에 끼지 말고 중립을 지키세요."],
+    361: ["狡兔旣死 走狗何烹", "교토기사 주구하팽", "care", "토끼를 잡고 나면 사냥개를 삶는 꼴 — 너무 충성하기보다 내 몫을 챙겨 두세요."],
+    362: ["太平宴席 君臣會坐", "태평연석 군신회좌", "great", "태평한 잔칫상에 윗사람과 함께 앉는 괘 — 귀인과의 자리가 복을 불러와요."],
+    363: ["虎榜雁塔 或名或字", "호방안탑 혹명혹자", "great", "시험에 이름을 올리는 괘 — 공부·자격·승진에서 좋은 결실이 있어요."],
+
+    411: ["落木餘魂 生死未辨", "낙목여혼 생사미변", "care", "시든 나무에 남은 기운이 살았는지 알기 어려운 괘 — 미련보다 새싹을 키울 자리를 마련하세요."],
+    412: ["馳馬長安 得意春風", "치마장안 득의춘풍", "great", "말을 달려 도성에 들어 뜻을 이루는 괘 — 자신감을 갖고 밀고 나가세요."],
+    413: ["渴龍得水 濟濟蒼生", "갈룡득수 제제창생", "great", "목마른 용이 물을 얻어 많은 이를 돕는 괘 — 실력으로 사람을 살리는 해예요."],
+    421: ["僅避狐狸 更踏虎尾", "근피호리 갱답호미", "care", "여우는 피했더니 범 꼬리를 밟은 괘 — 작은 위험을 피한 뒤 방심하지 마세요."],
+    422: ["兄耶弟耶 庚人之害", "형야제야 경인지해", "care", "가까운 사람에게서 델을 입는 괘 — 금전 거래는 문서로 확실히 해 두세요."],
+    423: ["花笑園中 蜂蝶來戱", "화소원중 봉접래희", "great", "정원에 꽃이 웃고 벌나비가 노니는 괘 — 사람과 재물이 함께 모여요."],
+    431: ["天崩地陷 事事倒懸", "천붕지함 사사도현", "care", "하늘이 무너지고 땅이 꺼지는 괘 — 큰 지출과 무리한 투자는 미루세요."],
+    432: ["交趾越裳 遠獻白雉", "교지월상 원헌백치", "great", "먼 나라에서 흰 꿩을 보내오는 괘 — 먼 곳에서 좋은 소식과 귀인이 와요."],
+    433: ["伏於橋下 陰事誰知", "복어교하 음사수지", "care", "다리 밑에 엎드려 남몰래 일을 꾸미는 괘 — 숨기는 일은 결국 드러나니 정도를 가세요."],
+    441: ["群雉陣飛 胡鷹放翼", "군치진비 호응방익", "good", "꿩 떼가 날자 매가 함께 날개를 펴는 괘 — 경쟁 속에서 실력이 살아나요."],
+    442: ["茫茫大海 遇風孤棹", "망망대해 우풍고도", "care", "넓은 바다에서 바람을 맞아 홀로 노를 젓는 괘 — 혼자 무리하지 말고 도움을 청하세요."],
+    443: ["六月炎天 閑臥高亭", "유월염천 한와고정", "good", "한여름 높은 정자에서 한가로이 쉬는 괘 — 더위를 피하듯 서두르지 않으면 편안해요."],
+    451: ["靑山歸客 日暮忙步", "청산귀객 일모망보", "mid", "해가 저물어 바쁜 걸음으로 산길을 가는 괘 — 마무리를 서두르면 실수가 생기니 여유를 두세요."],
+    452: ["夢得良弼 眞僞可知", "몽득양필 진위가지", "great", "꿈에 본 인재를 실제로 만나 가려내는 괘 — 좋은 동료와 귀인을 얻어요."],
+    453: ["望月玉兎 淸光滿腹", "망월옥토 청광만복", "good", "보름달 옥토끼처럼 맑은 빛이 가득한 괘 — 마음이 밝아지고 좋은 소식이 따라와요."],
+    461: ["避嫌出谷 仇者懷劍", "피혐출곡 구자회검", "care", "피하려고 나섰다가 앙심 품은 이를 만나는 괘 — 관계의 선을 분명히 하세요."],
+    462: ["萬里無雲 海天一碧", "만리무운 해천일벽", "great", "구름 한 점 없이 바다와 하늘이 푸른 괘 — 막힘없이 일이 트여요."],
+    463: ["玉兎升東 淸光可吸", "옥토승동 청광가흡", "great", "달이 동쪽에서 떠 맑은 기운을 들이는 괘 — 영감과 기회가 함께 와요."],
+
+    511: ["梧竹相爭 身入麻田", "오죽상쟁 신입마전", "care", "오동과 대가 다투는 틈에 몸이 삼밭에 든 괘 — 남의 싸움에 끼어들지 마세요."],
+    512: ["池中之魚 終無活計", "지중지어 종무활계", "care", "연못 속 물고기처럼 갇혀 나갈 길이 없는 괘 — 틀을 깰 작은 시도가 필요해요."],
+    513: ["沼魚出海 意氣洋洋", "소어출해 의기양양", "great", "늪의 물고기가 바다로 나가 기세를 펴는 괘 — 활동 무대를 넓히면 크게 웃어요."],
+    521: ["敗軍之將 無面渡江", "패군지장 무면도강", "care", "진 장수처럼 낯이 없어 강을 건너기 어려운 괘 — 명예보다 실속을 우선하세요."],
+    522: ["二月桃李 逢時爛漫", "이월도리 봉시난만", "great", "이월의 복숭아와 자두가 때를 만나 활짝 피는 괘 — 꽃피는 봄처럼 좋은 일이 와요."],
+    523: ["兩虎相鬪 望者失色", "양호상투 망자실색", "care", "두 호랑이가 싸우면 보는 이가 놀라는 괘 — 대립에 끼지 말고 한 걸음 물러서세요."],
+    531: ["龍生頭角 然後登天", "용생두각 연후등천", "great", "용에게 뿔이 나고 나서 하늘로 오르는 괘 — 실력이 갖춰지면 도약은 자연스러워요."],
+    532: ["見而不食 畵中之餠", "견이불식 화중지병", "care", "보기만 하고 먹지 못하는 그림 속 떡의 괘 — 말뿐인 약속에 기대지 마세요."],
+    533: ["雙手提弓 射而不中", "쌍수제궁 사이부중", "care", "활은 잡았지만 맞히지 못하는 괘 — 목표를 좁히고 연습을 늘리세요."],
+    541: ["三十六計 走行第一", "삼십육계 주행제일", "care", "서른여섯 계책 가운데 도망이 으뜸인 괘 — 물러날 때를 알면 손실을 줄여요."],
+    542: ["一把刀刃 害人何事", "일파도인 해인하사", "care", "칼을 쥐고 남을 해치면 무슨 이득이겠어요 — 감정적인 말과 행동을 삼가세요."],
+    543: ["先人丘墓 都在大梁", "선인구묘 도재대량", "mid", "조상의 자리가 큰 고을에 모여 있는 괘 — 뿌리와 가족을 살피면 마음이 놓여요."],
+    551: ["妖魔入庭 作孼芝蘭", "요마입정 작얼지란", "care", "요사한 기운이 뜰에 들어 좋은 꽃까지 시드는 괘 — 나쁜 소문과 사람을 멀리하세요."],
+    552: ["四皓圍碁 消遣世慮", "사호위기 소견세려", "good", "네 노인이 바둑으로 세상 근심을 잊는 괘 — 여유를 즐기면 운이 따라와요."],
+    553: ["淸風明月 對酌美人", "청풍명월 대작미인", "good", "맑은 바람과 달 아래 좋은 사람과 마주하는 괘 — 인연과 정이 깊어져요."],
+    561: ["風起西北 帽落何處", "풍기서북 모락하처", "care", "서북에서 바람이 불어 모자가 날아간 괘 — 뜻밖의 변수에 대비해 여유 자금을 두세요."],
+    562: ["寶鼎烹丹 仙人之藥", "보정팽단 선인지약", "great", "보배 솥에 신선의 약을 달이는 괘 — 노력이 귀한 결실로 바뀌어요."],
+    563: ["深入靑山 先建茅屋", "심입청산 선건모옥", "good", "깊은 산에 먼저 초막을 짓는 괘 — 새 터를 잡고 기반을 다지기 좋아요."],
+
+    611: ["平地風波 束手無策", "평지풍파 속수무책", "care", "평지에 풍파가 일어 손쓸 수 없는 괘 — 미리 대비하고 급한 결정은 피하세요."],
+    612: ["植蘭靑山 更無移意", "식란청산 갱무이의", "good", "푸른 산에 난초를 심고 옮기지 않는 괘 — 한 길을 꾸준히 가면 향기가 퍼져요."],
+    613: ["若有緣人 丹桂可折", "약유연인 단계가절", "great", "인연 있는 사람을 만나 좋은 가지를 꺾는 괘 — 귀인의 도움으로 길이 열려요."],
+    621: ["三願未着 吾情怠慢", "삼원미착 오정태만", "care", "세 가지 소원이 다 이뤄지지 않았으니 게으름을 돌아보세요 — 작은 습관부터 고쳐요."],
+    622: ["僅避釣鉤 張網何免", "근피조구 장망하면", "care", "낚시바늘은 피했지만 그물은 못 피하는 괘 — 큰 위험은 미리 알아채세요."],
+    623: ["投入于秦 相印纏身", "투입우진 상인전신", "great", "먼 곳으로 가 재상의 자리를 얻는 괘 — 큰 무대로 나가면 성공이 따라와요."],
+    631: ["桂花開落 更待明春", "계화개락 갱대명춘", "mid", "계수나무 꽃이 지고 내년 봄을 기다리는 괘 — 올해는 다음 해의 밑거름을 쌓으세요."],
+    632: ["忽奔燕軍 無處不傷", "홀분연군 무처불상", "care", "허둥지둥 달아나는 군사처럼 상처만 남는 괘 — 충동적인 이동과 투자는 피하세요."],
+    633: ["骨肉相爭 手足絶脈", "골육상쟁 수족절맥", "care", "한집안 싸움에 손발이 끊기는 괘 — 가까운 사람과의 다툼을 먼저 가라앉히세요."],
+    641: ["心小膽大 居常安靜", "심소담대 거상안정", "great", "마음은 조심하고 뜻은 크게 가져 자리가 편안한 괘 — 신중한 도전이 통하는 해예요."],
+    642: ["捕兎于海 求魚于山", "포토우해 구어우산", "care", "바다에서 토끼를, 산에서 물고기를 찾는 괘 — 방법이 틀리면 애만 쓰니 방향을 점검하세요."],
+    643: ["暗中行人 偶得明燭", "암중행인 우득명촉", "great", "어두운 길을 걷던 이가 밝은 촛불을 얻는 괘 — 막히던 일에 빛이 들어와요."],
+    651: ["籠中囚鳥 放出飛天", "농중수조 방출비천", "great", "새장에 갇혔던 새가 풀려 하늘로 날아오르는 괘 — 답답함이 시원하게 풀려요."],
+    652: ["雪裏梅花 獨帶春光", "설리매화 독대춘광", "good", "눈 속에 핀 매화가 홀로 봄빛을 보여 주는 괘 — 어려운 환경일수록 빛나요."],
+    653: ["成功者去 前功可惜", "성공자거 전공가석", "mid", "공을 세운 사람이 떠나니 앞의 노력이 아쉬운 괘 — 좋은 결실을 그냥 놓치지 마세요."],
+    661: ["九重丹桂 我先折揷", "구중단계 아선절삽", "great", "높은 곳의 꽃을 내가 먼저 꺾는 괘 — 남보다 빠른 행동이 영광을 가져와요."],
+    662: ["六里靑山 眼前別界", "육리청산 안전별계", "good", "눈앞 청산 너머에 새 세상이 펼쳐지는 괘 — 시야를 넓히면 다른 길이 보여요."],
+    663: ["九月丹楓 勝於牧丹", "구월단풍 승어목단", "great", "구월 단풍이 봄 모란보다 고운 괘 — 때가 무르익어 성과가 빛나요."],
+
+    711: ["尋芳春日 却見花開", "심방춘일 각견화개", "good", "봄날 꽃을 찾아 나섰더니 활짝 핀 꽃을 본 괘 — 기대하지 않았던 기회가 와요."],
+    712: ["銀鱗萬點 金角未成", "은린만점 금각미성", "mid", "은빛 비늘은 가득하지만 금빛 뿔은 아직인 괘 — 성장은 충분하니 조급해하지 마세요."],
+    713: ["龍蟠虎踞 風雲際會", "용반호거 풍운제회", "great", "용과 범이 풍운의 기회를 만나는 괘 — 큰 일을 벌이기 딱 좋은 해예요."],
+    721: ["陰陽和合 萬物化生", "음양화합 만물화생", "great", "음과 양이 어울려 만물이 살아나는 괘 — 사람과 일이 자연스럽게 모여요."],
+    722: ["日中不決 好事多魔", "일중불결 호사다마", "care", "해가 기울 때까지 매듭짓지 못하는 괘 — 결정을 미루면 좋은 일에 탈이 생겨요."],
+    723: ["一渡滄海 後津何濟", "일도창해 후진하제", "care", "바다를 건너고 나니 뒷사람이 걱정되는 괘 — 앞만 보지 말고 뒤를 챙기세요."],
+    731: ["遍踏帝城 千門共開", "편답제성 천문공개", "great", "도성을 누비니 천 개의 문이 열리는 괘 — 기회의 문이 활짝 열려요."],
+    732: ["雷門一震 萬人驚倒", "뇌문일진 만인경도", "good", "천둥이 한 번 울려 사람들이 놀라는 괘 — 눈에 띄는 한마디가 판을 바꿔요."],
+    733: ["魚變成龍 造化不測", "어변성룡 조화불측", "great", "물고기가 용으로 변하는 괘 — 믿기 어려운 도약이 일어나요."],
+    741: ["六馬交馳 男兒得意", "육마교치 남아득의", "great", "여섯 말이 수레를 끌어 뜻을 이루는 괘 — 힘차게 달리면 성공이 따라요."],
+    742: ["前程早辨 榮貴有時", "전정조변 영귀유시", "good", "앞길을 미리 살피면 빛날 때가 오는 괘 — 미리 계획을 세워 두면 이득이에요."],
+    743: ["早朝起程 女服何事", "조조기정 여복하사", "care", "이른 아침 길을 나서는 데 옷차림이 어울리지 않는 괘 — 준비와 격식을 챙기세요."],
+    751: ["三日之程 一日行之", "삼일지정 일일행지", "great", "사흘 걸릴 길을 하루에 가는 괘 — 일이 예상보다 빨리 풀려요."],
+    752: ["天心月光 正照萬里", "천심월광 정조만리", "great", "한밤중 달빛이 만리를 곧게 비추는 괘 — 막힘없는 흐름이 이어져요."],
+    753: ["一渡長江 非淺非深", "일도장강 비천비심", "mid", "큰 강을 건너는데 깊지도 얕지도 않은 괘 — 무난하니 균형을 지키며 가세요."],
+    761: ["一人之害 及於百人", "일인지해 급어백인", "care", "한 사람의 잘못이 백 사람에게 미치는 괘 — 작은 말과 행동을 조심하세요."],
+    762: ["隨時應物 到處有榮", "수시응물 도처유영", "great", "때에 맞게 대응하면 가는 곳마다 빛나는 괘 — 유연함이 최고의 무기예요."],
+    763: ["飛龍在天 利見大人", "비룡재천 이견대인", "great", "용이 하늘에 올라 큰 사람을 만나기 좋은 괘 — 윗사람을 만나 도약하세요."],
+
+    811: ["萬里長空 日月明朗", "만리장공 일월명랑", "great", "넓은 하늘에 해와 달이 나란히 밝은 괘 — 앞길이 환하게 열려요."],
+    812: ["入水不溺 入火不傷", "입수불익 입화불상", "great", "물에도 불에도 다치지 않는 괘 — 어려운 자리에서도 지혜롭게 빠져나와요."],
+    813: ["凶方宜避 吉方宜隨", "흉방의피 길방의수", "good", "나쁜 쪽은 피하고 좋은 쪽을 따르라는 괘 — 선택과 집중이 중요해요."],
+    821: ["乘龍乘虎 變化無雙", "승룡승호 변화무쌍", "great", "용과 호랑이를 함께 탄 듯 변화가 무쌍한 괘 — 크게 움직이면 크게 이뤄요."],
+    822: ["三陽漸生 萬物生榮", "삼양점생 만물생영", "great", "봄기운이 차올라 만물이 번성하는 괘 — 새 일을 시작하기에 가장 좋은 흐름이에요."],
+    823: ["九秋霜降 落葉歸根", "구추상강 낙엽귀근", "mid", "늦가을 서리에 낙엽이 뿌리로 돌아가는 괘 — 마무리와 복귀에 힘을 쓰세요."],
+    831: ["入山修道 本性可見", "입산수도 본성가견", "good", "산에 들어 수양하니 제 모습이 보이는 괘 — 나다운 길을 찾기 좋아요."],
+    832: ["往釣于淵 金麟自至", "왕조우연 금린자지", "great", "연못에서 낚시하는데 귀한 물고기가 스스로 오는 괘 — 기회가 찾아와요."],
+    833: ["靜中滋味 最不尋常", "정중자미 최불심상", "good", "고요한 가운데 맛이 남다른 괘 — 조용히 집중할 때 성과가 커져요."],
+    841: ["碌碌浮生 不知安分", "녹록부생 부지안분", "care", "덧없이 떠도는 삶에 자리를 못 잡는 괘 — 욕심을 덜고 자리부터 다지세요."],
+    842: ["採薪飮水 樂在其中", "채신음수 낙재기중", "good", "나무를 하고 물을 마셔도 그 안에 즐거움이 있는 괘 — 작은 일상에서 복을 찾아요."],
+    843: ["人有舊緣 偶來助力", "인유구연 우래조력", "great", "옛 인연이 우연히 찾아와 도와주는 괘 — 반가운 연락을 놓치지 마세요."],
+    851: ["蠱食衆心 事不安定", "고식중심 사불안정", "care", "여럿 마음이 좀먹어 일이 흔들리는 괘 — 중심을 잡을 사람과 규칙을 정하세요."],
+    852: ["一去玄門 人不識仙", "일거현문 인불식선", "mid", "도를 닦은 이가 세상에서 알아보지 못하는 괘 — 남의 평가에 흔들리지 마세요."],
+    853: ["入山捕虎 生死難辨", "입산포호 생사난변", "care", "산에 들어 호랑이를 잡겠다니 결과를 알 수 없는 괘 — 무리한 도박은 피하세요."],
+    861: ["夕陽歸客 步步忙忙", "석양귀객 보보망망", "care", "해 저문 나그네처럼 걸음이 바쁜 괘 — 서두르지 말고 마무리를 차분히 하세요."],
+    862: ["一聲砲響 禽獸皆驚", "일성포향 금수개경", "mid", "큰 소리에 짐승이 모두 놀라는 괘 — 갑작스러운 변화에 중심을 잃지 마세요."],
+    863: ["東風淡蕩 春花富貴", "동풍담탕 춘화부귀", "great", "봄바람이 부드럽게 불어 꽃이 화사한 괘 — 풍요와 평안이 찾아와요."]
+  };
+
+  /* 총운 등급 */
+  const NY_BANDS = {
+    high: { label: "상길", note: "매우 좋음", desc: "흐름을 크게 타기 좋은 해예요 — 미뤄 둔 목표 하나를 골라 밀어붙여 보세요." },
+    good: { label: "중길", note: "좋음", desc: "꾸준히 쌓으면 결실이 따라오는 해예요 — 하던 일을 한 걸음 더 밀어 보세요." },
+    mid: { label: "평길", note: "무난", desc: "좋고 나쁨이 반반인 해예요 — 무리한 확장보다 균형과 관리에 힘을 쓰세요." },
+    care: { label: "차분", note: "차분히", desc: "속도를 줄이고 실속을 챙기면 좋은 해예요 — 큰 결정은 충분히 따져 보고 움직이세요." }
+  };
+
+  /* 2027년 천간 정(丁·화)이 내 일간에 들어오는 십성(十星) */
+  const NY_TG_LINE = {
+    비겁: "나와 같은 기운이 더해져 내 뜻을 밀기 좋지만 경쟁과 지출도 함께 늘어요.",
+    식상: "내 재능이 밖으로 드러나는 기운이라 표현·판매·창작에서 성과가 나기 쉬워요.",
+    재성: "내가 다루는 재물의 기운이라 돈의 흐름과 성과가 또렷해져요.",
+    관성: "나를 바르게 세우는 책임의 기운이라 직장·평가·시험에서 신뢰를 쌓기 좋아요.",
+    인성: "나를 돕고 채워 주는 기운이라 배움·자격·회복에 힘이 실려요."
+  };
+  const NY_TG_ADD = { 비겁: 0, 식상: 1, 재성: 2, 관성: 0, 인성: 1 };
+
+  /* 2027년 지지 미(未·양)와 내 띠의 관계 */
+  const NY_REL_LINE = {
+    same: "2027년 지지 미(未)는 제 띠와 같은 자리라 내 기운이 또렷해지는 해예요.",
+    yukhap: "2027년 지지 미(未)가 제 띠와 육합을 이뤄 사람과 일이 부드럽게 이어지는 해예요.",
+    samhap: "2027년 지지 미(未)가 제 띠와 삼합을 이뤄 힘이 한 방향으로 모이는 해예요.",
+    chung: "2027년 지지 미(未)가 제 띠와 충을 이뤄 일정과 감정에 여유를 두는 게 좋아요.",
+    none: "2027년 지지 미(未)와는 특별한 합충 없이 담담하게 흐르는 해예요."
+  };
+  const NY_REL_CHIP = { same: "같은 띠", yukhap: "육합", samhap: "삼합", chung: "충", none: "합충 없음" };
+  const NY_REL_ADD = { same: 1, yukhap: 4, samhap: 3, chung: -5, none: 0 };
+  /* 괘 등급이 총운의 뼈대 — 십성·띠 관계·부족 오행 보완·변동은 그 위에 얹는다 */
+  const NY_GW_BASE = { great: 84, good: 78, mid: 72, care: 66 };
+
+  /* 분야별 운세 문구 */
+  const NY_CAT_TEXT = {
+    money: [
+      "들어오는 돈과 새는 돈을 함께 적어 보면 숨은 지출이 드러나요. 고정비 하나만 줄여도 한 해가 든든해져요.",
+      "미뤄 둔 정산·청구·계약을 정리하기 좋은 흐름이에요. 작은 금액도 매듭지으면 다음 거래가 붙어요.",
+      "작은 부업이나 재능 판매에 힘이 실리는 해예요. 크게 벌이려 하기보다 꾸준한 수입원 하나를 만들어 보세요.",
+      "큰 지출 앞에서는 하루만 생각할 시간을 두세요. 충동 결제를 막는 것만으로도 재물이 지켜져요.",
+      "저축과 비상금을 점검하기 좋은 해예요. 목돈은 나눠서 굴리고 한곳에 몰아넣지 마세요."
+    ],
+    love: [
+      "먼저 안부를 건네는 쪽이 좋은 인연을 가져가요. 짧은 연락 한 줄이 관계의 온도를 올려요.",
+      "오래된 인연에서 반가운 소식이 올 수 있어요. 미뤄 둔 답장을 보내 보세요.",
+      "새로운 사람과 스치는 자리에서 호감이 싹트기 쉬워요. 모임과 소개 자리에 한 번 더 나가 보세요.",
+      "말이 오해로 번지지 않게 중요한 이야기는 얼굴을 보고 하세요. 메시지는 한 번 더 읽고 보내요.",
+      "서로의 속도를 존중하면 관계가 편안해져요. 내가 할 말보다 상대의 이야기를 먼저 들어 보세요."
+    ],
+    work: [
+      "맡은 일을 끝까지 매듭짓는 해예요. 보고와 문서를 꼼꼼히 하면 신뢰가 쌓여요.",
+      "새로운 자격·교육·프로젝트에 도전하기 좋은 흐름이에요. 하나만 골라 꾸준히 해 보세요.",
+      "성과를 숫자와 기록으로 남기면 평가에서 유리해요. 진행 상황을 자주 정리해 두세요.",
+      "직장·학교에서 역할이 넓어질 수 있어요. 동료와 나눠 맡기면 일이 빨라지고 신뢰도 쌓여요.",
+      "변화가 있는 해라 목표를 유연하게 조정하세요. 큰 결정은 충분히 알아본 뒤에 움직여요."
+    ],
+    health: [
+      "잠과 수분을 챙기는 것만으로 한 해의 컨디션이 달라져요. 늦은 밤 카페인은 줄여 보세요.",
+      "목과 어깨, 허리가 굳기 쉬워요. 한 시간에 한 번은 일어나 스트레칭해 주세요.",
+      "바빠질수록 식사를 거르지 마세요. 따뜻한 밥 한 끼가 회복을 비켜 가지 않게 막아요.",
+      "걷기·수영처럼 무리 없는 운동이 잘 맞아요. 주 3회, 30분부터 시작해 보세요.",
+      "피로가 쌓이면 그대로 드러나는 해예요. 정기 검진과 정해진 잠자리를 챙기면 든든해요."
+    ]
+  };
+
+  /* 월별 운세 문구 — 월간 천간이 내 일간에 들어오는 십성별 3가지 */
+  const NY_MONTH_TIPS = {
+    비겁: [
+      "혼자 끌어안기보다 동료와 힘을 나누면 일이 빨라져요.",
+      "경쟁이 붙는 달 — 내 몫을 먼저 문서로 남겨 두세요.",
+      "새 시도보다 함께하던 일을 다지는 데 힘을 실어요."
+    ],
+    식상: [
+      "배운 것을 글로 쓰거나 말로 풀면 기회가 따라와요.",
+      "발표·제안·판매처럼 드러내는 일에 힘이 실리는 달이에요.",
+      "아이디어를 작게라도 하나 시작해 보기 좋은 달이에요."
+    ],
+    재성: [
+      "들어오는 돈과 나가는 돈을 정리하면 실속이 남아요.",
+      "정산·계약·청구를 미루지 말고 이달에 매듭지으세요.",
+      "작은 부업이나 거래 제안이 성과로 이어지기 쉬워요."
+    ],
+    관성: [
+      "책임과 평가가 따르는 달 — 약속을 지키면 신뢰가 쌓여요.",
+      "규칙과 절차를 한 번 더 확인하면 실수가 줄어요.",
+      "맡은 일을 정확히 보고하면 윗사람의 신뢰를 얻어요."
+    ],
+    인성: [
+      "공부·자격·준비에 시간을 쓰기 좋은 달이에요.",
+      "문서와 계획을 다듬고, 도움을 청하면 손이 와요.",
+      "회복과 정리에 힘을 주고 무리한 확장은 잠시 미뤄요."
+    ]
+  };
+  const NY_TG_M_ADD = { 비겁: 0, 식상: 3, 재성: 4, 관성: 1, 인성: 3 };
+  const NY_REL_M_ADD = { same: 2, yukhap: 6, samhap: 4, chung: -7, none: 0 };
+  const NY_REL_M_LABEL = { same: "제 띠의 달", yukhap: "띠와 육합", samhap: "띠와 삼합", chung: "띠와 충", none: "" };
+
+  const NY_MOTTOS = [
+    "천천히 쌓은 것이 한 해 끝에 가장 크게 남는다",
+    "마무리를 잘하면 다음 해의 문이 활짝 열린다",
+    "서두르지 않는 사람이 결국 앞서 간다",
+    "작은 습관 하나가 한 해의 방향을 바꾼다",
+    "돈보다 먼저 사람을 살피면 복이 따라온다",
+    "말은 짧게, 행동은 꾸준하게",
+    "지금 가진 것으로 시작하면 길이 보인다",
+    "마음이 급할수록 한 박자 쉬어 간다",
+    "건강한 몸에 좋은 운이 머문다",
+    "기회는 준비된 자리에서 조용히 온다",
+    "나를 채우는 공부와 휴식을 아끼지 마라",
+    "고맙다는 말 한마디가 귀인을 부른다",
+    "큰 지출보다 확실한 저축 하나가 든든하다",
+    "올해의 작은 시도가 내년의 큰 결실이 된다",
+    "버릴 것을 버려야 담을 자리가 생긴다",
+    "내 페이스를 지키는 사람이 한 해를 이긴다"
+  ];
+
+  /* 2027년 기운(화·토)과 내 부족 오행의 관계 */
+  function nyOhengRel(src, defKey) {
+    if (src === defKey) {
+      return { key: "fill", add: 4, sentence: "부족한 " + defKey + " 기운을 그대로 채워 줘요." };
+    }
+    if (OHENG_NEXT_KEY[src] === defKey) {
+      return { key: "saeng", add: 3, sentence: "부족한 " + defKey + " 기운을 살려 줘요." };
+    }
+    if (OHENG_NEXT_KEY[defKey] === src) {
+      return { key: "grow", add: 2, sentence: "부족한 " + defKey + " 기운이 이어져 나가는 자리예요." };
+    }
+    if (OHENG_GEUK[src] === defKey) {
+      return { key: "geuk", add: -2, sentence: "부족한 " + defKey + " 기운을 누르니 조금 더 보충이 필요해요." };
+    }
+    return { key: "ctl", add: 0, sentence: "부족한 " + defKey + " 기운이 다스리는 자리예요." };
+  }
+
+  function computeNewyear(opts) {
+    const y = opts.y, m = opts.m, d = opts.d;
+    const name = (opts.name || "").trim();
+    const birthKey = y + "-" + pad2(m) + "-" + pad2(d);
+    const saju = computeSaju({ y: y, m: m, d: d, hour: null, gender: "M", today: kstToday() });
+    const sp = solarPillars(y, m, d);
+    const dStem = saju.dStem, dBranch = saju.dBranch, yBranch = saju.yBranch;
+    const def = saju.def;
+    const defKey = OHENG_KEYS[def];
+
+    /* ① 144괘: 상괘(1~8) · 중괘(1~6) · 하괘(1~3) — 생년월일 + 2027 정미년 간지 */
+    const age = NY_YEAR - sp.sajuYear + 1;                        /* 2027년 세는 나이 */
+    const taeSeSu = (NY_STEM + 1) + (NY_BRANCH + 1);              /* 정(4) + 미(8) = 12 */
+    const sang = ((age + taeSeSu - 1) % 8) + 1;
+    const jung = ((m + sp.mBranch - 1) % 6) + 1;
+    const ha = ((d + sp.dStem + sp.dBranch - 1) % 3) + 1;
+    const gwaeNo = sang * 100 + jung * 10 + ha;
+    const gw = NY_GWAE[gwaeNo] || NY_GWAE[111];
+    const gwae = { han: gw[0], read: gw[1], grade: gw[2], line: gw[3] };
+
+    /* ② 2027 정미년과 내 사주·띠의 관계 */
+    const tg = tenGod(dStem, NY_STEM);
+    const rel = dailyRelation(NY_BRANCH, yBranch);
+    const hapYear = hasPair(YUKHAP, dBranch, NY_BRANCH);
+    const chungYear = hasPair(CHUNG, dBranch, NY_BRANCH);
+    const ohengHwa = nyOhengRel("화", defKey);
+    const ohengTo = nyOhengRel("토", defKey);
+    const ohengBonus = Math.max(ohengHwa.add, ohengTo.add);
+
+    /* ③ 삼재 — 삼합 묶음의 다음 세 해: 2025 을사 들 → 2026 병오 눌 → 2027 정미 날 (돼지·토끼·양띠) */
+    const isSamjae = [11, 3, 7].indexOf(yBranch) >= 0;
+    let samjae;
+    if (isSamjae) {
+      samjae = {
+        on: true, badge: "2027년 날삼재",
+        title: ZODIACS[yBranch] + " — 삼재 3년의 마지막 해예요",
+        body: "돼지·토끼·양띠는 2025년(을사) 들삼재, 2026년(병오) 눌삼재를 지나 2027년(정미) 날삼재로 삼재의 끝자락에 섰어요. "
+          + "날삼재는 ‘나가는 해’라 마무리를 잘하면 복으로 바뀌는 해예요. 큰 지출이나 무리한 확장만 피하고, 하던 일을 단단히 매듭지어 보세요."
+      };
+    } else if ([2, 6, 10].indexOf(yBranch) >= 0) {
+      samjae = {
+        on: false, badge: "2027년 삼재 해당 없음",
+        title: ZODIACS[yBranch] + " — 2027년은 삼재가 아니에요",
+        body: "호랑이·말·개띠는 2027 정미년 삼재에 해당하지 않아요. 다음 삼재는 2028년(무신) 들삼재부터 2030년(경술) 날삼재까지예요. "
+          + "2027년은 다음 삼재를 준비하는 해로, 기초를 다지고 무리한 빚을 줄여 두면 좋아요."
+      };
+    } else if ([5, 9, 1].indexOf(yBranch) >= 0) {
+      samjae = {
+        on: false, badge: "2027년 삼재 해당 없음",
+        title: ZODIACS[yBranch] + " — 2027년은 삼재가 아니에요",
+        body: "뱀·닭·소띠는 2027 정미년 삼재에 해당하지 않아요. 다음 삼재는 2031년(신해)부터 2033년(계축)까지예요. "
+          + "2027년은 삼재의 부담 없이 흐름을 타기 좋은 해예요."
+      };
+    } else {
+      samjae = {
+        on: false, badge: "2027년 삼재 해당 없음",
+        title: ZODIACS[yBranch] + " — 2027년은 삼재가 아니에요",
+        body: "원숭이·쥐·용띠는 2024년(갑진)에 삼재 3년을 마쳤어요. 다음 삼재는 2034년(갑인)부터 2036년(병진)까지예요. "
+          + "2027년은 삼재의 부담 없이 새 계획을 펼치기 좋은 해예요."
+      };
+    }
+
+    /* ④ 총운 점수 */
+    const seed = hashSeed(birthKey + "|ny2027|" + normText(name));
+    const jitter = (seed % 7) - 3;
+    const total = clamp(Math.round(
+      NY_GW_BASE[gwae.grade] + NY_TG_ADD[tg.group] + NY_REL_ADD[rel]
+      + (hapYear ? 2 : 0) + (chungYear ? -3 : 0) + ohengBonus + jitter
+    ), 55, 97);
+    const bandKey = total >= 85 ? "high" : (total >= 76 ? "good" : (total >= 67 ? "mid" : "care"));
+    const band = NY_BANDS[bandKey];
+
+    /* ⑤ 4문장 총운 요약 */
+    const relLine = isSamjae
+      ? NY_REL_LINE[rel].replace(/해요\.$/, " — 삼재의 마지막 해인 만큼 새로 벌리기보다 하던 일을 매듭짓는 쪽이 복을 불러요.")
+      : NY_REL_LINE[rel];
+    const summary = gwae.line + " "
+      + "2027년 천간 정(丁·화)은 내 일간 " + STEMS[dStem] + "(" + OHENG_HAN[OHENG_KEYS[STEM_OHENG[dStem]]] + ")에 "
+      + tg.name + "(" + tg.han + ") 기운으로 들어와 " + NY_TG_LINE[tg.group] + " "
+      + relLine + " " + band.desc;
+
+    /* ⑥ 오행 균형 안내 */
+    const defPct = Math.round((saju.weighted[def] / saju.totalWeight) * 100);
+    const ohengNote = "내 사주에서 가장 부족한 기운은 " + OHENG_NAMES[def] + " " + defPct + "%예요. "
+      + "2027년은 천간 정(丁)이 화(火), 지지 미(未)가 토(土)라서 화·토 기운이 함께 흐르는 해예요. "
+      + "천간의 화 기운은 " + ohengHwa.sentence + " 지지의 토 기운은 " + ohengTo.sentence + " "
+      + (ohengBonus > 0
+        ? "부족한 " + defKey + " 기운을 색·소품·습관으로 곁들이면 2027년이 한결 수월해져요."
+        : "2027년 기운만으로는 부족한 " + defKey + " 기운을 다 채우기 어려우니 색·소품·습관으로 꼭 보충해 주세요.");
+
+    /* ⑦ 분야별 운세 */
+    const catSeed = hashSeed(birthKey + "|ny2027|cat|" + normText(name));
+    const moneyScore = clamp(total + ((catSeed >> 2) % 13) - 6 + (tg.group === "재성" ? 4 : (tg.group === "식상" ? 2 : 0)), 55, 97);
+    const loveScore = clamp(total + ((catSeed >> 5) % 13) - 6 + (rel === "yukhap" ? 5 : (rel === "samhap" ? 3 : (rel === "chung" ? -4 : 0))), 55, 97);
+    const workScore = clamp(total + ((catSeed >> 8) % 13) - 6 + (tg.group === "관성" ? 4 : (tg.group === "인성" ? 3 : 0)) + (gwae.grade === "great" ? 2 : (gwae.grade === "care" ? -2 : 0)), 55, 97);
+    const healthScore = clamp(total + ((catSeed >> 11) % 13) - 6 + (ohengBonus > 0 ? 3 : -2) + (isSamjae ? -1 : 1), 55, 97);
+
+    const moneyExtra = tg.group === "재성" ? "2027년 재성 기운이 들어와 수입의 흐름이 또렷해요."
+      : (tg.group === "식상" ? "재능을 돈으로 바꾸기 좋은 기운이에요."
+      : (ohengBonus > 0 ? "부족한 " + defKey + " 기운을 2027년이 채워 줘요."
+      : (rel === "chung" ? "충의 해라 큰 결제는 한 박자 늦춰 보세요." : "")));
+    const loveExtra = rel === "yukhap" ? "지지 미(未)가 띠와 육합을 이뤄 인연이 자연스럽게 붙어요."
+      : (rel === "samhap" ? "삼합의 해라 사람을 통해 기회가 와요."
+      : (rel === "same" ? "제 띠의 해라 내 매력이 또렷하게 드러나요."
+      : (rel === "chung" ? "충의 해라 가까운 사이일수록 말을 부드럽게 하세요." : "")));
+    const workExtra = tg.group === "관성" ? "관성 기운이 들어와 책임 있는 자리에서 신뢰를 얻어요."
+      : (tg.group === "인성" ? "인성 기운이 배움과 문서를 돕는 해예요."
+      : (gwae.grade === "great" ? "괘의 기운이 좋아 도전이 잘 통하는 해예요."
+      : (gwae.grade === "care" ? "괘의 기운이 신중함을 말하니 무리한 확장은 미뤄 두세요." : "")));
+    const healthExtra = (ohengBonus > 0 ? "부족한 " + defKey + " 기운이 채워져 컨디션 회복에 힘이 실려요."
+      : "부족한 " + defKey + " 기운을 산책·수분·색으로 보충해 주세요.")
+      + (isSamjae ? " 삼재의 마지막 해라 무리한 일정만 줄이면 컨디션은 무난해요." : "");
+
+    const cats = [
+      { key: "money", label: "💰 재물운", score: moneyScore,
+        text: NY_CAT_TEXT.money[(catSeed >> 1) % 5] + (moneyExtra ? " " + moneyExtra : "") },
+      { key: "love", label: "💘 연애·대인운", score: loveScore,
+        text: NY_CAT_TEXT.love[(catSeed >> 4) % 5] + (loveExtra ? " " + loveExtra : "") },
+      { key: "work", label: "💼 직장·학업운", score: workScore,
+        text: NY_CAT_TEXT.work[(catSeed >> 7) % 5] + (workExtra ? " " + workExtra : "") },
+      { key: "health", label: "🌿 건강운", score: healthScore,
+        text: NY_CAT_TEXT.health[(catSeed >> 10) % 5] + " " + healthExtra }
+    ];
+
+    /* ⑧ 1월~12월 월별 운세 (월주는 절입일 기준 만세력 그대로 solarPillars 사용) */
+    const months = [];
+    for (let mm = 1; mm <= 12; mm++) {
+      const mp = solarPillars(NY_YEAR, mm, 15);
+      const mtg = tenGod(dStem, mp.mStem);
+      const mrel = dailyRelation(mp.mBranch, yBranch);
+      const mHap = hasPair(YUKHAP, dBranch, mp.mBranch);
+      const mChung = hasPair(CHUNG, dBranch, mp.mBranch);
+      const mseed = hashSeed(birthKey + "|ny2027|m" + mm);
+      const score = clamp(Math.round(76 + NY_TG_M_ADD[mtg.group] + NY_REL_M_ADD[mrel]
+        + (mHap ? 3 : 0) + (mChung ? -4 : 0) + ((mseed % 9) - 4)), 55, 97);
+      const relParts = [];
+      if (NY_REL_M_LABEL[mrel]) relParts.push(NY_REL_M_LABEL[mrel]);
+      if (mHap) relParts.push("일지 육합");
+      if (mChung) relParts.push("일지 충");
+      months.push({
+        m: mm, gan: STEMS[mp.mStem] + BRANCHES[mp.mBranch],
+        han: STEM_HAN[mp.mStem] + BRANCH_HAN[mp.mBranch],
+        tgName: mtg.name, rel: mrel, relLabel: relParts.join(" · "),
+        score: score, tip: NY_MONTH_TIPS[mtg.group][(mseed >> 4) % 3]
+      });
+    }
+    const sortedMonths = months.slice().sort(function (a, b) { return (b.score - a.score) || (a.m - b.m); });
+    const bestMonths = sortedMonths.slice(0, 3).map(function (x) { return x.m; }).sort(function (a, b) { return a - b; });
+    const careMonths = sortedMonths.slice(-2).map(function (x) { return x.m; }).sort(function (a, b) { return a - b; });
+    months.forEach(function (mo) {
+      mo.best = bestMonths.indexOf(mo.m) >= 0;
+      mo.care = !mo.best && careMonths.indexOf(mo.m) >= 0;
+    });
+
+    /* ⑨ 행운 포인트 & 행운 아이템 */
+    const lcolors = LUCKY_COLORS[defKey];
+    const color = lcolors[seed % lcolors.length];
+    const dirs = LUCKY_DIRS[defKey];
+    const dir = dirs[(seed >> 4) % dirs.length];
+    const n1 = (seed % 9) + 1;
+    let n2 = ((seed >> 5) % 9) + 1;
+    if (n2 === n1) n2 = (n2 % 9) + 1;
+    const luckyNums = [n1, n2];
+    const motto = NY_MOTTOS[(seed >> 7) % NY_MOTTOS.length];
+
+    const itemSeed = hashSeed(birthKey + "|ny2027|item|" + normText(name));
+    const nextKey = OHENG_NEXT_KEY[defKey];
+    const picks = [];
+    const pick1 = pickFromPool(productsOfOheng(defKey), itemSeed, []);
+    if (pick1) picks.push(pick1);
+    const pick2 = pickFromPool(productsOfOheng(nextKey), Math.floor(itemSeed / 7), picks.map(function (p) { return p.id; }));
+    if (pick2) picks.push(pick2);
+    if (picks.length < 2) {
+      takeUniqueProducts([productsOfOheng(defKey), productsOfOheng(nextKey), PRODUCTS], itemSeed,
+        picks.map(function (p) { return p.id; }), 2 - picks.length).forEach(function (p) { picks.push(p); });
+    }
+
+    const basis = [
+      { label: "일간 " + STEMS[dStem] + "(" + OHENG_HAN[OHENG_KEYS[STEM_OHENG[dStem]]] + ")", tone: "up" },
+      { label: "2027 천간 정(丁) · 화(火)", tone: "up" },
+      { label: "2027 지지 미(未) · 토(土)", tone: "up" },
+      { label: "띠 " + ZODIACS[yBranch] + " · " + NY_REL_CHIP[rel], tone: rel === "chung" ? "down" : "up" },
+      { label: "삼재 " + (isSamjae ? "날삼재" : "해당 없음"), tone: "up" },
+      { label: "부족 오행 " + OHENG_NAMES[def], tone: "up" }
+    ];
+
+    return {
+      name: name, y: y, m: m, d: d, birthKey: birthKey, seed: seed,
+      yBranch: yBranch, dStem: dStem, dBranch: dBranch, def: def, defKey: defKey,
+      weighted: saju.weighted, totalWeight: saju.totalWeight,
+      gwaeNo: gwaeNo, sang: sang, jung: jung, ha: ha, gw: gwae,
+      tg: tg, rel: rel, isSamjae: isSamjae, samjae: samjae,
+      total: total, bandKey: bandKey, band: band, summary: summary,
+      ohengNote: ohengNote, ohengBonus: ohengBonus, basis: basis,
+      cats: cats, months: months, bestMonths: bestMonths, careMonths: careMonths,
+      color: color, dir: dir, luckyNums: luckyNums, motto: motto, picks: picks
+    };
+  }
+
+  function renderNewyear(r) {
+    document.getElementById("nyResultTitle").textContent = (r.name ? r.name + "님의 " : "") + "2027 신년운세 · 토정비결";
+    document.getElementById("nyResultTag").textContent = ZODIACS[r.yBranch] + " · " + STEMS[r.dStem] + "(" + STEM_HAN[r.dStem] + ")일간";
+
+    document.getElementById("nyGwae").innerHTML =
+      '<div class="ny-gwae-top"><span class="ny-gwae-no">제 ' + r.gwaeNo + '괘</span>'
+      + '<span class="ny-gwae-grade ' + r.gw.grade + '">' + NY_GRADE[r.gw.grade].label + '</span></div>'
+      + '<div class="ny-gwae-read">' + r.gw.read + '</div>'
+      + '<div class="ny-gwae-han">' + r.gw.han + '</div>'
+      + '<div class="ny-gwae-parts">'
+      + '<span>상괘 ' + r.sang + ' · ' + NY_SANG[r.sang] + '</span>'
+      + '<span>중괘 ' + r.jung + ' · ' + NY_JUNG[r.jung] + '</span>'
+      + '<span>하괘 ' + r.ha + ' · ' + NY_HA[r.ha] + '</span>'
+      + '</div>';
+
+    document.getElementById("nyScore").textContent = r.total + "점";
+    document.getElementById("nyGradeLine").textContent = r.band.label + " — " + r.band.desc;
+    const bar = document.getElementById("nyGauge");
+    bar.style.width = r.total + "%";
+    bar.classList.toggle("low", r.total < 70);
+    document.getElementById("nyGaugeNote").textContent = r.band.label + " · " + r.band.note;
+    document.getElementById("nySummary").textContent = r.summary;
+
+    document.getElementById("nyBasis").innerHTML = r.basis.map(function (b) {
+      return '<span class="basis-chip' + (b.tone === "down" ? " down" : "") + '">' + b.label + '</span>';
+    }).join("");
+
+    const sm = document.getElementById("nySamjae");
+    sm.className = "ny-samjae " + (r.samjae.on ? "is-on" : "is-off");
+    sm.innerHTML = '<span class="ny-samjae-badge">' + r.samjae.badge + '</span>'
+      + '<div><div class="ny-samjae-title">' + r.samjae.title + '</div>'
+      + '<div class="ny-samjae-body">' + r.samjae.body + '</div></div>';
+
+    document.getElementById("nyOhengTag").textContent = "부족 " + OHENG_NAMES[r.def];
+    document.getElementById("nyOhengList").innerHTML = r.weighted.map(function (w, i) {
+      const pct = Math.round((w / r.totalWeight) * 100);
+      return '<div class="oheng-row' + (i === r.def ? " is-def" : "") + '">'
+        + '<span class="oheng-name">' + OHENG_NAMES[i] + '</span>'
+        + '<div class="oheng-bar-bg"><div class="oheng-bar" style="width:' + Math.max(pct, 3) + '%; background:' + OHENG_COLORS[i] + '"></div></div>'
+        + '<span class="oheng-pct">' + pct + '%</span></div>';
+    }).join("");
+    document.getElementById("nyOhengNote").textContent = r.ohengNote;
+
+    document.getElementById("nyCats").innerHTML = r.cats.map(function (c) {
+      return '<div class="ny-cat">'
+        + '<div class="cat-head"><span>' + c.label + '</span><span style="color:var(--gold)">' + c.score + '점</span></div>'
+        + '<div class="ny-cat-bar-bg"><div class="ny-cat-bar' + (c.score < 70 ? " low" : "") + '" style="width:' + c.score + '%"></div></div>'
+        + '<p class="cat-text">' + c.text + '</p></div>';
+    }).join("");
+
+    const bestText = r.bestMonths.map(function (m) { return m + "월"; }).join(" · ");
+    const careText = r.careMonths.map(function (m) { return m + "월"; }).join(" · ");
+    document.getElementById("nyMonthSummary").innerHTML =
+      "🌟 가장 빛나는 달 — <b>" + bestText + "</b><br>🧭 흐름을 가다듬을 달 — <b class=\"care\">" + careText + "</b>";
+
+    document.getElementById("nyMonths").innerHTML = r.months.map(function (mo) {
+      const cls = mo.best ? " is-best" : (mo.care ? " is-care" : "");
+      const badge = mo.best ? "★ 최고의 달" : (mo.care ? "주의할 달" : "");
+      const relHtml = mo.relLabel
+        ? '<div class="ny-m-rel' + (mo.rel === "chung" ? " is-chung" : "") + '">' + mo.relLabel + '</div>'
+        : '';
+      return '<div class="ny-month' + cls + '">'
+        + '<div class="ny-m-top"><span class="ny-m-name">' + mo.m + '월</span><span class="ny-m-gan">' + mo.gan + '(' + mo.han + ')</span></div>'
+        + '<div class="ny-m-score"><b>' + mo.score + '점</b>' + (badge ? '<span class="ny-m-badge">' + badge + '</span>' : '') + '</div>'
+        + relHtml
+        + '<p class="ny-m-tip">' + mo.tip + '</p>'
+        + '<div class="ny-m-bar-bg"><div class="ny-m-bar" style="width:' + mo.score + '%"></div></div>'
+        + '</div>';
+    }).join("");
+
+    document.getElementById("nyLuckyStrip").innerHTML =
+      '<div class="lucky-chip"><span>행운의 색</span><strong><span class="ny-lucky-dot" style="background:' + r.color.hex + '"></span>' + r.color.name + '</strong></div>'
+      + '<div class="lucky-chip"><span>행운의 방위</span><strong>' + r.dir + (DIR_HAN[r.dir] ? ' (' + DIR_HAN[r.dir] + ')' : '') + '</strong></div>'
+      + '<div class="lucky-chip"><span>행운의 숫자</span><strong>' + r.luckyNums.join(", ") + '</strong></div>';
+    document.getElementById("nyMotto").innerHTML =
+      '<span>2027년 한마디</span><strong>“' + r.motto + '”</strong>';
+
+    document.getElementById("nyItemText").innerHTML =
+      "2027년 정미년은 <strong>화(火)·토(土)</strong> 기운이 흐르는 해예요. 내 사주에서 가장 부족한 <strong>"
+      + OHENG_NAMES[r.def] + "</strong> 기운을 채워 줄 아이템과, 그 기운에서 이어지는 <strong>"
+      + OHENG_KEYS[(r.def + 1) % 5] + "</strong> 기운 아이템을 하나씩 골랐어요. " + OHENG_ADVICE[r.defKey];
+    document.getElementById("nyItemLinks").innerHTML = r.picks.map(function (p, i) {
+      const badge = i === 0 ? "2027 보완 " + r.defKey + " 기운" : "이어지는 " + p.oheng + " 기운";
+      return productCardHTML(p, badge);
+    }).join("");
+    document.getElementById("nyItemLinks").style.gridTemplateColumns = "1fr 1fr";
+  }
+
+  let lastNewyear = null;
+  let newyearReady = false;
+
+  function runNewyear(silent) {
+    const dateVal = document.getElementById("nyBirth").value;
+    if (!dateVal) { toast("생년월일을 먼저 넣어 주세요."); return; }
+    const parts = dateVal.split("-").map(Number);
+    const y = parts[0], m = parts[1], d = parts[2];
+    if (!y || !m || !d || y < 1900 || y > 2026) {
+      toast("1900년~2026년 사이 생년월일을 넣어 주세요."); return;
+    }
+    const name = (document.getElementById("nyName").value || "").trim();
+    if (!silent) {
+      try {
+        localStorage.setItem("cheongwoldang_newyearBirth", dateVal);
+        if (name) localStorage.setItem("cheongwoldang_newyearName", name);
+        else localStorage.removeItem("cheongwoldang_newyearName");
+      } catch (e) {}
+    }
+    const r = computeNewyear({ y: y, m: m, d: d, name: name });
+    lastNewyear = r;
+    renderNewyear(r);
+    document.getElementById("nyResult").style.display = "block";
+  }
+
+  function initNewyear() {
+    const b = document.getElementById("nyBirth");
+    if (!b) return;
+    try {
+      const sb = localStorage.getItem("cheongwoldang_newyearBirth");
+      if (sb) b.value = sb;
+      const sn = localStorage.getItem("cheongwoldang_newyearName");
+      if (sn) document.getElementById("nyName").value = sn;
+    } catch (e) {}
+    const nm = document.getElementById("nyName");
+    if (nm) nm.addEventListener("keydown", function (e) { if (e.key === "Enter") runNewyear(); });
+    b.addEventListener("change", function () { if (b.value) runNewyear(false); });
+    runNewyear(true);
+  }
+
+  function buildNewyearShareText(r) {
+    return "🌙 청월당 2027 신년운세 · 토정비결\n"
+      + (r.name ? r.name + "님의 " : "") + "2027 정미(丁未)년 — 제 " + r.gwaeNo + "괘 · " + NY_GRADE[r.gw.grade].label + " (" + r.total + "점, " + r.band.label + ")\n"
+      + "「" + r.gw.read + "」 " + r.gw.line + "\n"
+      + r.cats.map(function (c) { return c.label.replace(/^[^ ]+ /, "") + " " + c.score; }).join(" · ") + "\n"
+      + "2027년 한마디: " + r.motto + "\n"
+      + "👉 내 2027 신년운세 보기: https://cheongwoldang.github.io/";
+  }
+
+  function shareNewyear() {
+    if (!lastNewyear) return;
+    const text = buildNewyearShareText(lastNewyear);
+    const ok = function () { toast("2027 신년운세 요약을 복사했어요! 카카오톡에 붙여넣어 보세요 🌙"); };
+    const fallback = function () {
+      legacyCopy(text) ? ok() : toast("주소창의 주소를 복사해 주세요.");
+    };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(ok, fallback);
+    } else {
+      fallback();
+    }
+  }
+
   /* ---------- 탭 전환 훅 (기존 switchTab에서 호출) ---------- */
   let dreamReady = false;
 
@@ -5247,6 +6144,8 @@
       else { constInfo = dailyTodayInfo(); renderConstHero(constInfo); renderConst(); }
     } else if (name === "dream") {
       if (!dreamReady) { initDreamPanel(); dreamReady = true; }
+    } else if (name === "newyear") {
+      if (!newyearReady) { initNewyear(); newyearReady = true; }
     } else if (name === "lucky") {
       const t = dailyTodayInfo();
       const el = document.getElementById("luckyDateTag");
